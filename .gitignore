@@ -3,3 +3,4 @@ build/
 voices/
 out/
 footage/
+__pycache__/
