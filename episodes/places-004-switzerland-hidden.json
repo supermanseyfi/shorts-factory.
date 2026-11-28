@@ -1,0 +1,59 @@
+{
+ "id": "places-004-switzerland-hidden",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "title": [
+  "3 PLACES IN",
+  "SWITZERLAND",
+  "TOURISTS MISS"
+ ],
+ "hook": {
+  "say": "Three places in Switzerland that most tourists never see. Number one is the dam James Bond jumped off."
+ },
+ "outro": {
+  "say": "Would you dare to make that jump? Tell us in the comments!"
+ },
+ "outroLines": [
+  "WOULD YOU DARE TO JUMP?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · PFEFFINGEN CASTLE · BASEL-LANDSCHAFT",
+   "say": "Number three: Feffing-en Castle, near Basel. One of the largest castle ruins in its canton, with walls from the 13th century.",
+   "cap": "Number three: Pfeffingen Castle, near Basel. One of the largest castle ruins in its canton, with walls from the 13th century."
+  },
+  {
+   "rank": 5,
+   "era": "PFEFFINGEN · 1356 TO 1761",
+   "say": "It was damaged in the Basel earthquake of 1356, then burned in a siege 20 years later. In 1761, it was auctioned off for demolition."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · SPIEZ CASTLE · LAKE THUN",
+   "say": "Number two: Schpeets Castle, on Lake Toon. Its massive stone tower was built around the year 1200.",
+   "cap": "Number two: Spiez Castle, on Lake Thun. Its massive stone tower was built around the year 1200."
+  },
+  {
+   "rank": 3,
+   "era": "SPIEZ · LATE 1200s",
+   "say": "In the late 1200s, visiting knights scratched pictures of a tournament into the plaster inside."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · CONTRA DAM · TICINO",
+   "say": "And number one: the Contra Dam, in the Vair-tsahska valley. A concrete arch 220 meters high, finished in 1965.",
+   "cap": "And number one: the Contra Dam, in the Verzasca valley. A concrete arch 220 meters high, finished in 1965."
+  },
+  {
+   "rank": 1,
+   "era": "CONTRA DAM · GOLDENEYE, 1995",
+   "say": "In 1995, the James Bond film GoldenEye opened with a bungee jump from the top. Today, visitors can book the same jump."
+  }
+ ]
+}

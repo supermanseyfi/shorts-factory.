@@ -1,0 +1,226 @@
+[
+ {
+  "seg": 0,
+  "to": 0.4,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 23.0,
+  "vf": "crop=536:952:380:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 0,
+  "from": 0.4,
+  "to": 0.7,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 72.2,
+  "vf": "crop=606:1078:650:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 0,
+  "from": 0.7,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 74.5,
+  "vf": "crop=606:1078:700:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 1,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 120.0,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 1,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 70.0,
+  "vf": "crop=606:1078:630:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 1,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 54.0,
+  "vf": "crop=606:1078:700:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 2,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 49.2,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 2,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 63.0,
+  "vf": "crop=606:1078:480:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 2,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_conde.webm",
+  "t0": 97.0,
+  "vf": "crop=606:1078:250:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 3,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 31.2,
+  "vf": "crop=606:1078:520:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 3,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 68.0,
+  "vf": "crop=606:1078:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 3,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 21.3,
+  "vf": "crop=606:1078:350:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 4,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 45.3,
+  "vf": "crop=606:1078:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 4,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 40.0,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 4,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 56.0,
+  "vf": "crop=606:1078:800:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 5,
+  "to": 0.27,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 13.5,
+  "vf": "crop=536:952:420:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 5,
+  "from": 0.27,
+  "to": 0.63,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 27.0,
+  "vf": "crop=536:952:700:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 5,
+  "from": 0.63,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 61.2,
+  "vf": "crop=536:952:900:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "to": 0.25,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 18.9,
+  "vf": "crop=536:952:657:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.25,
+  "to": 0.5,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 49.0,
+  "vf": "crop=536:952:420:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.5,
+  "to": 0.75,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 71.0,
+  "vf": "crop=536:952:400:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.75,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 84.0,
+  "vf": "crop=536:952:850:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 7,
+  "to": 0.5,
+  "file": "footage/batch-1/fr_pierrefonds.webm",
+  "t0": 67.5,
+  "vf": "crop=536:952:300:65,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 7,
+  "from": 0.5,
+  "file": "footage/batch-1/fr_pontigny.webm",
+  "t0": 96.0,
+  "vf": "crop=606:1078:1000:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ }
+]

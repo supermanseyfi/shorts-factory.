@@ -1,0 +1,59 @@
+{
+ "id": "places-003-france-hidden",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "title": [
+  "3 PLACES",
+  "IN FRANCE",
+  "TOURISTS MISS"
+ ],
+ "hook": {
+  "say": "Three places in France most tourists never see. Number one: a fairytale castle Napoleon bought as a ruin."
+ },
+ "outro": {
+  "say": "Which place in France should we show next? Comment below!"
+ },
+ "outroLines": [
+  "WHICH PLACE SHOULD WE SHOW NEXT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · FORT DE CONDÉ · AISNE",
+   "say": "Number three: the Fort de Condé, buried under grass above the Enne river. Built from 1877 to stop the next invasion.",
+   "cap": "Number three: the Fort de Condé, buried under grass above the Aisne river. Built from 1877 to stop the next invasion."
+  },
+  {
+   "rank": 5,
+   "era": "FORT DE CONDÉ · 1914",
+   "say": "By 1912 it was out of date. In September 1914, German troops took it without a fight."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · PONTIGNY ABBEY · YONNE",
+   "say": "Number two: Pon-teen-yee Abbey, in Burgundy. Founded by 12 monks in 1114, as the second daughter of See-toe.",
+   "cap": "Number two: Pontigny Abbey, in Burgundy. Founded by 12 monks in 1114, as the second daughter of Cîteaux."
+  },
+  {
+   "rank": 3,
+   "era": "PONTIGNY · 1164",
+   "say": "In 1164, Thomas Becket, Archbishop of Canterbury, took refuge here from the King of England."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · CHÂTEAU DE PIERREFONDS · OISE",
+   "say": "And number one: the Shah-toh de Pee-air-fon. Built around 1400 for the king's brother, then wrecked in 1617.",
+   "cap": "And number one: the Château de Pierrefonds. Built around 1400 for the king's brother, then wrecked in 1617."
+  },
+  {
+   "rank": 1,
+   "era": "PIERREFONDS · 1857",
+   "say": "Napoleon bought the ruin in 1810. Napoleon the Third rebuilt it as a dream castle. You may know it as Camelot, in the series Merlin."
+  }
+ ]
+}
