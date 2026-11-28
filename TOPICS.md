@@ -55,5 +55,5 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 highest US state high points (one per state)
 - [ ] The 10 longest tunnels in Türkiye (style: column)
 - [ ] The 10 tallest active volcanoes in the USA
-- [ ] The 10 longest suspension bridge spans in the world (style: column, map.scale ~0.12; 1915 Çanakkale is #1)
+- [x] The 10 longest suspension bridge spans in the world — 037-world-10-longest-suspension-bridges (main span, bridges open to traffic on 2026-11-28; China's Yanji Yangtze River Bridge, 1,860 m, passed acceptance in Sept 2026 but no opening was confirmed, so it is left out — it will be #3 once open; new `bridge` marker style)
 - [ ] The 10 tallest dams in the USA (style: column)

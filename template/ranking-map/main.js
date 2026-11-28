@@ -69,11 +69,12 @@ const trMat = new THREE.MeshStandardMaterial({ color: LAND, roughness: .85, meta
 const trSide = new THREE.MeshStandardMaterial({ color: '#0e3d4a', roughness: .9 });
 for (const poly of map) {
   const isTR = HI.has(poly.id);
-  const g = new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: isTR ? .16 : .035, bevelEnabled: false }).rotateX(-Math.PI / 2);
+  const small = MS < .5 && poly.ring.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [999, 999, -999, -999]).reduce((a, v, k, b) => k === 2 ? Math.max(b[2] - b[0], b[3] - b[1]) : a, 0) * MS < .5;   // tiny highlighted islands on world maps stay low: at full height they read as towers
+  const g = new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: isTR && !small ? .16 : .035, bevelEnabled: false }).rotateX(-Math.PI / 2);
   scene.add(new THREE.Mesh(g, isTR ? [trMat, trSide] : otherMat));
   if (isTR) {
     hiRings.push(poly.ring); if (!trRing || poly.ring.length > trRing.length) trRing = poly.ring;
-    const pts = poly.ring.map(([lo, la]) => P(lo, la).setY(.168));
+    const pts = poly.ring.map(([lo, la]) => P(lo, la).setY(small ? .043 : .168));
     scene.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: .95 })));
   }
 }
@@ -113,6 +114,7 @@ function buildMountain(it, idx) {
   if (it.style === 'column') return buildColumn(it, idx);
   if (it.style === 'stadium') return buildStadium(it, idx);
   if (it.style === 'dam') return buildDam(it, idx);
+  if (it.style === 'bridge') return buildBridge(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -271,6 +273,64 @@ function buildDam(it, idx) {   // concrete arch dam in a rock gorge with its res
   scene.add(grp);
   return { it, grp, mesh, Hh: Hd * 1.2, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .36, lift: Rt * .58 };
 }
+function buildBridge(it, idx) {   // suspension bridge over its own strait: two towers, sagging main cables, hangers, deck; span length is proportional to the value
+  const Rt = it.radius || .3, top = it.rank <= 3, seed = idx * 31 + 17, accent = top ? '#ffd24d' : '#7ff0ff';
+  const L = 1.9 * Rt * it.value / MAXV, S = .27 * L, Ht = .2 * L, yd = .06 * L, wd = .05 * L, Rd = L / 2 + S + .05;
+  const sst = (x, a, b) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const mesh = new THREE.Group();
+  // round diorama: water channel under the main span, a bank at each end (plane corners are pulled onto the circle)
+  const N = 48, g = new THREE.PlaneGeometry(2 * Rd, 2 * Rd, N, N).rotateX(-Math.PI / 2), pos = g.attributes.position, col = [];
+  for (let i = 0; i < pos.count; i++) {
+    let x = pos.getX(i), z = pos.getZ(i), r = Math.hypot(x, z) / Rd; if (r > 1) { x /= r; z /= r; r = 1; pos.setX(i, x); pos.setZ(i, z); }
+    const n = fbm(x * 9 + 3, z * 9 + 3, seed), shore = L / 2 + S * .25 + .05 * (n - .5) + .04 * Math.sin(z * 14 + idx);
+    const h = yd * 1.05 * sst(Math.abs(x), shore, shore + S * .55) * sst(1 - r, 0, .1) * (.8 + .5 * n);
+    pos.setY(i, h);
+    const q = h / yd, c = new THREE.Color().lerpColors(LAND, rock1, clamp(q / .5) * .6); c.lerp(warm, n * .3); col.push(c.r, c.g, c.b);
+  }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  const tg = g.toNonIndexed(); tg.computeVertexNormals();
+  mesh.add(new THREE.Mesh(tg, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .85 })));
+  const water = new THREE.Mesh(new THREE.CircleGeometry(Rd * .995, 56).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#1c86d8', emissive: '#0a5fae', emissiveIntensity: .6, roughness: .15, metalness: .35 }));
+  water.position.y = .004; mesh.add(water);
+  const steel = new THREE.MeshStandardMaterial({ color: it.color || '#e6edf3', emissive: it.color || '#8fa3b5', emissiveIntensity: .3, roughness: .5, metalness: .2, flatShading: true });
+  const box = (w, h, d, x, y, z, mat) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); mesh.add(m); return m; };
+  // towers: two legs and cross beams, standing in the water
+  const tw = .028 * L, zc = wd * .62;
+  for (const sx of [-1, 1]) {
+    for (const sz of [-1, 1]) box(tw, Ht, tw, sx * L / 2, Ht / 2, sz * zc, steel);
+    for (const y of [yd - tw * .7, Ht * .62, Ht * .97]) box(tw * .8, tw * .8, 2 * zc, sx * L / 2, y, 0, steel);
+    box(tw * 2.2, tw * .9, 2 * zc + tw * 2.4, sx * L / 2, tw * .45, 0, new THREE.MeshStandardMaterial({ color: '#b9c4cd', roughness: .8, flatShading: true }));   // pier
+  }
+  // deck with a glowing roadway, coloured by rank
+  box(L + 2 * S, .014 * L, wd, 0, yd, 0, new THREE.MeshStandardMaterial({ color: '#dfe6ec', emissive: '#56636f', emissiveIntensity: .35, roughness: .6, flatShading: true }));
+  box(L + 2 * S, .004 * L, wd * .55, 0, yd + .009 * L, 0, new THREE.MeshStandardMaterial({ color: accent, emissive: accent, emissiveIntensity: .9, roughness: .4 }));
+  // main cables (parabola between the tower tops, straight backstays to the anchorages) + hangers
+  const cab = new THREE.MeshStandardMaterial({ color: accent, emissive: accent, emissiveIntensity: .75, roughness: .4 }), ys = yd + .022 * L, cy = x => ys + (Ht - ys) * Math.pow(2 * x / L, 2), hp = [];
+  for (const sz of [-1, 1]) {
+    const z = sz * zc, mid = []; for (let k = 0; k <= 32; k++) { const x = -L / 2 + L * k / 32; mid.push(new THREE.Vector3(x, cy(x), z)); }
+    mesh.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(mid), 48, .0065 * L, 6), cab));
+    for (const sx of [-1, 1]) mesh.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.LineCurve3(new THREE.Vector3(sx * L / 2, Ht, z), new THREE.Vector3(sx * (L / 2 + S), yd, z)), 1, .0065 * L, 6), cab));
+    for (let k = 1; k < 28; k++) { const x = -L / 2 + L * k / 28; hp.push(new THREE.Vector3(x, cy(x), z), new THREE.Vector3(x, yd, z)); }
+    for (const sx of [-1, 1]) for (let k = 1; k < 7; k++) { const x = sx * (L / 2 + S * k / 7); hp.push(new THREE.Vector3(x, lerp(Ht, yd, k / 7), z), new THREE.Vector3(x, yd, z)); }
+  }
+  mesh.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(hp), new THREE.LineBasicMaterial({ color: '#eaf6ff', transparent: true, opacity: .85 })));
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const l = sprite('#ff5a4d', .9); l.scale.setScalar(L * .05); l.position.set(sx * L / 2, Ht * 1.03, sz * zc); mesh.add(l); }   // aircraft warning lights
+  const grp = new THREE.Group(); grp.add(mesh);
+  grp.add(new THREE.Mesh(new THREE.CylinderGeometry(Rd, Rd, GROUND + .012, 56, 1, true).translate(0, -(GROUND + .012) / 2, 0), new THREE.MeshStandardMaterial({ color: '#0e3d4a', roughness: .9 })));   // plinth down to sea level, so a bridge placed over open water does not float
+  // show the bridge side-on (three-quarter view) to where this item's camera orbit sits (see itemPose)
+  const ca = it.camAngle != null ? it.camAngle : it.rank === 1 ? -2.48 : (-2.1 + idx * .47) + .16 * (idx % 2 ? -1 : 1);
+  grp.rotation.y = Math.PI / 2 - (ca + (it.rot != null ? it.rot * Math.PI / 180 : .5)); grp.position.copy(P(it.lon, it.lat)).setY(GROUND + .012);   // just above the coastline outlines
+  const pk = new THREE.Vector3(0, Ht * 1.1, 0);
+  const dot = sprite(accent, 1); dot.position.copy(pk); dot.visible = false; grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.copy(pk); beam.visible = false; grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.y = .012; grp.add(ring);
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(0, Ht * .55, 0); grp.add(halo);
+  const r = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r() * 6.28, sp = .25 + r() * .9; pv.push([Math.cos(a) * sp, .5 + r() * 1.6, Math.sin(a) * sp, r()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
+  scene.add(grp);
+  return { it, grp, mesh, Hh: Ht * 1.1, R: Rd * .7, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .3, lift: Rt * .45, solo: 1.4 };
+}
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)
 const teasers = ep.items.map(it => { const s = sprite('#7ff0ff', 0); s.position.copy(P(it.lon, it.lat)).setY(GROUND + .1); scene.add(s); return s; });
@@ -356,7 +416,8 @@ function frame(t) {
   // mountains state
   mts.forEach((m, k) => {
     const sg = segs[k + 1], lu = t - sg.start, a = prog(lu, .28, .8), up = lu < 0 ? 0 : eback(a);
-    m.grp.visible = lu > .2; m.mesh.scale.set(lerp(.55, 1, eout(a)), Math.max(.001, up), lerp(.55, 1, eout(a)));
+    m.grp.visible = lu > .2 && !(m.solo && s.kind === 'item' && k !== s.item && m.base.distanceTo(mts[s.item].base) < m.solo);   // solo: wide markers (bridges) hide while a close neighbour is on screen
+    m.mesh.scale.set(lerp(.55, 1, eout(a)), Math.max(.001, up), lerp(.55, 1, eout(a)));
     const cur = k === s.item && s.kind === 'item';
     const g = eout(prog(lu, .75, .5)), pulse = .75 + .25 * Math.sin(t * 5 + k);
     m.dot.position.y = m.Hh * up; m.dot.scale.setScalar((cur ? .34 : .2) * g * pulse + .0001);

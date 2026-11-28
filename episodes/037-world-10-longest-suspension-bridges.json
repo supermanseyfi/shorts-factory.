@@ -1,0 +1,170 @@
+{
+ "id": "037-world-10-longest-suspension-bridges",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   80,
+   36
+  ],
+  "highlight": [
+   "792",
+   "392",
+   "156",
+   "208"
+  ],
+  "scale": 0.3,
+  "frame": [
+   -16,
+   14,
+   160,
+   60
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "10 LONGEST",
+  "SUSPENSION",
+  "BRIDGES"
+ ],
+ "series": "WORLD'S 10 LONGEST SUSPENSION BRIDGES",
+ "unit": "m",
+ "barMin": 1400,
+ "hook": {
+  "say": "The world's ten longest suspension bridges, ranked. Number one beat Japan by just 32 meters!"
+ },
+ "outro": {
+  "say": "Which one would you cross first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU CROSS?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Osman Gazi Bridge",
+   "sub": "GULF OF İZMİT · TÜRKİYE",
+   "value": 1550,
+   "lat": 40.755,
+   "lon": 29.516,
+   "style": "bridge",
+   "fact": "Shortcut across the Gulf of İzmit",
+   "say": "Number ten: Turkey's Oss-mahn Gah-zee Bridge, crossing the Gulf of Iz-meet. Fifteen-fifty meters.",
+   "cap": "Number ten: Turkey's Osman Gazi Bridge, crossing the Gulf of İzmit. 1550 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Ningyang Bridge",
+   "sub": "YANGTZE RIVER · CHINA",
+   "value": 1560,
+   "lat": 32.215,
+   "lon": 119.09,
+   "style": "bridge",
+   "fact": "Brand new on the Yangtze",
+   "say": "Nine: Ning-yahng Bridge, brand new on China's Yangtze. Fifteen-sixty meters.",
+   "cap": "Nine: Ningyang Bridge, brand new on China's Yangtze. 1560 meters."
+  },
+  {
+   "rank": 8,
+   "name": "Great Belt Bridge",
+   "sub": "GREAT BELT STRAIT · DENMARK",
+   "value": 1624,
+   "lat": 55.342,
+   "lon": 11.036,
+   "style": "bridge",
+   "fact": "Joins Denmark's main islands",
+   "say": "Eight: Denmark's Great Belt Bridge, joining its main islands. Sixteen-twenty-four meters.",
+   "cap": "Eight: Denmark's Great Belt Bridge, joining its main islands. 1624 meters."
+  },
+  {
+   "rank": 7,
+   "name": "Xihoumen Bridge",
+   "sub": "ZHOUSHAN ISLANDS · CHINA",
+   "value": 1650,
+   "lat": 30.062,
+   "lon": 121.915,
+   "style": "bridge",
+   "fact": "Island-hopping off China's coast",
+   "say": "Seven: She-ho-mun Bridge, island hopping off China's coast. Sixteen-fifty meters.",
+   "cap": "Seven: Xihoumen Bridge, island hopping off China's coast. 1650 meters."
+  },
+  {
+   "rank": 6,
+   "name": "Lingdingyang Bridge",
+   "sub": "SHENZHEN–ZHONGSHAN LINK · CHINA",
+   "value": 1666,
+   "lat": 22.47,
+   "lon": 113.76,
+   "style": "bridge",
+   "fact": "Part of a 24 km sea crossing",
+   "say": "Six: Ling-ding-yahng Bridge, on the Shen-jen Jong-shahn sea link. Sixteen-sixty-six meters.",
+   "cap": "Six: Lingdingyang Bridge, on the Shenzhen Zhongshan sea link. 1666 meters."
+  },
+  {
+   "rank": 5,
+   "name": "Nansha Bridge",
+   "sub": "PEARL RIVER · CHINA",
+   "value": 1688,
+   "lat": 22.87,
+   "lon": 113.58,
+   "style": "bridge",
+   "fact": "Over the Pearl River delta",
+   "say": "Five: Nahn-shah Bridge, over the Pearl River near Gwahng-joe. Sixteen-eighty-eight meters.",
+   "cap": "Five: Nansha Bridge, over the Pearl River near Guangzhou. 1688 meters."
+  },
+  {
+   "rank": 4,
+   "name": "Yangsigang Bridge",
+   "sub": "WUHAN · CHINA",
+   "value": 1700,
+   "lat": 30.509,
+   "lon": 114.258,
+   "style": "bridge",
+   "fact": "A double-decker over the Yangtze",
+   "say": "Four: Yahng-suh-gahng, Wuhan's double-decker over the Yangtze. Seventeen-hundred meters.",
+   "cap": "Four: Yangsigang, Wuhan's double-decker over the Yangtze. 1700 meters."
+  },
+  {
+   "rank": 3,
+   "name": "Xianxin Bridge",
+   "sub": "NANJING · CHINA",
+   "value": 1760,
+   "lat": 32.17,
+   "lon": 118.93,
+   "style": "bridge",
+   "fact": "A brand-new giant in Nanjing",
+   "say": "Three: She-en-shin Bridge, a brand-new giant in Nahn-jing. Seventeen-sixty meters.",
+   "cap": "Three: Xianxin Bridge, a brand-new giant in Nanjing. 1760 meters."
+  },
+  {
+   "rank": 2,
+   "name": "Akashi Kaikyō Bridge",
+   "sub": "KOBE · JAPAN",
+   "value": 1991,
+   "lat": 34.616,
+   "lon": 135.022,
+   "style": "bridge",
+   "fact": "World champion for over two decades",
+   "say": "Two: Japan's Ah-kah-shee Kike-yo Bridge, champion for over two decades. Nineteen-ninety-one meters.",
+   "cap": "Two: Japan's Akashi Kaikyō Bridge, champion for over two decades. 1991 meters."
+  },
+  {
+   "rank": 1,
+   "name": "1915 Çanakkale Bridge",
+   "sub": "DARDANELLES · TÜRKİYE",
+   "value": 2023,
+   "lat": 40.339,
+   "lon": 26.635,
+   "style": "bridge",
+   "fact": "Joins Europe and Asia",
+   "say": "And number one: Turkey's Nineteen-fifteen Chah-nah-kah-leh Bridge! 2023 meters, a nod to the Republic's centenary.",
+   "cap": "And number one: Turkey's 1915 Çanakkale Bridge! 2023 meters, a nod to the Republic's centenary.",
+   "color": "#e23a34"
+  }
+ ]
+}
