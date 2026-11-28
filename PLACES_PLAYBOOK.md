@@ -15,6 +15,8 @@ Read the "Footage rules" section of README.md first. They are not optional.
   Word anything disputed or single-sourced cautiously ("one of the", "is said to") and list it in your report.
 - Script shape (8 narration segments): hook; place #3 (two segments); #2 (two); #1 (two); outro question.
   Hook names what makes #1 special. Outro asks a question that invites comments.
+- Always set `"sound": "water"` in the episode (flowing-stream ambience). The default "sea" mode adds gull cries and ferry horns
+  that only suit the Kız Kulesi story; the owner asked for no bird sounds in landmark videos.
 - Title is three short lines, e.g. ["3 PLACES","IN FRANCE","TOURISTS MISS"]. `era` is the small label per segment, e.g. "#3 · ASSOS · ÇANAKKALE".
 - `say` is read aloud; add `cap` (same word count) only when the caption must differ: respelled names, numbers with commas.
   Check respellings with `python3 engine/tts.py --phonemes "..."`. Write years/numbers as digits.
