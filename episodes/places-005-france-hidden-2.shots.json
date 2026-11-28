@@ -1,0 +1,226 @@
+[
+ {
+  "seg": 0,
+  "to": 0.35,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 29.6,
+  "vf": "crop=606:1078:465:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 0,
+  "from": 0.35,
+  "to": 0.65,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 17.5,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 0,
+  "from": 0.65,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 99.6,
+  "vf": "crop=1214:2158:810:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 1,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 35.0,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 1,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 22.0,
+  "vf": "crop=606:1078:790:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 1,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 97.8,
+  "vf": "crop=606:1078:330:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 2,
+  "to": 0.5,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 54.8,
+  "vf": "crop=606:1078:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 2,
+  "from": 0.5,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 84.2,
+  "vf": "crop=606:1078:750:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 3,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 84.8,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 3,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 34.8,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 3,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 56.5,
+  "vf": "crop=606:1078:560:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 4,
+  "to": 0.33,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 28.8,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 4,
+  "from": 0.33,
+  "to": 0.66,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 22.0,
+  "vf": "crop=606:1078:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 4,
+  "from": 0.66,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 64.3,
+  "vf": "crop=606:1078:800:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 5,
+  "to": 0.36,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 114.4,
+  "vf": "crop=1214:2158:250:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 5,
+  "from": 0.36,
+  "to": 0.72,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 145.1,
+  "vf": "crop=1214:2158:160:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 5,
+  "from": 0.72,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 126.9,
+  "vf": "crop=1214:2158:1500:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "to": 0.18,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 22.85,
+  "vf": "crop=1214:2158:1300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.18,
+  "to": 0.4,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 117.8,
+  "vf": "crop=1214:2158:200:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.4,
+  "to": 0.62,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 25.3,
+  "vf": "crop=1214:2158:250:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.62,
+  "to": 0.81,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 78.0,
+  "vf": "crop=1214:2158:1600:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 6,
+  "from": 0.81,
+  "file": "footage/batch-1/fr_saintulrich.webm",
+  "t0": 47.5,
+  "vf": "crop=1214:2158:1890:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "anotherview, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 7,
+  "to": 0.5,
+  "file": "footage/batch-1/fr_madeleine.webm",
+  "t0": 122.0,
+  "vf": "crop=606:1078:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ },
+ {
+  "seg": 7,
+  "from": 0.5,
+  "file": "footage/batch-1/fr_troisfontaines.webm",
+  "t0": 45.0,
+  "vf": "crop=606:1078:657:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Lionel Fouré, via Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture only, cropped and edited"
+ }
+]

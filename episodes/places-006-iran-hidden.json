@@ -1,0 +1,62 @@
+{
+ "id": "places-006-iran-hidden",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "title": [
+  "3 PLACES",
+  "IN IRAN",
+  "TOURISTS MISS"
+ ],
+ "hook": {
+  "say": "Three places in Iran most tourists never see. Number one is a forest fortress with walls one and a half kilometers long."
+ },
+ "outro": {
+  "say": "Which one would you visit first? Tell us in the comments!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · KANDOVAN · EAST AZERBAIJAN",
+   "say": "Number three: Kahn-doh-vahn, in East Azerbaijan. A village where houses are carved into cones of volcanic rock.",
+   "cap": "Number three: Kandovan, in East Azerbaijan. A village where houses are carved into cones of volcanic rock."
+  },
+  {
+   "rank": 5,
+   "era": "KANDOVAN · MOUNT SAHAND",
+   "say": "The rock came from eruptions of Mount Sahhond. People are said to have lived here for some 700 years, and families still do.",
+   "cap": "The rock came from eruptions of Mount Sahand. People are said to have lived here for some 700 years, and families still do."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · TAQ-E BOSTAN · KERMANSHAH",
+   "say": "Number two: Tahk-eh Bostahn, near Kermahn-shah. Sasanian kings had these reliefs carved into a cliff, beside a spring-fed pool, from the 4th century on.",
+   "cap": "Number two: Taq-e Bostan, near Kermanshah. Sasanian kings had these reliefs carved into a cliff, beside a spring-fed pool, from the 4th century on."
+  },
+  {
+   "rank": 3,
+   "era": "TAQ-E BOSTAN · THE GREAT ARCH",
+   "say": "Inside the great arch, a king receives his crown above an armored horseman. He is usually identified as Koss-roe the Second, who ruled until 628.",
+   "cap": "Inside the great arch, a king receives his crown above an armored horseman. He is usually identified as Khosrow the Second, who ruled until 628."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · RUDKHAN CASTLE · GILAN",
+   "say": "And number one: Rood-khahn Castle, in Ghee-lahn province. Said to date from Sasanian times, it was rebuilt around the 11th century.",
+   "cap": "And number one: Rudkhan Castle, in Gilan province. Said to date from Sasanian times, it was rebuilt around the 11th century."
+  },
+  {
+   "rank": 1,
+   "era": "RUDKHAN · 1,500 METERS OF WALL",
+   "say": "Its walls run about 1500 meters along a ridge, with dozens of towers. The climb is known for its roughly 1000 steps.",
+   "cap": "Its walls run about 1,500 meters along a ridge, with dozens of towers. The climb is known for its roughly 1,000 steps."
+  }
+ ]
+}
