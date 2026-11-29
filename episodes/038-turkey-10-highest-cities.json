@@ -1,0 +1,175 @@
+{
+ "id": "038-turkey-10-highest-cities",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   41.5,
+   39.3
+  ],
+  "highlight": [
+   "792"
+  ],
+  "scale": 3,
+  "frame": [
+   38.5,
+   36.6,
+   45.0,
+   41.8
+  ],
+  "outro": "overview",
+  "lakes": [
+   [
+    42.95,
+    38.62,
+    0.52,
+    0.3,
+    0.5
+   ]
+  ]
+ },
+ "title": [
+  "TURKEY'S",
+  "10 HIGHEST",
+  "CITIES"
+ ],
+ "series": "TURKEY'S 10 HIGHEST CITIES",
+ "unit": "m",
+ "barMin": 1000,
+ "hook": {
+  "say": "Turkey's ten highest cities, ranked. Number one sits almost two kilometers above the sea!"
+ },
+ "outro": {
+  "say": "Have you been to any of them? Comment below!"
+ },
+ "outroLines": [
+  "HAVE YOU BEEN TO ANY?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Muş",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1350,
+   "lat": 38.7333,
+   "lon": 41.4911,
+   "style": "city",
+   "fact": "Foggy mornings on the plain",
+   "say": "Number ten: Moosh, where fog covers the plain most mornings. 1350 meters.",
+   "cap": "Number ten: Muş, where fog covers the plain most mornings. 1,350 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Şırnak",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1360,
+   "lat": 37.5164,
+   "lon": 42.4611,
+   "style": "city",
+   "fact": "Beside legendary Mount Cudi",
+   "say": "Nine: Shur-nock, beside legendary Mount Joody. 1360 meters.",
+   "cap": "Nine: Şırnak, beside legendary Mount Cudi. 1,360 meters."
+  },
+  {
+   "rank": 8,
+   "name": "Bitlis",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1545,
+   "lat": 38.4006,
+   "lon": 42.1095,
+   "style": "city",
+   "fact": "15 km from Lake Van",
+   "say": "Eight: Bit-leess, just 15 kilometers from Lake Vahn. 1545 meters.",
+   "cap": "Eight: Bitlis, just 15 kilometers from Lake Van. 1,545 meters."
+  },
+  {
+   "rank": 7,
+   "name": "Bayburt",
+   "sub": "BLACK SEA REGION",
+   "value": 1550,
+   "lat": 40.2552,
+   "lon": 40.2249,
+   "style": "city",
+   "fact": "On the Çoruh River",
+   "say": "Seven: Bye-burt, on the banks of the Cho-rooh River. 1550 meters.",
+   "cap": "Seven: Bayburt, on the banks of the Çoruh River. 1,550 meters."
+  },
+  {
+   "rank": 6,
+   "name": "Ağrı",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1640,
+   "lat": 39.7191,
+   "lon": 43.0503,
+   "style": "city",
+   "fact": "Named after Mount Ararat",
+   "say": "Six: Ah-ruh, the city named after Mount Ararat. 1640 meters.",
+   "cap": "Six: Ağrı, the city named after Mount Ararat. 1,640 meters."
+  },
+  {
+   "rank": 5,
+   "name": "Hakkâri",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1720,
+   "lat": 37.5744,
+   "lon": 43.7408,
+   "style": "city",
+   "fact": "Ringed by 4,000 m peaks",
+   "say": "Five: Hah-kah-ree, ringed by 4000 meter peaks. 1720 meters.",
+   "cap": "Five: Hakkâri, ringed by 4,000 meter peaks. 1,720 meters."
+  },
+  {
+   "rank": 4,
+   "name": "Van",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1726,
+   "lat": 38.4942,
+   "lon": 43.38,
+   "style": "city",
+   "fact": "Home of the Van cat",
+   "say": "Four: Vahn, home of the famous Vahn cat. 1726 meters.",
+   "cap": "Four: Van, home of the famous Van cat. 1,726 meters."
+  },
+  {
+   "rank": 3,
+   "name": "Kars",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1768,
+   "lat": 40.6013,
+   "lon": 43.0975,
+   "style": "city",
+   "fact": "Gateway to the ruins of Ani",
+   "say": "Three: Karss, gateway to the ancient ruins of Ah-nee. 1768 meters.",
+   "cap": "Three: Kars, gateway to the ancient ruins of Ani. 1,768 meters."
+  },
+  {
+   "rank": 2,
+   "name": "Ardahan",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1811,
+   "lat": 41.1105,
+   "lon": 42.7022,
+   "style": "city",
+   "fact": "Among Turkey's coldest cities",
+   "say": "Two: Ar-dah-hahn, among the coldest cities in Turkey. 1811 meters.",
+   "cap": "Two: Ardahan, among the coldest cities in Turkey. 1,811 meters."
+  },
+  {
+   "rank": 1,
+   "name": "Erzurum",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1890,
+   "lat": 39.9055,
+   "lon": 41.2658,
+   "style": "city",
+   "fact": "Turkey's ski capital",
+   "say": "And number one: Air-zoo-room! 1890 meters, Turkey's ski capital at the foot of Pah-lahn-duh-ken.",
+   "cap": "And number one: Erzurum! 1,890 meters, Turkey's ski capital at the foot of Palandöken."
+  }
+ ]
+}

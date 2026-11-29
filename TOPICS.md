@@ -41,7 +41,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [x] The 10 most populous cities in Europe — 033-europe-10-biggest-cities (population inside official city limits; İstanbul counted whole, Baku left out as Asia)
 - [x] The 10 highest mountains in South America — 034-south-america-10-highest-mountains (one entry per mountain, 400 m+ prominence, commonly quoted heights; Huascarán Norte and Tres Cruces Central not counted separately)
 - [ ] The 10 longest bridges in Türkiye (style: column) — skipped on 2026-11-27: no complete sourced list of long viaducts (motorway and high-speed-rail viaducts are missing from the public lists); narrow it to e.g. "longest suspension/cable-stayed spans" before using
-- [ ] The 10 highest cities in Türkiye by elevation (style: column)
+- [x] The 10 highest cities in Türkiye by elevation — 038-turkey-10-highest-cities (provincial capitals, city-centre elevation as in English Wikipedia's infoboxes, cross-checked with the KGM highways table; Şırnak at KGM's 1,360 m; Erzurum at 1,890 m though sources run 1,853-1,950 m; Yozgat, 1,300 m, is #11; new `city` marker style)
 - [x] The 10 longest rivers in the USA — 035-usa-10-longest-rivers (main-stem lengths, tributaries not added; whole river counted even where it runs through Canada or Mexico; columns at the river mouths)
 - [ ] The 10 longest rivers in Türkiye (style: column at the river mouths)
 - [x] The 10 highest dams in Türkiye — 036-turkey-10-tallest-dams (height from foundation, as in Wikipedia's list of tallest dams; Yusufeli at DSİ's 275 m; Ermenek/Keban tied at 210 m and Altınkaya/Boyabat at 195 m)
@@ -57,3 +57,6 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 tallest active volcanoes in the USA
 - [x] The 10 longest suspension bridge spans in the world — 037-world-10-longest-suspension-bridges (main span, bridges open to traffic on 2026-11-28; China's Yanji Yangtze River Bridge, 1,860 m, passed acceptance in Sept 2026 but no opening was confirmed, so it is left out — it will be #3 once open; new `bridge` marker style)
 - [ ] The 10 tallest dams in the USA (style: column)
+- [ ] The 10 highest cities in the USA by elevation (incorporated places over 100,000 people; style: city)
+- [ ] The 10 highest major cities in the world (metro areas over 1 million people; style: city)
+- [ ] The 10 largest lakes in Africa (style: column)

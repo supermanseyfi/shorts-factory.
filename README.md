@@ -38,7 +38,9 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   `stadium` (bowl sized by capacity, see episode 027) and `dam` (arch dam in a gorge with its reservoir, wall height follows the
   value; use `map.scale` ~4 when dams cluster, see episode 036) and `bridge` (suspension bridge over its own round strait: towers,
   main cables, hangers, deck; span length is proportional to the value, optional per-item `color` paints the towers, and a bridge
-  hides while a close neighbour is on screen so clustered ones do not overlap; see episode 037) are purpose-built markers: prefer a marker that looks like the
+  hides while a close neighbour is on screen so clustered ones do not overlap; see episode 037) and `city` (a town of lit houses on a rock
+  plateau; plateau height follows the value between `barMin` and the maximum, for rankings of cities by elevation; neighbours hide
+  while one is on screen; use `map.outro: "overview"` and `map.scale` ~3 when they cluster; see episode 038) are purpose-built markers: prefer a marker that looks like the
   subject over a plain `column`, and add a new one to template/ranking-map/main.js when a topic needs it.
   Optional per-item `camAngle` (radians) overrides where the camera orbit starts, e.g. 2.5 to look inland (east)
   from an item on the west coast instead of out over the empty ocean (see episode 035, Columbia River).

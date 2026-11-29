@@ -115,6 +115,7 @@ function buildMountain(it, idx) {
   if (it.style === 'stadium') return buildStadium(it, idx);
   if (it.style === 'dam') return buildDam(it, idx);
   if (it.style === 'bridge') return buildBridge(it, idx);
+  if (it.style === 'city') return buildCity(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -330,6 +331,46 @@ function buildBridge(it, idx) {   // suspension bridge over its own strait: two 
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
   scene.add(grp);
   return { it, grp, mesh, Hh: Ht * 1.1, R: Rd * .7, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .3, lift: Rt * .45, solo: 1.4 };
+}
+function buildCity(it, idx) {   // town on a rock plateau: plateau height follows the value (elevation), a cluster of lit houses and a few towers on the flat top
+  const BMN = ep.barMin || 0, f = clamp((it.value - BMN) / (MAXV - BMN)), Rt = it.radius || .3, Hp = Rt * lerp(.45, 1.3, f), top = it.rank <= 3, seed = idx * 31 + 23, accent = top ? '#ffd24d' : '#7ff0ff';
+  const sst = (x, a, b) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const mesh = new THREE.Group();
+  // plateau: steep rocky flanks, flat top (plane corners are pulled onto the circle)
+  const N = 56, g = new THREE.PlaneGeometry(2 * Rt, 2 * Rt, N, N).rotateX(-Math.PI / 2), pos = g.attributes.position, col = [];
+  for (let i = 0; i < pos.count; i++) {
+    let x = pos.getX(i), z = pos.getZ(i), r = Math.hypot(x, z) / Rt; if (r > 1) { x /= r; z /= r; r = 1; pos.setX(i, x); pos.setZ(i, z); }
+    const n = fbm(x / Rt * 3 + 5, z / Rt * 3 + 5, seed), edge = .68 + .08 * (n - .5), q = sst(1 - r, 0, 1 - edge), h = Hp * (q * (.93 + .07 * sst(q, .9, 1)) + .05 * (n - .5) * q * (1 - q) * 4);
+    pos.setY(i, h);
+    const c = new THREE.Color().lerpColors(LAND, rock1, clamp(q / .25)); c.lerp(rock2, clamp((q - .2) / .6) * .85); c.lerp(warm, n * .35); if (q > .97) c.lerp(new THREE.Color('#5d8f6a'), .55);
+    col.push(c.r, c.g, c.b);
+  }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  const tg = g.toNonIndexed(); tg.computeVertexNormals();
+  mesh.add(new THREE.Mesh(tg, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .85 })));
+  // the town: houses with pitched roofs, a few taller blocks, lit windows
+  const r = rng(seed), wall = new THREE.MeshStandardMaterial({ color: '#f1e7d6', emissive: '#ffcf7a', emissiveIntensity: .45, roughness: .7, flatShading: true }), roof = new THREE.MeshStandardMaterial({ color: '#c8553d', emissive: '#7a2a1a', emissiveIntensity: .35, roughness: .7, flatShading: true });
+  const blk = new THREE.MeshStandardMaterial({ color: '#dfe6ec', emissive: accent, emissiveIntensity: .35, roughness: .6, flatShading: true }), Rc = Rt * .56, placed = [];
+  for (let k = 0; k < 400 && placed.length < 60; k++) {
+    const a = r() * 6.28, d = Math.sqrt(r()) * Rc, x = Math.cos(a) * d, z = Math.sin(a) * d, w = Rt * (.05 + .035 * r());
+    if (placed.some(p => Math.hypot(p[0] - x, p[1] - z) < (p[2] + w) * .8)) continue; placed.push([x, z, w]);
+    const tall = d < Rc * .45 && r() < .35, h = tall ? w * (1.8 + 1.4 * r()) : w * (.6 + .4 * r()), rot = r() * 3.14;
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, w * (tall ? 1 : 1.3)), tall ? blk : wall); b.position.set(x, Hp + h / 2, z); b.rotation.y = rot; mesh.add(b);
+    if (!tall) { const rf = new THREE.Mesh(new THREE.ConeGeometry(w * .86, w * .5, 4).rotateY(Math.PI / 4).scale(1, 1, 1.3), roof); rf.position.set(x, Hp + h + w * .25, z); rf.rotation.y = rot; mesh.add(rf); }
+  }
+  for (let k = 0; k < 14; k++) { const p = placed[(k * 3) % placed.length], l = sprite('#ffd98a', .8); l.scale.setScalar(Rt * .09); l.position.set(p[0], Hp + p[2] * .7, p[1]); mesh.add(l); }   // street lights
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(Rc * 1.12, Rt * .008, 6, 64).rotateX(Math.PI / 2), new THREE.MeshStandardMaterial({ color: accent, emissive: accent, emissiveIntensity: .9 })); rim.position.y = Hp + Rt * .012; mesh.add(rim);   // ring road, coloured by rank
+  const grp = new THREE.Group(); grp.add(mesh); grp.position.copy(P(it.lon, it.lat)).setY(GROUND - .001);
+  const pk = new THREE.Vector3(0, Hp + Rt * .3, 0);
+  const dot = sprite(accent, 1); dot.position.copy(pk); dot.visible = false; grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.copy(pk); beam.visible = false; grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.y = .012; grp.add(ring);
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(0, Hp * .55, 0); grp.add(halo);
+  const r2 = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r2() * 6.28, sp = .25 + r2() * .9; pv.push([Math.cos(a) * sp, .5 + r2() * 1.6, Math.sin(a) * sp, r2()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
+  scene.add(grp);
+  return { it, grp, mesh, Hh: Hp + Rt * .3, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .34, lift: Rt * .5, solo: 3.6 };
 }
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)
