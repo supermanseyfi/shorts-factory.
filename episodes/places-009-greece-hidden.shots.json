@@ -1,0 +1,196 @@
+[
+ {
+  "seg": 0,
+  "to": 0.36,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 113.2,
+  "vf": "crop=972:1728:1100:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.36,
+  "to": 0.68,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 80.6,
+  "vf": "crop=460:818:950:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.68,
+  "file": "footage/batch-1/gr_mycenae.webm",
+  "t0": 136.3,
+  "vf": "crop=484:860:1000:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Mycenae walk-through (gr_mycenae.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "to": 0.36,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 60.2,
+  "vf": "crop=460:818:380:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.36,
+  "to": 0.72,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 139.0,
+  "vf": "crop=460:818:730:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.72,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 132.15,
+  "vf": "crop=460:818:900:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "to": 0.35,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 143.1,
+  "vf": "crop=460:818:1200:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "from": 0.35,
+  "to": 0.67,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 162.6,
+  "vf": "crop=460:818:1050:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "from": 0.67,
+  "file": "footage/batch-1/gr_acrocorinth.webm",
+  "t0": 166.4,
+  "vf": "crop=460:818:1300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Acrocorinth walk-through (gr_acrocorinth.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "to": 0.35,
+  "file": "footage/batch-1/gr_mycenae.webm",
+  "t0": 59.5,
+  "vf": "crop=484:860:1060:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Mycenae walk-through (gr_mycenae.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.35,
+  "to": 0.7,
+  "file": "footage/batch-1/gr_mycenae.webm",
+  "t0": 121.4,
+  "vf": "crop=484:860:1100:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Mycenae walk-through (gr_mycenae.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.7,
+  "file": "footage/batch-1/gr_mycenae.webm",
+  "t0": 106.55,
+  "vf": "crop=484:860:740:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Mycenae walk-through (gr_mycenae.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "to": 0.5,
+  "file": "footage/batch-1/gr_mycenae.webm",
+  "t0": 100.2,
+  "vf": "crop=484:860:1150:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Mycenae walk-through (gr_mycenae.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "from": 0.5,
+  "file": "footage/batch-1/gr_mycenae.webm",
+  "t0": 296.7,
+  "vf": "crop=484:860:1300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Mycenae walk-through (gr_mycenae.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "to": 0.3,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 41.0,
+  "vf": "crop=972:1728:1900:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.3,
+  "to": 0.6,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 47.2,
+  "vf": "crop=972:1728:1900:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.6,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 84.0,
+  "vf": "crop=972:1728:1570:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "to": 0.47,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 62.3,
+  "vf": "crop=972:1728:1000:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.47,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 121.6,
+  "vf": "crop=972:1728:1400:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "to": 0.5,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 88.6,
+  "vf": "crop=972:1728:1570:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "from": 0.5,
+  "file": "footage/batch-1/gr_atreus.webm",
+  "t0": 117.6,
+  "vf": "crop=972:1728:1900:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Treasury of Atreus walk-through (gr_atreus.webm), Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ }
+]

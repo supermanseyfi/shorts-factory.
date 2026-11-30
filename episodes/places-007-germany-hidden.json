@@ -1,0 +1,60 @@
+{
+ "id": "places-007-germany-hidden",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.12
+ },
+ "title": [
+  "3 PLACES",
+  "IN GERMANY",
+  "TOURISTS MISS"
+ ],
+ "hook": {
+  "say": "Three places in Germany that most tourists never see. Number one is the mountain where an emperor is said to sleep."
+ },
+ "outro": {
+  "say": "Which one would you visit first? Tell us in the comments!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · GLEICHEN CASTLE · THURINGIA",
+   "say": "Number three: Gly-shen Castle, in Thurinjia. An emperor's army besieged it in 1088. Its counts left it in 1599.",
+   "cap": "Number three: Gleichen Castle, in Thuringia. An emperor's army besieged it in 1088. Its counts left it in 1599."
+  },
+  {
+   "rank": 5,
+   "era": "GLEICHEN · THE TWO-WIVED COUNT",
+   "say": "Legend says one count came home from a crusade with a second wife, a sultan's daughter."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · PILE DWELLINGS · LAKE CONSTANCE",
+   "say": "Number two: the pile dwellings of Lake Constance, at Oonter-ool-ding-en. 23 reconstructed houses stand on stilts over the water.",
+   "cap": "Number two: the pile dwellings of Lake Constance, at Unteruhldingen. 23 reconstructed houses stand on stilts over the water."
+  },
+  {
+   "rank": 3,
+   "era": "UNTERUHLDINGEN · SINCE 1922",
+   "say": "The first two were built in 1922, copying Stone Age and Bronze Age villages that are now World Heritage."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · KYFFHÄUSER MONUMENT · THURINGIA",
+   "say": "And number one: the Kiff-hoyzer Monument, in Thurinjia. 81 meters tall, built from 1890 to 1896 beside a ruined medieval castle.",
+   "cap": "And number one: the Kyffhäuser Monument, in Thuringia. 81 meters tall, built from 1890 to 1896 beside a ruined medieval castle."
+  },
+  {
+   "rank": 1,
+   "era": "KYFFHÄUSER · BARBAROSSA'S LEGEND",
+   "say": "Legend says Emperor Barbarossa sleeps under this mountain, his beard growing through a stone table."
+  }
+ ],
+ "sound": "water"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "places-009-greece-hidden",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "title": [
+  "3 PLACES",
+  "IN GREECE",
+  "TOURISTS MISS"
+ ],
+ "hook": {
+  "say": "Three places in Greece that most tourists miss. Number one is a stone dome built more than 3000 years ago."
+ },
+ "outro": {
+  "say": "Which one would you visit first? Tell us in the comments!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · ACROCORINTH · CORINTHIA",
+   "say": "Number three: Acrocorinth, the fortress rock above ancient Corinth. It rises more than 500 meters, and three gates lead up through its walls."
+  },
+  {
+   "rank": 5,
+   "era": "ACROCORINTH · MANY MASTERS",
+   "say": "Byzantines, Franks, Venetians and Ottomans all held this castle. Greek troops took it back in eighteen-twenty-three.",
+   "cap": "Byzantines, Franks, Venetians and Ottomans all held this castle. Greek troops took it back in 1823."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · MYCENAE · ARGOLIS",
+   "say": "Number two: My-seeny, the citadel that legend gives to King Agga-memnon. Its Lion Gate was built around twelve-fifty BC.",
+   "cap": "Number two: Mycenae, the citadel that legend gives to King Agamemnon. Its Lion Gate was built around 1250 BC."
+  },
+  {
+   "rank": 3,
+   "era": "MYCENAE · CYCLOPEAN WALLS",
+   "say": "The walls are called Cyclopean. Legend says only the Sigh-klo-peez, the one-eyed giants, could lift such stones.",
+   "cap": "The walls are called Cyclopean. Legend says only the Cyclopes, the one-eyed giants, could lift such stones."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · TREASURY OF ATREUS · MYCENAE",
+   "say": "And number one: the Treasury of Aitreeus, a beehive tomb beside My-seeny, built around twelve-fifty BC. Its stone dome is about 13 meters high.",
+   "cap": "And number one: the Treasury of Atreus, a beehive tomb beside Mycenae, built around 1250 BC. Its stone dome is about 13 meters high."
+  },
+  {
+   "rank": 1,
+   "era": "TREASURY OF ATREUS · THE 120-TON STONE",
+   "say": "The stone above its doorway weighs about 120 tons. And no one knows for sure who was buried here."
+  }
+ ],
+ "sound": "water"
+}

@@ -1,0 +1,186 @@
+[
+ {
+  "seg": 0,
+  "to": 0.333,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 25.0,
+  "vf": "crop=458:814:810:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/it_angera.webm",
+  "t0": 182.0,
+  "vf": "crop=606:1078:300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Rocca di Angera FPV, anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.667,
+  "file": "footage/batch-1/it_tropea.webm",
+  "t0": 174.0,
+  "vf": "crop=606:1078:1250:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Tropea drone, Swedrone, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "to": 0.333,
+  "file": "footage/batch-1/it_angera.webm",
+  "t0": 140.5,
+  "vf": "crop=606:1078:780:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Rocca di Angera FPV, anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/it_angera.webm",
+  "t0": 162.0,
+  "vf": "crop=606:1078:0:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Rocca di Angera FPV, anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.667,
+  "file": "footage/batch-1/it_angera.webm",
+  "t0": 178.2,
+  "vf": "crop=606:1078:300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Rocca di Angera FPV, anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "to": 0.5,
+  "file": "footage/batch-1/it_angera.webm",
+  "t0": 149.0,
+  "vf": "crop=606:1078:1150:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Rocca di Angera FPV, anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "from": 0.5,
+  "file": "footage/batch-1/it_angera.webm",
+  "t0": 184.3,
+  "vf": "crop=606:1078:520:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Rocca di Angera FPV, anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "to": 0.5,
+  "file": "footage/batch-1/it_tropea.webm",
+  "t0": 22.0,
+  "vf": "crop=606:1078:1000:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Tropea drone, Swedrone, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.5,
+  "file": "footage/batch-1/it_tropea.webm",
+  "t0": 239.0,
+  "vf": "crop=606:1078:560:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Tropea drone, Swedrone, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "to": 0.5,
+  "file": "footage/batch-1/it_tropea.webm",
+  "t0": 165.0,
+  "vf": "crop=606:1078:1150:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Tropea drone, Swedrone, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "from": 0.5,
+  "file": "footage/batch-1/it_tropea.webm",
+  "t0": 201.0,
+  "vf": "crop=606:1078:560:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Tropea drone, Swedrone, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "to": 0.333,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 1.5,
+  "vf": "crop=458:814:1040:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 14.5,
+  "vf": "crop=458:814:1070:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.667,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 51.2,
+  "vf": "crop=458:814:1150:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "to": 0.333,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 62.1,
+  "vf": "crop=458:814:540:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 92.0,
+  "vf": "crop=458:814:615:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.667,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 98.2,
+  "vf": "crop=458:814:580:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "to": 0.5,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 86.2,
+  "vf": "crop=458:814:1075:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "from": 0.5,
+  "file": "footage/batch-1/it_dolomites.webm",
+  "t0": 132.0,
+  "vf": "crop=458:814:960:133,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Dolomites time-lapse, LIGHTCATCHER Sas / Kurt Moser, CC BY 3.0, Wikimedia Commons"
+ }
+]

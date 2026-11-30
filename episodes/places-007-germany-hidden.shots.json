@@ -1,0 +1,186 @@
+[
+ {
+  "seg": 0,
+  "to": 0.4,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 50.4,
+  "vf": "crop=1214:2158:1800:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.4,
+  "to": 0.7,
+  "file": "footage/batch-1/de_gleichen.webm",
+  "t0": 31.5,
+  "vf": "crop=606:1078:620:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Burg Gleichen drone (de_gleichen.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.7,
+  "file": "footage/batch-1/de_pfahlbauten.webm",
+  "t0": 37.2,
+  "vf": "crop=606:1078:880:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1:gamma=1.15",
+  "credit": "Pfahlbauten Unteruhldingen drone (de_pfahlbauten.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "to": 0.34,
+  "file": "footage/batch-1/de_gleichen.webm",
+  "t0": 35.0,
+  "vf": "crop=606:1078:600:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Burg Gleichen drone (de_gleichen.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.34,
+  "to": 0.67,
+  "file": "footage/batch-1/de_gleichen.webm",
+  "t0": 17.6,
+  "vf": "crop=606:1078:400:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Burg Gleichen drone (de_gleichen.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.67,
+  "file": "footage/batch-1/de_gleichen.webm",
+  "t0": 55.4,
+  "vf": "crop=606:1078:660:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Burg Gleichen drone (de_gleichen.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "to": 0.5,
+  "file": "footage/batch-1/de_gleichen.webm",
+  "t0": 25.6,
+  "vf": "crop=606:1078:560:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Burg Gleichen drone (de_gleichen.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "from": 0.5,
+  "file": "footage/batch-1/de_gleichen.webm",
+  "t0": 61.0,
+  "vf": "crop=606:1078:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Burg Gleichen drone (de_gleichen.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "to": 0.3,
+  "file": "footage/batch-1/de_pfahlbauten.webm",
+  "t0": 51.85,
+  "vf": "crop=606:1078:560:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1:gamma=1.15",
+  "credit": "Pfahlbauten Unteruhldingen drone (de_pfahlbauten.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.3,
+  "to": 0.76,
+  "file": "footage/batch-1/de_pfahlbauten.webm",
+  "t0": 46.45,
+  "vf": "crop=606:1078:600:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1:gamma=1.15",
+  "credit": "Pfahlbauten Unteruhldingen drone (de_pfahlbauten.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.76,
+  "file": "footage/batch-1/de_pfahlbauten.webm",
+  "t0": 54.42,
+  "vf": "crop=606:1078:860:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1:gamma=1.15",
+  "credit": "Pfahlbauten Unteruhldingen drone (de_pfahlbauten.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "to": 0.5,
+  "file": "footage/batch-1/de_pfahlbauten.webm",
+  "t0": 25.0,
+  "vf": "crop=606:1078:650:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Pfahlbauten Unteruhldingen drone (de_pfahlbauten.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "from": 0.5,
+  "file": "footage/batch-1/de_pfahlbauten.webm",
+  "t0": 13.0,
+  "vf": "crop=606:1078:600:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Pfahlbauten Unteruhldingen drone (de_pfahlbauten.webm), André Götzmann / Deutsche Welle, CC BY 4.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "to": 0.37,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 34.0,
+  "vf": "crop=1214:2158:1340:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.37,
+  "to": 0.63,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 132.3,
+  "vf": "crop=1214:2158:1150:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.63,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 111.3,
+  "vf": "crop=1214:2158:1400:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "to": 0.5,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 126.0,
+  "vf": "crop=1214:2158:2500:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.5,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 116.0,
+  "vf": "crop=1214:2158:1950:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "to": 0.5,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 26.0,
+  "vf": "crop=1214:2158:1070:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "from": 0.5,
+  "file": "footage/batch-1/de_kyffhauser.webm",
+  "t0": 39.0,
+  "vf": "crop=1214:2158:1457:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kyffhäuser Monument FPV (de_kyffhauser.webm), anotherview, CC BY 3.0, Wikimedia Commons"
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "id": "places-010-britain-castles",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "title": [
+  "3 CASTLES",
+  "IN BRITAIN",
+  "WITH A STORY"
+ ],
+ "hook": {
+  "say": "Three castles in Britain, each with a story. Number one stands on an ancient volcano."
+ },
+ "outro": {
+  "say": "Which story surprised you most? Tell us in the comments!"
+ },
+ "outroLines": [
+  "WHICH STORY?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · KENILWORTH CASTLE · WARWICKSHIRE",
+   "say": "Number three: Kenilworth Castle, in Warwickshire. In 1266, it held out for six months, one of the longest sieges of medieval England."
+  },
+  {
+   "rank": 5,
+   "era": "KENILWORTH · A QUEEN'S VISIT, 1575",
+   "say": "In 1575, Robert Dudley hosted Queen Elizabeth the First here for 19 days, and laid out a garden for her visit."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · URQUHART CASTLE · LOCH NESS",
+   "say": "Number two: Urkert Castle, on Loch Ness. In the Wars of Independence, it passed between Scots and English more than once.",
+   "cap": "Number two: Urquhart Castle, on Loch Ness. In the Wars of Independence, it passed between Scots and English more than once."
+  },
+  {
+   "rank": 3,
+   "era": "URQUHART · BLOWN UP, 1692",
+   "say": "In 1692, the last soldiers to leave blew up the gatehouse, so nobody could use it again."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · EDINBURGH CASTLE · SCOTLAND",
+   "say": "And number one: Edinburgh Castle. It stands on the plug of a volcano that erupted about 340 million years ago."
+  },
+  {
+   "rank": 1,
+   "era": "EDINBURGH CASTLE · CASTLE ROCK",
+   "say": "Inside, Saint Margaret's Chapel, built around 1130, is the oldest surviving building in Edinburgh. And since 1861, a gun fires here at one o'clock."
+  }
+ ],
+ "sound": "water"
+}

@@ -1,0 +1,216 @@
+[
+ {
+  "seg": 0,
+  "to": 0.333,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 310.5,
+  "vf": "crop=484:860:420:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 38,
+  "vf": "crop=1138:2024:1060:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 0,
+  "from": 0.667,
+  "file": "footage/batch-1/uk_urquhart.webm",
+  "t0": 349,
+  "vf": "crop=484:860:390:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Urquhart Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "to": 0.333,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 2,
+  "vf": "crop=1138:2024:1160:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 11,
+  "vf": "crop=1138:2024:1000:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 1,
+  "from": 0.667,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 44,
+  "vf": "crop=1138:2024:1060:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "to": 0.333,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 57,
+  "vf": "crop=1138:2024:300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 5.5,
+  "vf": "crop=1138:2024:2200:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 2,
+  "from": 0.667,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 61,
+  "vf": "crop=1138:2024:2100:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "to": 0.333,
+  "file": "footage/batch-1/uk_urquhart.webm",
+  "t0": 351.5,
+  "vf": "crop=484:860:390:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Urquhart Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/uk_urquhart.webm",
+  "t0": 76,
+  "vf": "crop=484:860:850:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Urquhart Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 3,
+  "from": 0.667,
+  "file": "footage/batch-1/uk_urquhart.webm",
+  "t0": 212.5,
+  "vf": "crop=484:860:300:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Urquhart Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "to": 0.5,
+  "file": "footage/batch-1/uk_urquhart.webm",
+  "t0": 94,
+  "vf": "crop=484:860:700:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Urquhart Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 4,
+  "from": 0.5,
+  "file": "footage/batch-1/uk_urquhart.webm",
+  "t0": 127,
+  "vf": "crop=484:860:250:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Urquhart Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "to": 0.333,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 26.5,
+  "vf": "crop=484:860:530:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.333,
+  "to": 0.667,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 91,
+  "vf": "crop=484:860:560:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 5,
+  "from": 0.667,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 308.6,
+  "vf": "crop=484:860:700:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "to": 0.27,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 205,
+  "vf": "crop=484:860:610:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.27,
+  "to": 0.47,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 242.05,
+  "vf": "crop=484:860:900:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.47,
+  "to": 0.73,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 112.2,
+  "vf": "crop=484:860:1150:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 6,
+  "from": 0.73,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 282,
+  "vf": "crop=484:860:700:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "to": 0.5,
+  "file": "footage/batch-1/uk_edinburgh.webm",
+  "t0": 123,
+  "vf": "crop=484:860:700:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Edinburgh Castle, Le Monde en Vidéo, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "seg": 7,
+  "from": 0.5,
+  "file": "footage/batch-1/uk_kenilworth.webm",
+  "t0": 40.5,
+  "vf": "crop=1138:2024:1060:0,",
+  "grade": "eq=contrast=1.06:saturation=1.1",
+  "credit": "Kenilworth Castle drone, ThePsychoNBK, CC BY 3.0, Wikimedia Commons"
+ }
+]

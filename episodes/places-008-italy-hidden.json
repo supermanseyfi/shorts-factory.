@@ -1,0 +1,50 @@
+{
+ "id": "places-008-italy-hidden",
+ "template": "story-footage",
+ "lang": "en-US",
+ "voice": {"name": "af_heart", "speed": 1.1},
+ "title": ["3 PLACES", "IN ITALY", "TOURISTS MISS"],
+ "hook": {
+  "say": "Three places in Italy that most tourists never see. Number one is a mountain range that was once a tropical sea."
+ },
+ "outro": {
+  "say": "Which one would you visit first? Tell us in the comments!"
+ },
+ "outroLines": ["WHICH ONE FIRST?", "COMMENT BELOW"],
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · ROCCA DI ANGERA · LAKE MAGGIORE",
+   "say": "Number three: the Rocka dee Ahn-jaira, a castle above Lake Mahjoray. The Borro-mayo family bought it in 1449, and they still own it today.",
+   "cap": "Number three: the Rocca di Angera, a castle above Lake Maggiore. The Borromeo family bought it in 1449, and they still own it today."
+  },
+  {
+   "rank": 5,
+   "era": "ANGERA · DOLL MUSEUM, 1988",
+   "say": "Inside is a museum of dolls and toys, founded in 1988, with more than a thousand dolls on display."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · TROPEA · CALABRIA",
+   "say": "Number two: Tro-paya, in Calabria. Its old town stands on the edge of a cliff, straight above the beach.",
+   "cap": "Number two: Tropea, in Calabria. Its old town stands on the edge of a cliff, straight above the beach."
+  },
+  {
+   "rank": 3,
+   "era": "TROPEA · COAST OF THE GODS",
+   "say": "According to local legend, Hercules himself founded the town. Today, it is famous for its sweet red onions."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · THE DOLOMITES · NORTHERN ITALY",
+   "say": "And number one: the Dolomites. About 250 million years ago, this was a warm tropical sea, and these rocks began as reefs and atolls."
+  },
+  {
+   "rank": 1,
+   "era": "DOLOMITES · 18 PEAKS OVER 3,000 M",
+   "say": "Today, 18 peaks rise above 3000 meters. At sunrise and sunset, the pale rock glows red and pink.",
+   "cap": "Today, 18 peaks rise above 3,000 meters. At sunrise and sunset, the pale rock glows red and pink."
+  }
+ ],
+ "sound": "water"
+}
