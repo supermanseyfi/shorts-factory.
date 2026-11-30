@@ -68,3 +68,15 @@ The owner's standing instruction is to always choose the safest way. For any rea
 5. Credit: every video's description carries a credit line per author: name, "via Wikimedia Commons", licence name and URL, "Cropped and edited".
 6. Record the source file, author and licence of every clip in the commit message or the shots file.
 7. Facts: two sources per claim where possible; word unverified or disputed claims cautiously and report them.
+
+## Animated explainers with no footage (template `underground`)
+
+    python3 build_underground.py episodes/ug-NNN-<slug>.json [--keep-voice] [--stills t1,t2]
+
+Used when safe footage does not exist (first case: underground cities). Everything on screen is drawn in code by
+template/underground/scenes.js: a map of Türkiye that zooms to each site, then a cut-away cross-section with stat cards.
+The episode has the story fields (title, hook, items with era/say/cap, outro, `"sound": "water"`) plus `map` and
+`ug.sites` [{key, name, place, lon, lat}]. Segments: 0 hook map · 1,3,5 locate a site and first look below ground · 2,4,6 detail · 7 outro map.
+Each site `key` has its own drawing function in `cross` (aydintepe, sarayini, matiate so far); a new site needs a new one.
+Animations are timed to spoken words with `wordT(segment, /regex/)`, so keep the cue words (years, numbers, feature names) in the captions.
+The cut-aways are illustrations, not surveyed plans: only show numbers and features that are sourced, and say so in the description.

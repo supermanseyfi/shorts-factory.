@@ -1,0 +1,96 @@
+{
+ "id": "ug-001-turkiye-underground-cities",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 HIDDEN",
+  "UNDERGROUND",
+  "CITIES"
+ ],
+ "hook": {
+  "say": "Three underground cities in Turkey that are not in Cappadocia. Number one may have sheltered 70000 people.",
+  "cap": "Three underground cities in Turkey that are not in Cappadocia. Number one may have sheltered 70,000 people."
+ },
+ "outro": {
+  "say": "Which one would you go down into first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "sites": [
+   {
+    "key": "aydintepe",
+    "name": "Aydıntepe",
+    "place": "Bayburt",
+    "lon": 40.14,
+    "lat": 40.39
+   },
+   {
+    "key": "sarayini",
+    "name": "Sarayini",
+    "place": "Konya",
+    "lon": 32.41,
+    "lat": 38.26
+   },
+   {
+    "key": "matiate",
+    "name": "Matiate",
+    "place": "Mardin",
+    "lon": 41.37,
+    "lat": 37.42
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · AYDINTEPE · BAYBURT",
+   "say": "Number three: Eye-din-teh-peh, in Bye-boort. Builders stumbled on it in 1988, just a few meters under the town.",
+   "cap": "Number three: Aydıntepe, in Bayburt. Builders stumbled on it in 1988, just a few meters under the town."
+  },
+  {
+   "rank": 5,
+   "era": "AYDINTEPE · THE GALLERIES",
+   "say": "About a kilometer of galleries is cut into the rock, each one a meter wide and two meters high. A round stone door could seal it from inside."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · SARAYINI · KONYA",
+   "say": "Number two: Sah-rah-yee-nee, under the plains of Konya. 30 chambers have been found so far, spread over 20000 square meters.",
+   "cap": "Number two: Sarayini, under the plains of Konya. 30 chambers have been found so far, spread over 20,000 square meters."
+  },
+  {
+   "rank": 3,
+   "era": "SARAYINI · LIFE BELOW",
+   "say": "It has wells, workshops, chimneys and lamp niches. Archaeologists say it may be the largest underground city in Turkey by floor area."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · MATIATE · MARDIN",
+   "say": "And number one: Mah-tee-ah-teh, beneath the old town of Mid-yaht. Workers found a hidden cave here in 2020.",
+   "cap": "And number one: Matiate, beneath the old town of Midyat. Workers found a hidden cave here in 2020."
+  },
+  {
+   "rank": 1,
+   "era": "MATIATE · UNDER MIDYAT",
+   "say": "About 50 rooms have been cleared, thought to be less than 5 percent of the city. At its peak, it may have sheltered up to 70000 people.",
+   "cap": "About 50 rooms have been cleared, thought to be less than 5 percent of the city. At its peak, it may have sheltered up to 70,000 people."
+  }
+ ]
+}
