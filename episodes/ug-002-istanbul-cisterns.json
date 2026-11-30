@@ -1,0 +1,353 @@
+{
+ "id": "ug-002-istanbul-cisterns",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   33.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 HIDDEN",
+  "CISTERNS UNDER",
+  "ISTANBUL"
+ ],
+ "hook": {
+  "say": "Three giant water tanks are hidden under the streets of Istanbul. Number one holds up its roof with 336 columns."
+ },
+ "outro": {
+  "say": "Which one would you walk through first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "ring": {
+   "lon": 28.97,
+   "lat": 41.01,
+   "r": 40,
+   "text": ""
+  },
+  "dotsAt": "^istanbul",
+  "sites": [
+   {
+    "key": "theodosius",
+    "name": "Theodosius",
+    "place": "Istanbul",
+    "lon": 28.972,
+    "lat": 41.007,
+    "label": [
+     200,
+     0
+    ],
+    "zoom": 1.15,
+    "skyline": "oldtown",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "2010"
+    },
+    "layout": {
+     "type": "cistern",
+     "cols": 5,
+     "depth": 80,
+     "height": 370,
+     "water": 0.22,
+     "seed": 3
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "430",
+      "big": "BUILT AROUND 430",
+      "small": "UNDER EMPEROR THEODOSIUS II",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 76,
+      "until": "2010"
+     },
+     {
+      "cue": "stat",
+      "at": "2010",
+      "big": "FOUND AGAIN IN 2010",
+      "small": "HIDDEN UNDER A BUILDING",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 72
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "^thirty",
+      "to": 32,
+      "over": 1.6,
+      "big": "{n} COLUMNS",
+      "small": "MARBLE · ABOUT 10 m TALL",
+      "pos": [
+       540,
+       1300
+      ],
+      "until": "water"
+     },
+     {
+      "cue": "ruler",
+      "at": "ten",
+      "label": "ABOUT 10 m",
+      "ticks": 5
+     },
+     {
+      "cue": "stat",
+      "at": "valens",
+      "big": "VALENS AQUEDUCT",
+      "small": "BROUGHT THE WATER IN",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 64
+     }
+    ],
+    "litA": 1,
+    "litB": 1
+   },
+   {
+    "key": "binbirdirek",
+    "name": "Binbirdirek",
+    "place": "Istanbul",
+    "lon": 28.974,
+    "lat": 41.008,
+    "label": [
+     215,
+     56
+    ],
+    "zoom": 1.15,
+    "skyline": "oldtown",
+    "find": {
+     "kind": "beam",
+     "x": 760
+    },
+    "layout": {
+     "type": "cistern",
+     "cols": 8,
+     "depth": 80,
+     "height": 410,
+     "water": 0.12,
+     "stacked": true,
+     "seed": 5
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "^one$",
+      "big": "“1001 COLUMNS”",
+      "small": "WHAT THE NAME MEANS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80,
+      "until": "real"
+     },
+     {
+      "cue": "count",
+      "at": "real",
+      "from": 1001,
+      "to": 224,
+      "over": 1.4,
+      "big": "{n} COLUMNS",
+      "small": "THE REAL NUMBER",
+      "pos": [
+       540,
+       1300
+      ],
+      "light": false
+     }
+    ],
+    "B": [
+     {
+      "cue": "callout",
+      "at": "stacked",
+      "text": "TWO COLUMNS, ONE RING",
+      "target": [
+       540,
+       925
+      ],
+      "label": [
+       540,
+       1290
+      ],
+      "until": "40,000"
+     },
+     {
+      "cue": "count",
+      "at": "40,000",
+      "to": 40000,
+      "step": 1000,
+      "over": 1.6,
+      "big": "{n} m³",
+      "small": "OF WATER",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "light": false
+     }
+    ],
+    "litA": 1,
+    "litB": 1
+   },
+   {
+    "key": "basilica",
+    "name": "Basilica Cistern",
+    "place": "Istanbul",
+    "lon": 28.978,
+    "lat": 41.008,
+    "label": [
+     195,
+     112
+    ],
+    "zoom": 1.15,
+    "skyline": "oldtown",
+    "find": {
+     "kind": "beam",
+     "x": 220
+    },
+    "layout": {
+     "type": "cistern",
+     "cols": 12,
+     "depth": 80,
+     "height": 390,
+     "water": 0.3,
+     "heads": [
+      9,
+      10
+     ],
+     "seed": 9
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "justinian",
+      "big": "6TH CENTURY",
+      "small": "BUILT UNDER EMPEROR JUSTINIAN",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "until": "longer"
+     },
+     {
+      "cue": "stat",
+      "at": "longer",
+      "big": "138 m LONG",
+      "small": "LONGER THAN A FOOTBALL FIELD",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 88
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "^336",
+      "to": 336,
+      "over": 2.2,
+      "big": "{n} COLUMNS",
+      "small": "12 ROWS OF 28",
+      "pos": [
+       540,
+       1300
+      ],
+      "until": "80,000"
+     },
+     {
+      "cue": "count",
+      "at": "80,000",
+      "to": 80000,
+      "step": 1000,
+      "over": 1.6,
+      "big": "{n} m³",
+      "small": "OF WATER",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 96,
+      "light": false,
+      "until": "two"
+     },
+     {
+      "cue": "callout",
+      "at": "medusa",
+      "feature": "heads",
+      "text": "MEDUSA HEADS",
+      "target": [
+       800,
+       1100
+      ],
+      "label": [
+       600,
+       1290
+      ]
+     }
+    ],
+    "litA": 1,
+    "litB": 1
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · THEODOSIUS CISTERN",
+   "say": "Number three: the Theodosius Cistern. It was built around the year 430, then lay forgotten under a building until 2010."
+  },
+  {
+   "rank": 5,
+   "era": "THEODOSIUS · THE COLUMNS",
+   "say": "Thirty two marble columns, each around ten meters tall, hold up the roof. Its water came in along the Valens Aqueduct."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · BINBIRDIREK CISTERN",
+   "say": "Number two: Bin-beer-dee-rek. The name means one thousand and one columns, but the real number is 224.",
+   "cap": "Number two: Binbirdirek. The name means one thousand and one columns, but the real number is 224."
+  },
+  {
+   "rank": 3,
+   "era": "BINBIRDIREK · DOUBLE COLUMNS",
+   "say": "Each one is two columns stacked together and joined by a stone ring. It could hold about 40000 cubic meters of water.",
+   "cap": "Each one is two columns stacked together and joined by a stone ring. It could hold about 40,000 cubic meters of water."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · BASILICA CISTERN",
+   "say": "And number one: the Basilica Cistern, built under Emperor Justinian in the sixth century. It is longer than a football field."
+  },
+  {
+   "rank": 1,
+   "era": "BASILICA · 336 COLUMNS",
+   "say": "336 columns stand in twelve rows, and it could hold 80000 cubic meters of water. Two of them rest on giant heads of Medusa.",
+   "cap": "336 columns stand in twelve rows, and it could hold 80,000 cubic meters of water. Two of them rest on giant heads of Medusa."
+  }
+ ]
+}

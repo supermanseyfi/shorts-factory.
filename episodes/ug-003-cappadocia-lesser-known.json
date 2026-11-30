@@ -1,0 +1,294 @@
+{
+ "id": "ug-003-cappadocia-lesser-known",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 MORE",
+  "UNDERGROUND",
+  "CITIES"
+ ],
+ "hook": {
+  "say": "Everyone goes to Deh-reen-koo-yoo. But Cappadocia hides three more underground cities that most visitors never see.",
+  "cap": "Everyone goes to Derinkuyu. But Cappadocia hides three more underground cities that most visitors never see."
+ },
+ "outro": {
+  "say": "Which one would you explore first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "sites": [
+   {
+    "key": "tatlarin",
+    "name": "Tatlarin",
+    "place": "Nevşehir",
+    "lon": 34.47,
+    "lat": 38.63,
+    "label": [
+     -170,
+     -40
+    ],
+    "zoom": 1.25,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "1991"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "grid",
+     "tiers": 2,
+     "cols": 6,
+     "seed": 4
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "1991",
+      "big": "OPENED IN 1991",
+      "small": "WEST OF NEVŞEHIR",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "large",
+      "big": "BIG ROOMS",
+      "small": "AND MANY FOOD STORES",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "until": "rare"
+     },
+     {
+      "cue": "callout",
+      "at": "toilets",
+      "feature": "toilet",
+      "room": 9,
+      "text": "TOILETS",
+      "label": [
+       540,
+       1290
+      ]
+     }
+    ]
+   },
+   {
+    "key": "gaziemir",
+    "name": "Gaziemir",
+    "place": "Aksaray",
+    "lon": 34.45,
+    "lat": 38.32,
+    "label": [
+     -160,
+     70
+    ],
+    "zoom": 1.25,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 540,
+     "at": "2007"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "cluster",
+     "count": 16,
+     "cy": 860,
+     "rx": 330,
+     "ry": 130,
+     "seed": 12
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2007",
+      "big": "OPENED IN 2007",
+      "small": "NEAR GÜZELYURT",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "callout",
+      "at": "court",
+      "feature": "court",
+      "room": 0,
+      "text": "CENTRAL COURT",
+      "label": [
+       300,
+       1250
+      ],
+      "until": "camel"
+     },
+     {
+      "cue": "callout",
+      "at": "winery",
+      "feature": "winery",
+      "room": 5,
+      "text": "WINERY",
+      "label": [
+       780,
+       1250
+      ],
+      "until": "camel"
+     },
+     {
+      "cue": "stat",
+      "at": "camel",
+      "big": "CAMEL BONES",
+      "small": "AN UNDERGROUND INN FOR CARAVANS?",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ]
+   },
+   {
+    "key": "ozkonak",
+    "name": "Özkonak",
+    "place": "Nevşehir",
+    "lon": 34.84,
+    "lat": 38.81,
+    "label": [
+     150,
+     -50
+    ],
+    "zoom": 0.95,
+    "skyline": "town",
+    "find": {
+     "kind": "beam",
+     "x": 240,
+     "at": "1972"
+    },
+    "litA": 0.2,
+    "litB": 0.1,
+    "panAt": 5000,
+    "layout": {
+     "type": "levels",
+     "levels": 10,
+     "spacing": 62,
+     "seed": 6
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "1972",
+      "big": "FOUND IN 1972",
+      "small": "BY A VILLAGER",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "^ten",
+      "to": 10,
+      "from": 1,
+      "over": 3.2,
+      "big": "{n} FLOORS",
+      "small": "ABOUT 40 m DEEP",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 92,
+      "until": "only"
+     },
+     {
+      "cue": "stat",
+      "at": "four",
+      "big": "ONLY 4 OPEN",
+      "small": "TO VISITORS",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88,
+      "until": "holes"
+     },
+     {
+      "cue": "stat",
+      "at": "holes",
+      "big": "HOLES IN THE ROOF",
+      "small": "SAID TO BE FOR POURING HOT OIL",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 70
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · TATLARIN · NEVŞEHIR",
+   "say": "Number three: Taht-lah-rin, cut into a hill west of Nev-sheh-heer. It only opened to visitors in 1991.",
+   "cap": "Number three: Tatlarin, cut into a hill west of Nevşehir. It only opened to visitors in 1991."
+  },
+  {
+   "rank": 5,
+   "era": "TATLARIN · A RARE FIND",
+   "say": "Its rooms are unusually large, with many food stores. And it has something very rare in these cities: toilets."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · GAZIEMIR · AKSARAY",
+   "say": "Number two: Gah-zee-eh-meer, near Goo-zel-yoort. It opened in 2007, and it is not laid out like the others.",
+   "cap": "Number two: Gaziemir, near Güzelyurt. It opened in 2007, and it is not laid out like the others."
+  },
+  {
+   "rank": 3,
+   "era": "GAZIEMIR · THE CARAVAN STOP",
+   "say": "Wide gates lead to a central court, with a winery and two churches. Camel bones found here suggest it was an underground inn for caravans."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · ÖZKONAK · NEVŞEHIR",
+   "say": "And number one: Urz-ko-nahk, north of Ah-vah-nos. A villager found it in 1972, while working his land.",
+   "cap": "And number one: Özkonak, north of Avanos. A villager found it in 1972, while working his land."
+  },
+  {
+   "rank": 1,
+   "era": "ÖZKONAK · TEN FLOORS",
+   "say": "It has ten floors, reaching about 40 meters down, but only four are open. Holes in the tunnel roofs are said to be for pouring hot oil on attackers."
+  }
+ ]
+}

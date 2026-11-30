@@ -80,3 +80,13 @@ The episode has the story fields (title, hook, items with era/say/cap, outro, `"
 Each site `key` has its own drawing function in `cross` (aydintepe, sarayini, matiate so far); a new site needs a new one.
 Animations are timed to spoken words with `wordT(segment, /regex/)`, so keep the cue words (years, numbers, feature names) in the captions.
 The cut-aways are illustrations, not surveyed plans: only show numbers and features that are sourced, and say so in the description.
+
+### Underground episodes as data (no code needed)
+
+A site in `ug.sites` with a `layout` is drawn by the generic renderer in `template/underground/scenes.js`; without one it falls back to the hand-drawn pilot scenes.
+`layout.type`: `galleries` (one long passage with side rooms), `grid` (tiers x cols), `cluster` (count, cy, rx, ry), `levels` (levels, spacing) or `cistern` (cols, depth, height, water, `stacked`, `heads`).
+Each site has cue lists `A` (arrival) and `B` (detail), timed to a caption word with `at` (a regex) and hidden again with `until`:
+`stat` {big, small, pos, size}, `count` {to, from, over, big with {n}, step, light}, `callout` {text, room | target, label, feature}, `bubble`, `zoomout`, `ruler`.
+Other site keys: `zoom`, `skyline` (town | plain | oldtown), `find` {kind, x, at}, `litA`, `litB`, `label` (hook-map label offset). Episode keys: `ug.ring`, `ug.dotsAt`.
+Keep the last title line to one word, put stat cards at y 1300 (below the cut-away) or y 400 (in the sky), and check with `tools/ug_sheet.sh t1,t2,...` before a full render.
+See `episodes/ug-002-istanbul-cisterns.json` and `episodes/ug-003-cappadocia-lesser-known.json`.
