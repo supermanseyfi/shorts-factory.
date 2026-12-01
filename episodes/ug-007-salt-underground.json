@@ -1,0 +1,262 @@
+{
+ "id": "ug-007-salt-underground",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   36.0,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 MINES",
+  "CARVED IN",
+  "SALT"
+ ],
+ "hook": {
+  "say": "Turkey hides huge rooms carved out of salt. In number one, a donkey is said to have lain preserved for 200 years."
+ },
+ "outro": {
+  "say": "Which one would you walk into first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "ring": null,
+  "dotsAt": "^salt",
+  "sites": [
+   {
+    "key": "tuzkoy",
+    "name": "Tuzköy",
+    "place": "Nevşehir",
+    "lon": 34.46,
+    "lat": 38.77,
+    "label": [
+     -150,
+     70
+    ],
+    "zoom": 1.2,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "800"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "galleries",
+     "rooms": 4,
+     "seed": 5
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "800",
+      "big": "ABOUT 800 YEARS",
+      "small": "SALT IS SAID TO HAVE BEEN DUG HERE",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "700",
+      "big": "ABOUT 700 m",
+      "small": "OF TUNNEL, SOME 85 m DOWN",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "until": "working"
+     },
+     {
+      "cue": "stat",
+      "at": "working",
+      "big": "STILL A WORKING MINE",
+      "small": "THE OWNER HOPES FOR HEALTH VISITORS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 68
+     }
+    ]
+   },
+   {
+    "key": "tuzluca",
+    "name": "Tuzluca",
+    "place": "Iğdır",
+    "lon": 43.67,
+    "lat": 40.05,
+    "label": [
+     -150,
+     -50
+    ],
+    "zoom": 1.2,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "2021"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "grid",
+     "tiers": 2,
+     "cols": 5,
+     "seed": 8
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2021",
+      "big": "OPENED IN 2021",
+      "small": "OLD MINE GALLERIES IN A SALT MOUNTAIN",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "12",
+      "big": "ABOUT 12 °C",
+      "small": "ALL YEAR, EVEN IN SUMMER",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 88,
+      "until": "hoping"
+     },
+     {
+      "cue": "stat",
+      "at": "hoping",
+      "big": "SALTY AIR",
+      "small": "VISITORS HOPE IT HELPS THEIR BREATHING",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ]
+   },
+   {
+    "key": "cankiri",
+    "name": "Çankırı",
+    "place": "Çankırı",
+    "lon": 33.76,
+    "lat": 40.54,
+    "label": [
+     -150,
+     -50
+    ],
+    "zoom": 1.1,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "5,000"
+    },
+    "litA": 0.4,
+    "layout": {
+     "type": "grid",
+     "tiers": 3,
+     "cols": 6,
+     "seed": 3
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "5,000",
+      "big": "5,000 YEARS?",
+      "small": "SAID TO GO BACK TO THE HITTITES",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 88
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "150",
+      "big": "ABOUT 150 m",
+      "small": "UNDERGROUND",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 88,
+      "until": "donkey"
+     },
+     {
+      "cue": "callout",
+      "at": "donkey",
+      "room": 14,
+      "text": "THE SALT DONKEY",
+      "label": [
+       540,
+       1250
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · TUZKÖY · NEVŞEHIR",
+   "say": "Number three: Tooz-koy, near Gool-sheh-heer in Cappadocia. Salt is said to have been dug here for about 800 years.",
+   "cap": "Number three: Tuzköy, near Gülşehir in Cappadocia. Salt is said to have been dug here for about 800 years."
+  },
+  {
+   "rank": 5,
+   "era": "TUZKÖY · STILL WORKING",
+   "say": "A tunnel about 700 meters long drops some 85 meters down. It is still a working mine, and the owner hopes to welcome health visitors."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · TUZLUCA · IĞDIR",
+   "say": "Number two: Tooz-loo-jah, under a salt mountain in Uh-deer. These old mine galleries opened to visitors in 2021.",
+   "cap": "Number two: Tuzluca, under a salt mountain in Iğdır. These old mine galleries opened to visitors in 2021."
+  },
+  {
+   "rank": 3,
+   "era": "TUZLUCA · COOL ALL YEAR",
+   "say": "Inside it stays near 12 degrees all year, even in summer heat. Visitors come hoping the salty air helps their breathing."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · ÇANKIRI SALT CAVE",
+   "say": "And number one: Chahn-kuh-ruh. Salt is said to have been mined here for 5000 years, since the time of the Hittites.",
+   "cap": "And number one: Çankırı. Salt is said to have been mined here for 5,000 years, since the time of the Hittites."
+  },
+  {
+   "rank": 1,
+   "era": "ÇANKIRI · THE SALT DONKEY",
+   "say": "Its halls lie about 150 meters underground. One holds a donkey, said to be 200 years old, kept whole by the salt."
+  }
+ ]
+}

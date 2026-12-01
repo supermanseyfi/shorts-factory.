@@ -1,0 +1,286 @@
+{
+ "id": "ug-004-cappadocia-giants",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "CAPPADOCIA'S",
+  "3 GIANT",
+  "CITIES"
+ ],
+ "hook": {
+  "say": "Cappadocia hides three giant underground cities. One goes about 85 meters down, and may have sheltered 20000 people.",
+  "cap": "Cappadocia hides three giant underground cities. One goes about 85 meters down, and may have sheltered 20,000 people."
+ },
+ "outro": {
+  "say": "Which one would you go down into first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "sites": [
+   {
+    "key": "kaymakli",
+    "name": "Kaymaklı",
+    "place": "Nevşehir",
+    "lon": 34.75,
+    "lat": 38.47,
+    "label": [
+     -180,
+     0
+    ],
+    "zoom": 0.95,
+    "skyline": "town",
+    "find": {
+     "kind": "beam",
+     "x": 240,
+     "at": "1964"
+    },
+    "litA": 0.25,
+    "litB": 0.5,
+    "panAt": 5000,
+    "layout": {
+     "type": "levels",
+     "levels": 8,
+     "spacing": 62,
+     "seed": 3
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "1964",
+      "big": "OPENED IN 1964",
+      "small": "ABOUT 20 km SOUTH OF NEVŞEHIR",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "eight",
+      "big": "8 FLOORS",
+      "small": "ONLY 4 OPEN TO VISITORS",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 92,
+      "until": "stables"
+     },
+     {
+      "cue": "stat",
+      "at": "stables",
+      "big": "STABLES · CHURCH",
+      "small": "KITCHENS AND A WINERY",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 76
+     }
+    ]
+   },
+   {
+    "key": "nevsehirkale",
+    "name": "Nevşehir Castle",
+    "place": "Nevşehir",
+    "lon": 34.71,
+    "lat": 38.62,
+    "label": [
+     170,
+     -50
+    ],
+    "zoom": 1.25,
+    "skyline": "oldtown",
+    "find": {
+     "kind": "beam",
+     "x": 540,
+     "at": "found"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "cluster",
+     "count": 16,
+     "cy": 860,
+     "rx": 330,
+     "ry": 130,
+     "seed": 21,
+     "ghosts": 60
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2014",
+      "big": "IN THE NEWS: 2014",
+      "small": "FOUND DURING A HOUSING PROJECT",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "bigger",
+      "big": "EVEN BIGGER?",
+      "small": "SCANS ONLY SUGGEST IT",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "until": "^But"
+     },
+     {
+      "cue": "zoomout",
+      "at": "^But"
+     },
+     {
+      "cue": "stat",
+      "at": "still",
+      "big": "TRUE SIZE: UNKNOWN",
+      "small": "MUCH IS STILL UNEXPLORED",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80
+     }
+    ]
+   },
+   {
+    "key": "derinkuyu",
+    "name": "Derinkuyu",
+    "place": "Nevşehir",
+    "lon": 34.74,
+    "lat": 38.37,
+    "label": [
+     190,
+     14
+    ],
+    "zoom": 0.95,
+    "skyline": "town",
+    "find": {
+     "kind": "beam",
+     "x": 240,
+     "at": "1963"
+    },
+    "litA": 0.2,
+    "litB": 0.1,
+    "panAt": 5000,
+    "layout": {
+     "type": "levels",
+     "levels": 8,
+     "spacing": 62,
+     "seed": 9
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "1963",
+      "big": "FOUND IN 1963",
+      "small": "BEHIND A WALL IN A HOUSE",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "^eight",
+      "to": 8,
+      "from": 1,
+      "over": 3.2,
+      "big": "{n} FLOORS",
+      "small": "OPEN TO VISITORS (ABOUT)",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 92,
+      "until": "20,000"
+     },
+     {
+      "cue": "ruler",
+      "at": "^85",
+      "label": "ABOUT 85 m",
+      "ticks": 8,
+      "dx": -44
+     },
+     {
+      "cue": "stat",
+      "at": "20,000",
+      "big": "UP TO 20,000?",
+      "small": "PEOPLE IT MAY HAVE SHELTERED",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · KAYMAKLI · NEVŞEHIR",
+   "say": "Number three: Kye-mahk-luh, about 20 kilometers south of Nev-sheh-heer. It opened to visitors in 1964.",
+   "cap": "Number three: Kaymaklı, about 20 kilometers south of Nevşehir. It opened to visitors in 1964."
+  },
+  {
+   "rank": 5,
+   "era": "KAYMAKLI · EIGHT FLOORS",
+   "say": "It has eight floors, but only four are open. Inside are stables, a church, kitchens and a winery."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · NEVŞEHIR CASTLE",
+   "say": "Number two lies under Nev-sheh-heer Castle. Builders on a housing project found it by chance, and the news broke in 2014.",
+   "cap": "Number two lies under Nevşehir Castle. Builders on a housing project found it by chance, and the news broke in 2014."
+  },
+  {
+   "rank": 3,
+   "era": "NEVŞEHIR CASTLE · HOW BIG?",
+   "say": "Scans suggest it may be even bigger than Dare-in-koo-yoo. But much of it is still unexplored, and nobody knows its true size.",
+   "cap": "Scans suggest it may be even bigger than Derinkuyu. But much of it is still unexplored, and nobody knows its true size."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · DERINKUYU · NEVŞEHIR",
+   "say": "And number one: Dare-in-koo-yoo. In 1963, a man knocked through a wall in his house and found a hidden room behind it.",
+   "cap": "And number one: Derinkuyu. In 1963, a man knocked through a wall in his house and found a hidden room behind it."
+  },
+  {
+   "rank": 1,
+   "era": "DERINKUYU · 85 m DEEP",
+   "say": "Visitors can climb down about eight floors. The city reaches about 85 meters deep, and may have sheltered up to 20000 people.",
+   "cap": "Visitors can climb down about eight floors. The city reaches about 85 meters deep, and may have sheltered up to 20,000 people."
+  }
+ ]
+}

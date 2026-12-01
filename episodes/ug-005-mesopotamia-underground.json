@@ -1,0 +1,294 @@
+{
+ "id": "ug-005-mesopotamia-underground",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   36.0,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 SECRETS",
+  "UNDER ROMAN",
+  "TURKEY"
+ ],
+ "hook": {
+  "say": "Three Roman secrets lie under the hills of south-east Turkey. Number one is a giant water tank that villagers called the dungeon."
+ },
+ "outro": {
+  "say": "Which one would you climb down into first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "ring": null,
+  "dotsAt": "^turkey",
+  "sites": [
+   {
+    "key": "zerzevan",
+    "name": "Zerzevan Mithraeum",
+    "place": "Diyarbakır",
+    "lon": 40.5,
+    "lat": 37.61,
+    "label": [
+     -130,
+     -75
+    ],
+    "zoom": 1.25,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 540,
+     "at": "2017"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "cluster",
+     "count": 6,
+     "cy": 860,
+     "rx": 300,
+     "ry": 120,
+     "seed": 12
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2017",
+      "big": "FOUND IN 2017",
+      "small": "UNDER A ROMAN ARMY BASE",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "mithras",
+      "big": "TEMPLE OF MITHRAS",
+      "small": "A GOD OF ROMAN SOLDIERS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 72,
+      "until": "inside"
+     },
+     {
+      "cue": "callout",
+      "at": "bull",
+      "room": 0,
+      "text": "BULL CARVING",
+      "label": [
+       300,
+       1250
+      ]
+     },
+     {
+      "cue": "callout",
+      "at": "pool",
+      "room": 2,
+      "text": "RITUAL POOL",
+      "label": [
+       780,
+       1250
+      ]
+     }
+    ]
+   },
+   {
+    "key": "daragrave",
+    "name": "Dara Gallery Grave",
+    "place": "Mardin",
+    "lon": 40.94,
+    "lat": 37.18,
+    "label": [
+     -305,
+     8
+    ],
+    "zoom": 1.2,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "2010"
+    },
+    "litA": 0.34,
+    "litB": 0.34,
+    "layout": {
+     "type": "levels",
+     "levels": 3,
+     "spacing": 104,
+     "seed": 6
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2010",
+      "big": "UNCOVERED ~2010",
+      "small": "CUT INTO SOLID ROCK",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "three",
+      "to": 3,
+      "from": 1,
+      "over": 2.0,
+      "big": "{n} LEVELS",
+      "small": "CARVED FROM ONE ROCK",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 92,
+      "until": "bones"
+     },
+     {
+      "cue": "stat",
+      "at": "bones",
+      "big": "ABOUT 3,000 PEOPLE",
+      "small": "BONES SAID TO LIE IN THE LOWEST LEVEL",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 72
+     }
+    ]
+   },
+   {
+    "key": "daracistern",
+    "name": "Dara Cistern",
+    "place": "Mardin",
+    "lon": 40.94,
+    "lat": 37.18,
+    "label": [
+     -120,
+     100
+    ],
+    "zoom": 1.15,
+    "skyline": "town",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "hidden"
+    },
+    "litA": 1,
+    "litB": 1,
+    "layout": {
+     "type": "cistern",
+     "cols": 6,
+     "depth": 80,
+     "height": 400,
+     "water": 0.25,
+     "seed": 9
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "village",
+      "big": "“THE DUNGEON”",
+      "small": "HIDDEN UNDER A VILLAGE HOUSE",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "ruler",
+      "at": "15",
+      "label": "ABOUT 15 m",
+      "ticks": 5
+     },
+     {
+      "cue": "stat",
+      "at": "15",
+      "big": "ABOUT 15 m HIGH",
+      "small": "STONE VAULTS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80,
+      "until": "10,000"
+     },
+     {
+      "cue": "count",
+      "at": "10,000",
+      "to": 10000,
+      "step": 500,
+      "over": 1.6,
+      "big": "{n} m³",
+      "small": "OF WATER, ROUGHLY",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 92,
+      "light": false
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · ZERZEVAN · DIYARBAKIR",
+   "say": "Number three: Zair-zeh-vahn Castle, a Roman army base near Dee-yar-bah-ker. In 2017, diggers found a hidden temple under its walls.",
+   "cap": "Number three: Zerzevan Castle, a Roman army base near Diyarbakır. In 2017, diggers found a hidden temple under its walls."
+  },
+  {
+   "rank": 5,
+   "era": "ZERZEVAN · TEMPLE OF MITHRAS",
+   "say": "It was cut into the rock for Mithras, a god loved by Roman soldiers. Inside are carvings of a bull and a ritual pool."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · DARA GALLERY GRAVE · MARDIN",
+   "say": "Number two: the gallery grave of Dah-rah, near Mar-deen. It was dug out of solid rock, and only uncovered around 2010.",
+   "cap": "Number two: the gallery grave of Dara, near Mardin. It was dug out of solid rock, and only uncovered around 2010."
+  },
+  {
+   "rank": 3,
+   "era": "DARA · THREE LEVELS",
+   "say": "It has three levels. The lowest is said to hold the bones of about 3000 people. Rites for the dead may have been held above them.",
+   "cap": "It has three levels. The lowest is said to hold the bones of about 3,000 people. Rites for the dead may have been held above them."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · DARA CISTERN · MARDIN",
+   "say": "And number one: the great cistern of Dah-rah. It was hidden under a village house, and locals called it the dungeon.",
+   "cap": "And number one: the great cistern of Dara. It was hidden under a village house, and locals called it the dungeon."
+  },
+  {
+   "rank": 1,
+   "era": "DARA CISTERN · THE DUNGEON",
+   "say": "Its stone vaults rise about 15 meters. It could hold around 10000 cubic meters of water for a Roman border city.",
+   "cap": "Its stone vaults rise about 15 meters. It could hold around 10,000 cubic meters of water for a Roman border city."
+  }
+ ]
+}

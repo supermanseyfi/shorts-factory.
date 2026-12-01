@@ -1,0 +1,306 @@
+{
+ "id": "ug-008-ancient-tunnels",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 ANCIENT",
+  "ROCK-CUT",
+  "TUNNELS"
+ ],
+ "hook": {
+  "say": "Three tunnels were cut by hand through solid rock in ancient Turkey. Number one was ordered by a Roman emperor."
+ },
+ "outro": {
+  "say": "Which one would you walk through first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "ring": null,
+  "dotsAt": "turkey",
+  "sites": [
+   {
+    "key": "tokatkale",
+    "name": "Tokat Castle",
+    "place": "Tokat",
+    "lon": 36.55,
+    "lat": 40.32,
+    "label": [
+     170,
+     -30
+    ],
+    "zoom": 1.2,
+    "skyline": "oldtown",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "2014"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "galleries",
+     "rooms": 2,
+     "y": 830,
+     "vents": 0,
+     "seed": 5
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2014",
+      "big": "UNCOVERED IN 2014",
+      "small": "DURING RESTORATION WORK",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "140",
+      "to": 140,
+      "step": 10,
+      "over": 1.8,
+      "big": "ABOUT {n} m",
+      "small": "CLEARED BY DIGGERS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 88,
+      "until": "dracula",
+      "light": false
+     },
+     {
+      "cue": "stat",
+      "at": "dracula",
+      "big": "DRACULA’S PRISON?",
+      "small": "SO THE STORY GOES",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 76
+     }
+    ],
+    "litB": 1
+   },
+   {
+    "key": "amasyakale",
+    "name": "Amasya Castle",
+    "place": "Amasya",
+    "lon": 35.83,
+    "lat": 40.66,
+    "label": [
+     -180,
+     -40
+    ],
+    "zoom": 0.95,
+    "skyline": "town",
+    "find": {
+     "kind": "beam",
+     "x": 240,
+     "at": "stairway"
+    },
+    "litA": 0.25,
+    "litB": 0.25,
+    "panAt": 5000,
+    "layout": {
+     "type": "levels",
+     "levels": 4,
+     "spacing": 62,
+     "seed": 11
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "pontus",
+      "big": "KINGS OF PONTUS",
+      "small": "THEIR OLD CAPITAL",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "count",
+      "at": "^150",
+      "to": 150,
+      "step": 10,
+      "over": 2.4,
+      "big": "{n} STEPS",
+      "small": "STILL LEAD DOWN",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 92,
+      "until": "strabo"
+     },
+     {
+      "cue": "stat",
+      "at": "strabo",
+      "big": "STRABO WROTE OF IT",
+      "small": "ABOUT 2,000 YEARS AGO",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 72
+     }
+    ]
+   },
+   {
+    "key": "titustunnel",
+    "name": "Titus Tunnel",
+    "place": "Hatay",
+    "lon": 35.92,
+    "lat": 36.12,
+    "label": [
+     170,
+     0
+    ],
+    "zoom": 1.35,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 760,
+     "at": "vespasian"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "galleries",
+     "rooms": 1,
+     "y": 790,
+     "vents": 2,
+     "seed": 14
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "vespasian",
+      "big": "EMPEROR VESPASIAN",
+      "small": "BEGAN IT · 1ST CENTURY AD",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 76,
+      "until": "floods"
+     },
+     {
+      "cue": "stat",
+      "at": "floods",
+      "big": "A FLOOD TUNNEL",
+      "small": "TO PROTECT THE HARBOR",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "second",
+      "big": "2ND CENTURY",
+      "small": "FINISHED UNDER ANTONINUS PIUS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "until": "800"
+     },
+     {
+      "cue": "count",
+      "at": "800",
+      "to": 800,
+      "step": 50,
+      "over": 1.0,
+      "big": "OVER {n} m",
+      "small": "TUNNEL AND CHANNEL",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 88,
+      "until": "seven",
+      "light": false
+     },
+     {
+      "cue": "stat",
+      "at": "seven",
+      "big": "UP TO 7 m HIGH",
+      "small": "CUT BY HAND",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ],
+    "litB": 1
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · TOKAT CASTLE · TOKAT",
+   "say": "Number three: Toh-kaht Castle. In 2014, restorers uncovered a secret tunnel here, blocked with stones and earth.",
+   "cap": "Number three: Tokat Castle. In 2014, restorers uncovered a secret tunnel here, blocked with stones and earth."
+  },
+  {
+   "rank": 5,
+   "era": "TOKAT · THE SECRET TUNNEL",
+   "say": "It slopes steeply down, and diggers have cleared about 140 meters of it. Legend says Dracula was once held in this castle."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · AMASYA CASTLE · AMASYA",
+   "say": "Number two: Ah-mahs-yah Castle, above the old capital of the kings of Pontus. A stairway tunnel drops deep into the rock.",
+   "cap": "Number two: Amasya Castle, above the old capital of the kings of Pontus. A stairway tunnel drops deep into the rock."
+  },
+  {
+   "rank": 3,
+   "era": "AMASYA · 150 STEPS",
+   "say": "150 steps still lead down it. The geographer Strabo, born here about 2000 years ago, wrote of water channels cut in this rock.",
+   "cap": "150 steps still lead down it. The geographer Strabo, born here about 2,000 years ago, wrote of water channels cut in this rock."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · TITUS TUNNEL · HATAY",
+   "say": "And number one: the Titus Tunnel in Hah-tie. Roman emperor Vespasian began it to keep floods away from a harbor.",
+   "cap": "And number one: the Titus Tunnel in Hatay. Roman emperor Vespasian began it to keep floods away from a harbor."
+  },
+  {
+   "rank": 1,
+   "era": "TITUS TUNNEL · CUT BY HAND",
+   "say": "His son Titus carried on, and it was finished in the second century. Tunnel and channel run for more than 800 meters, up to seven meters high."
+  }
+ ]
+}

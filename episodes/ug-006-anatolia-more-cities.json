@@ -1,0 +1,285 @@
+{
+ "id": "ug-006-anatolia-more-cities",
+ "template": "underground",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.1
+ },
+ "sound": "water",
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ]
+ },
+ "title": [
+  "3 UNSEEN",
+  "UNDERGROUND",
+  "CITIES"
+ ],
+ "hook": {
+  "say": "Three underground cities in central Turkey that tourists almost never see. Number one runs under the house of a famous architect."
+ },
+ "outro": {
+  "say": "Which one would you explore first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH ONE FIRST?",
+  "COMMENT BELOW"
+ ],
+ "ug": {
+  "ring": null,
+  "dotsAt": "^turkey",
+  "sites": [
+   {
+    "key": "mucur",
+    "name": "Mucur",
+    "place": "Kırşehir",
+    "lon": 34.38,
+    "lat": 39.06,
+    "label": [
+     -150,
+     -50
+    ],
+    "zoom": 1.08,
+    "skyline": "town",
+    "find": {
+     "kind": "beam",
+     "x": 300,
+     "at": "^42"
+    },
+    "litA": 0.2,
+    "layout": {
+     "type": "grid",
+     "tiers": 2,
+     "cols": 7,
+     "seed": 5
+    },
+    "A": [
+     {
+      "cue": "count",
+      "at": "^42",
+      "to": 42,
+      "over": 1.8,
+      "big": "{n} ROOMS",
+      "small": "ON TWO LEVELS · OPEN TO VISITORS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 92,
+      "fromLit": 0.1
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "half",
+      "big": "ABOUT 1.5 m HIGH",
+      "small": "LOW, NARROW TUNNELS",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 80,
+      "until": "2024"
+     },
+     {
+      "cue": "stat",
+      "at": "2024",
+      "big": "CLOSED IN 2024",
+      "small": "OVER FEARS OF COLLAPSE",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84
+     }
+    ]
+   },
+   {
+    "key": "kirkgoz",
+    "name": "Kırkgöz",
+    "place": "Aksaray",
+    "lon": 34.23,
+    "lat": 38.45,
+    "label": [
+     -160,
+     60
+    ],
+    "zoom": 0.95,
+    "skyline": "plain",
+    "find": {
+     "kind": "beam",
+     "x": 240,
+     "at": "2001"
+    },
+    "litA": 0.2,
+    "litB": 0.43,
+    "panAt": 5000,
+    "layout": {
+     "type": "levels",
+     "levels": 7,
+     "spacing": 62,
+     "seed": 8
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "2001",
+      "big": "OPENED IN 2001",
+      "small": "KIRKGÖZ = “FORTY EYES”",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "seven",
+      "big": "7 FLOORS?",
+      "small": "AN ESTIMATE",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 92,
+      "until": "only"
+     },
+     {
+      "cue": "stat",
+      "at": "three",
+      "big": "ONLY 3 CLEARED",
+      "small": "AND OPEN TO VISITORS",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 84,
+      "until": "stable"
+     },
+     {
+      "cue": "stat",
+      "at": "^14",
+      "big": "14 TROUGHS",
+      "small": "IN ONE UNDERGROUND STABLE",
+      "pos": [
+       540,
+       400
+      ],
+      "size": 88
+     }
+    ]
+   },
+   {
+    "key": "agirnas",
+    "name": "Ağırnas",
+    "place": "Kayseri",
+    "lon": 35.72,
+    "lat": 38.81,
+    "label": [
+     150,
+     -50
+    ],
+    "zoom": 1.2,
+    "skyline": "oldtown",
+    "find": {
+     "kind": "beam",
+     "x": 540,
+     "at": "^sinan"
+    },
+    "litA": 0.5,
+    "layout": {
+     "type": "galleries",
+     "rooms": 6,
+     "vents": 2,
+     "seed": 11
+    },
+    "A": [
+     {
+      "cue": "stat",
+      "at": "1490",
+      "big": "SINAN · BORN c. 1490",
+      "small": "TUNNELS PASS UNDER HIS HOUSE",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 76
+     }
+    ],
+    "B": [
+     {
+      "cue": "stat",
+      "at": "street",
+      "big": "SAME STREET",
+      "small": "FOUND UNDER A FAMILY HOME",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 84,
+      "until": "2023"
+     },
+     {
+      "cue": "count",
+      "at": "^200\\b",
+      "to": 200,
+      "step": 10,
+      "over": 1.8,
+      "big": "UP TO {n} m",
+      "small": "REPORTED IN 2023",
+      "pos": [
+       540,
+       1300
+      ],
+      "size": 92,
+      "light": false
+     }
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "rank": 6,
+   "era": "#3 · MUCUR · KIRŞEHIR",
+   "say": "Number three: Moo-joor, in Kur-sheh-heer province. It has 42 rooms on two levels, right under the middle of the town.",
+   "cap": "Number three: Mucur, in Kırşehir province. It has 42 rooms on two levels, right under the middle of the town."
+  },
+  {
+   "rank": 5,
+   "era": "MUCUR · LOW TUNNELS",
+   "say": "Its tunnels are only about one and a half meters high. In 2024 it was closed to visitors over fears of collapse."
+  },
+  {
+   "rank": 4,
+   "era": "#2 · KIRKGÖZ · AKSARAY",
+   "say": "Number two: Kurk-gurz, in the village of Sah-raht-luh in Ahk-sah-rye. It opened in 2001, and its name means forty eyes.",
+   "cap": "Number two: Kırkgöz, in the village of Saratlı in Aksaray. It opened in 2001, and its name means forty eyes."
+  },
+  {
+   "rank": 3,
+   "era": "KIRKGÖZ · SEVEN FLOORS?",
+   "say": "It is thought to have seven floors, but only three are cleared. One stable alone has 14 feeding troughs for animals."
+  },
+  {
+   "rank": 2,
+   "era": "#1 · AĞIRNAS · KAYSERI",
+   "say": "And number one: Ah-ur-nahs, near Kye-seh-ree. The great Ottoman architect See-nahn was born here around 1490, and tunnels pass under his house.",
+   "cap": "And number one: Ağırnas, near Kayseri. The great Ottoman architect Sinan was born here around 1490, and tunnels pass under his house."
+  },
+  {
+   "rank": 1,
+   "era": "AĞIRNAS · STILL BEING FOUND",
+   "say": "On the same street, a man fixing up his family home found even more. Reports in 2023 said those tunnels run up to 200 meters."
+  }
+ ]
+}
