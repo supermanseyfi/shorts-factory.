@@ -48,7 +48,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [x] The 10 biggest football stadiums in Türkiye by capacity (style: column)
 - [x] The 10 most visited countries in the world (style: column, map.scale ~0.12)
 - [x] The 10 smallest US states by area (style: column)
-- [ ] The 10 highest mountains in the Alps (do not repeat the Europe list; Mont Blanc is #1 here)
+- [x] The 10 highest mountains in the Alps — 040-alps-10-highest-mountains (summits with 300 m+ prominence, as in episode 031, so Monte Rosa's side tops, Täschhorn 4,491 m and Mont Maudit do not count; current Swisstopo heights: Dom 4,546 m (UIAA 4,545), Lyskamm 4,532 m (UIAA 4,527), Grand Combin 4,309 m (older 4,314); Mont Blanc at the 2026 survey's 4,807 m; Grandes Jorasses, 4,208 m, is #11)
 - [ ] The 10 largest islands in the Mediterranean (style: column)
 - [ ] The 10 longest rivers in Europe (style: column at the river mouths)
 - [ ] The 10 largest lakes in Europe (style: column)
