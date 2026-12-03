@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-024",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "ALABAMA QUIZ",
+ "title": [
+  "ALABAMA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Alabama? Five questions, three seconds each. The last one is as hard as iron!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Alabama?",
+   "options": [
+    "Birmingham",
+    "Montgomery",
+    "Mobile",
+    "Huntsville"
+   ],
+   "answer": 1,
+   "fact": "Montgomery has been the capital since 1846.",
+   "sayAnswer": "Montgomery! Montgomery has been the capital since 1846.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Montgomery,_Alabama",
+    "https://en.wikipedia.org/wiki/Alabama"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:01"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Alabama city is called the Rocket City?",
+   "options": [
+    "Huntsville",
+    "Mobile",
+    "Tuscaloosa",
+    "Auburn"
+   ],
+   "answer": 0,
+   "fact": "The Saturn V Moon rocket was developed in Huntsville.",
+   "sayAnswer": "Huntsville! The Saturn V Moon rocket was developed in Huntsville.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Huntsville,_Alabama",
+    "https://en.wikipedia.org/wiki/Alabama"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🚀"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is Alabama's only seaport, on the Gulf coast?",
+   "options": [
+    "Mobile",
+    "Montgomery",
+    "Birmingham",
+    "Dothan"
+   ],
+   "answer": 0,
+   "fact": "Mobile claims America's first Mardi Gras, in 1703.",
+   "sayAnswer": "Mobile! Mobile claims America's first Mardi Grah, in 1703.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+    "https://en.wikipedia.org/wiki/Alabama"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⚓"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Alabama's nickname?",
+   "options": [
+    "The Yellowhammer State",
+    "The Magnolia State",
+    "The Pelican State",
+    "The Palmetto State"
+   ],
+   "answer": 0,
+   "fact": "The yellowhammer, a woodpecker, is also the state bird.",
+   "sayAnswer": "The Yellowhammer State! The yellowhammer, a woodpecker, is also the state bird.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Alabama",
+    "https://en.wikipedia.org/wiki/Alabama"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🐦"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which metal made Birmingham the Pittsburgh of the South?",
+   "options": [
+    "Iron",
+    "Gold",
+    "Silver",
+    "Copper"
+   ],
+   "answer": 0,
+   "fact": "Iron ore, coal and limestone all lie close together near Birmingham.",
+   "sayAnswer": "Iron! Iron ore, coal and limestone all lie close together near Birmingham.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Birmingham,_Alabama",
+    "https://en.wikipedia.org/wiki/Alabama"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⚒️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

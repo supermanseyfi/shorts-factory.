@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-028",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "OKLAHOMA QUIZ",
+ "title": [
+  "OKLAHOMA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Oklahoma? Five questions, three seconds each. The last one is hidden in the name!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Oklahoma?",
+   "options": [
+    "Tulsa",
+    "Oklahoma City",
+    "Norman",
+    "Stillwater"
+   ],
+   "answer": 1,
+   "fact": "Oklahoma City is both the capital and the largest city.",
+   "sayAnswer": "Oklahoma City! Oklahoma City is both the capital and the largest city.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Oklahoma_City",
+    "https://en.wikipedia.org/wiki/Oklahoma"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:40"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Oklahoma's nickname?",
+   "options": [
+    "The Sooner State",
+    "The Lone Star State",
+    "The Sunflower State",
+    "The Cowboy State"
+   ],
+   "answer": 0,
+   "fact": "Sooners were settlers who claimed land before the 1889 start signal.",
+   "sayAnswer": "The Sooner State! Sooners were settlers who claimed land before the 1889 start signal.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Sooners",
+    "https://en.wikipedia.org/wiki/Oklahoma"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🤠"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is the narrow strip of western Oklahoma called?",
+   "options": [
+    "The Panhandle",
+    "The Strip",
+    "The Handle",
+    "The Corridor"
+   ],
+   "answer": 0,
+   "fact": "The Panhandle is 166 miles long and only 34 miles wide.",
+   "sayAnswer": "The Panhandle! The Panhandle is 166 miles long and only 34 miles wide.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Oklahoma_Panhandle",
+    "https://en.wikipedia.org/wiki/Oklahoma"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍳"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous road crosses Oklahoma between Chicago and Los Angeles?",
+   "options": [
+    "Route 66",
+    "Highway 1",
+    "Route 1",
+    "Lincoln Highway"
+   ],
+   "answer": 0,
+   "fact": "Oklahoma has about 400 miles of the original Route 66.",
+   "sayAnswer": "Route 66! Oklahoma has about 400 miles of the original Route 66.",
+   "src": [
+    "https://en.wikipedia.org/wiki/U.S._Route_66_in_Oklahoma",
+    "https://en.wikipedia.org/wiki/Oklahoma"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🛣️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What does the name Oklahoma mean in the Choctaw language?",
+   "options": [
+    "Red people",
+    "Big river",
+    "Flat land",
+    "Tall grass"
+   ],
+   "answer": 0,
+   "fact": "It comes from the Choctaw words okla, people, and humma, red.",
+   "sayAnswer": "Red people! It comes from the Choctaw words okla, people, and humma, red.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Oklahoma",
+    "https://en.wikipedia.org/wiki/Oklahoma"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗣️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

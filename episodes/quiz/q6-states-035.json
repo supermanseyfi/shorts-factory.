@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-035",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MISSISSIPPI QUIZ",
+ "title": [
+  "MISSISSIPPI",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Mississippi? Five questions, three seconds each. The last one is soft and cuddly!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Mississippi?",
+   "options": [
+    "Jackson",
+    "Biloxi",
+    "Gulfport",
+    "Tupelo"
+   ],
+   "answer": 0,
+   "fact": "Jackson is named after President Andrew Jackson.",
+   "sayAnswer": "Jackson! Jackson is named after President Andrew Jackson.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jackson,_Mississippi",
+    "https://en.wikipedia.org/wiki/Mississippi"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:28"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Mississippi's nickname?",
+   "options": [
+    "The Magnolia State",
+    "The Pelican State",
+    "The Peach State",
+    "The Palmetto State"
+   ],
+   "answer": 0,
+   "fact": "The magnolia is both the state flower and the state tree.",
+   "sayAnswer": "The Magnolia State! The magnolia is both the state flower and the state tree.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mississippi",
+    "https://en.wikipedia.org/wiki/Mississippi"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌸"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which music style was born in the Mississippi Delta?",
+   "options": [
+    "The blues",
+    "Jazz",
+    "Bluegrass",
+    "Reggae"
+   ],
+   "answer": 0,
+   "fact": "B.B. King and Muddy Waters both came from Mississippi.",
+   "sayAnswer": "The blues! B.B. King and Muddy Waters both came from Mississippi.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Delta_blues",
+    "https://en.wikipedia.org/wiki/Mississippi"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎸"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which king of rock and roll was born in Tupelo, Mississippi?",
+   "options": [
+    "Elvis Presley",
+    "Chuck Berry",
+    "Buddy Holly",
+    "Little Richard"
+   ],
+   "answer": 0,
+   "fact": "Elvis was born in a two-room house in Tupelo in 1935.",
+   "sayAnswer": "Elvis Presley! Elvis was born in a two-room house in Too-puh-lo in 1935.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Elvis_Presley_Birthplace",
+    "https://en.wikipedia.org/wiki/Mississippi"
+   ],
+   "say": "Which king of rock and roll was born in Too-puh-lo, Mississippi?",
+   "visual": {
+    "type": "emoji",
+    "text": "👑"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which toy got its name after a 1902 hunting trip in Mississippi?",
+   "options": [
+    "Teddy bear",
+    "Paddington",
+    "Care Bear",
+    "Winnie-the-Pooh"
+   ],
+   "answer": 0,
+   "fact": "President Teddy Roosevelt refused to shoot a captured bear.",
+   "sayAnswer": "Teddy bear! President Teddy Roosevelt refused to shoot a captured bear.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Teddy_bear",
+    "https://en.wikipedia.org/wiki/Mississippi"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧸"
+   },
+   "kind": "choice"
+  }
+ ]
+}

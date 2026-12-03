@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-040",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "HAWAII QUIZ",
+ "title": [
+  "HAWAII",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Hawaii? Five questions, three seconds each. The last one beats Mount Everest!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Hawaii?",
+   "options": [
+    "Honolulu",
+    "Hilo",
+    "Kailua",
+    "Lahaina"
+   ],
+   "answer": 0,
+   "fact": "Honolulu is on the island of Oahu.",
+   "sayAnswer": "Honolulu! Honolulu is on the island of Oahu.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Honolulu",
+    "https://en.wikipedia.org/wiki/Hawaii"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:15"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the largest island in Hawaii?",
+   "options": [
+    "Hawaii (Big Island)",
+    "Maui",
+    "Oahu",
+    "Kauai"
+   ],
+   "answer": 0,
+   "fact": "The Big Island is larger than all the other islands combined.",
+   "sayAnswer": "Hawaii! The Big Island is larger than all the other islands combined.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hawaii_(island)",
+    "https://en.wikipedia.org/wiki/Hawaii"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏝️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What does the Hawaiian word aloha mean?",
+   "options": [
+    "Hello and goodbye",
+    "Thank you",
+    "Welcome home",
+    "Good luck"
+   ],
+   "answer": 0,
+   "fact": "Aloha also means love, peace and compassion.",
+   "sayAnswer": "Hello and goodbye! Aloha also means love, peace and compassion.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Aloha",
+    "https://en.wikipedia.org/wiki/Hawaii"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌺"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Hawaii became the 50th state in which year?",
+   "options": [
+    "1945",
+    "1959",
+    "1969",
+    "1976"
+   ],
+   "answer": 1,
+   "fact": "Hawaii joined on August 21, 1959, a few months after Alaska.",
+   "sayAnswer": "1959! Hawaii joined on August 21, 1959, a few months after Alaska.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hawaii",
+    "https://en.wikipedia.org/wiki/Hawaii"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⭐"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Measured from the sea floor, which Hawaiian peak is taller than Everest?",
+   "options": [
+    "Mauna Kea",
+    "Diamond Head",
+    "Haleakala",
+    "Kilauea"
+   ],
+   "answer": 0,
+   "fact": "Mauna Kea rises about 33,500 feet (10,210 m) from its base.",
+   "sayAnswer": "Mowna Kay-uh! Mowna Kay-uh rises about 33500 feet from its base.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mauna_Kea",
+    "https://en.wikipedia.org/wiki/Hawaii"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌋"
+   },
+   "kind": "choice"
+  }
+ ]
+}

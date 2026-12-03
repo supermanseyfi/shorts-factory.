@@ -1,0 +1,150 @@
+{
+ "id": "q6-states-022",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MINNESOTA QUIZ",
+ "title": [
+  "MINNESOTA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Minnesota? Five questions, three seconds each. The last one is a shopper's dream!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Minnesota?",
+   "options": [
+    "Minneapolis",
+    "Saint Paul",
+    "Duluth",
+    "Rochester"
+   ],
+   "answer": 1,
+   "fact": "Saint Paul and Minneapolis are known as the Twin Cities.",
+   "sayAnswer": "Saint Paul! Saint Paul and Minneapolis are known as the Twin Cities.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota",
+    "https://en.wikipedia.org/wiki/Minnesota"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:27"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Minnesota is the Land of 10,000 what?",
+   "options": [
+    "Lakes",
+    "Islands",
+    "Forests",
+    "Farms"
+   ],
+   "answer": 0,
+   "fact": "It actually has more than 11,000 lakes.",
+   "sayAnswer": "Lakes! It actually has more than 11000 lakes.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Minnesota",
+    "https://en.wikipedia.org/wiki/Minnesota"
+   ],
+   "say": "Minnesota is the Land of 10000 what?",
+   "visual": {
+    "type": "emoji",
+    "text": "🛶"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which great river begins at Lake Itasca in Minnesota?",
+   "options": [
+    "Mississippi River",
+    "Missouri River",
+    "Red River",
+    "Ohio River"
+   ],
+   "answer": 0,
+   "fact": "At its source you can walk across the Mississippi on stepping stones.",
+   "sayAnswer": "Mississippi River! At its source you can walk across the Mississippi on stepping stones.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Lake_Itasca",
+    "https://en.wikipedia.org/wiki/Minnesota"
+   ],
+   "say": "Which great river begins at Lake Eye-tasca in Minnesota?",
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Great Lake does Minnesota touch?",
+   "options": [
+    "Lake Superior",
+    "Lake Michigan",
+    "Lake Huron",
+    "Lake Erie"
+   ],
+   "answer": 0,
+   "fact": "Duluth, on Lake Superior, is a seaport 2,300 miles from the ocean.",
+   "sayAnswer": "Lake Superior! Duluth, on Lake Superior, is a seaport 2300 miles from the ocean.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Duluth,_Minnesota",
+    "https://en.wikipedia.org/wiki/Minnesota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⚓"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is the name of the giant shopping mall near Minneapolis?",
+   "options": [
+    "Mall of America",
+    "King of Prussia",
+    "The Galleria",
+    "South Coast Plaza"
+   ],
+   "answer": 0,
+   "fact": "The Mall of America has an indoor theme park in the middle.",
+   "sayAnswer": "Mall of America! The Mall of America has an indoor theme park in the middle.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mall_of_America",
+    "https://en.wikipedia.org/wiki/Minnesota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🛍️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

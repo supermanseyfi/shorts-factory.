@@ -1,0 +1,150 @@
+{
+ "id": "q6-states-019",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MISSOURI QUIZ",
+ "title": [
+  "MISSOURI",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Missouri? Five questions, three seconds each. The last one asks you to prove it!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Missouri?",
+   "options": [
+    "St. Louis",
+    "Kansas City",
+    "Jefferson City",
+    "Springfield"
+   ],
+   "answer": 2,
+   "fact": "Jefferson City is named after President Thomas Jefferson.",
+   "sayAnswer": "Jefferson City! Jefferson City is named after President Thomas Jefferson.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jefferson_City,_Missouri",
+    "https://en.wikipedia.org/wiki/Missouri"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:29"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which monument towers over St. Louis?",
+   "options": [
+    "Gateway Arch",
+    "Space Needle",
+    "Liberty Bell",
+    "Golden Gate"
+   ],
+   "answer": 0,
+   "fact": "At 630 feet (192 m), it is the tallest arch in the world.",
+   "sayAnswer": "Gateway Arch! At 630 feet, it is the tallest arch in the world.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Gateway_Arch",
+    "https://en.wikipedia.org/wiki/Missouri"
+   ],
+   "say": "Which monument towers over Saint Louis?",
+   "visual": {
+    "type": "emoji",
+    "text": "🌉"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which river joins the Mississippi just north of St. Louis?",
+   "options": [
+    "Missouri River",
+    "Ohio River",
+    "Arkansas River",
+    "Illinois River"
+   ],
+   "answer": 0,
+   "fact": "The Missouri is the longest river in the United States.",
+   "sayAnswer": "Missouri River! The Missouri is the longest river in the United States.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Missouri_River",
+    "https://en.wikipedia.org/wiki/Missouri"
+   ],
+   "say": "Which river joins the Mississippi just north of Saint Louis?",
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which author of Tom Sawyer grew up in Hannibal, Missouri?",
+   "options": [
+    "Mark Twain",
+    "Ernest Hemingway",
+    "Jack London",
+    "John Steinbeck"
+   ],
+   "answer": 0,
+   "fact": "Mark Twain's real name was Samuel Clemens.",
+   "sayAnswer": "Mark Twain! Mark Twain's real name was Samuel Clemens.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mark_Twain",
+    "https://en.wikipedia.org/wiki/Missouri"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📚"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Missouri's nickname?",
+   "options": [
+    "The Show-Me State",
+    "The Gateway State",
+    "The Hawkeye State",
+    "The Sooner State"
+   ],
+   "answer": 0,
+   "fact": "It stands for people who want proof, not just words.",
+   "sayAnswer": "The Show-Me State! It stands for people who want proof, not just words.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Missouri",
+    "https://en.wikipedia.org/wiki/Missouri"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "👀"
+   },
+   "kind": "choice"
+  }
+ ]
+}

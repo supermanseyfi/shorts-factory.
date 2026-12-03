@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-046",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "SOUTH DAKOTA QUIZ",
+ "title": [
+  "SOUTH DAKOTA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know South Dakota? Five questions, three seconds each. The last one is darker than it sounds!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of South Dakota?",
+   "options": [
+    "Sioux Falls",
+    "Rapid City",
+    "Pierre",
+    "Deadwood"
+   ],
+   "answer": 2,
+   "fact": "Pierre is one of the smallest state capitals in the USA.",
+   "sayAnswer": "Peer! Peer is one of the smallest state capitals in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Pierre,_South_Dakota",
+    "https://en.wikipedia.org/wiki/South_Dakota"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:46"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which monument shows four presidents carved in a mountain?",
+   "options": [
+    "Mount Rushmore",
+    "Stone Mountain",
+    "Crazy Horse",
+    "Devils Tower"
+   ],
+   "answer": 0,
+   "fact": "Each face on Mount Rushmore is about 60 feet tall.",
+   "sayAnswer": "Mount Rushmore! Each face on Mount Rushmore is about 60 feet tall.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Rushmore",
+    "https://en.wikipedia.org/wiki/South_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗿"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which of these presidents is NOT on Mount Rushmore?",
+   "options": [
+    "Franklin Roosevelt",
+    "George Washington",
+    "Thomas Jefferson",
+    "Abraham Lincoln"
+   ],
+   "answer": 0,
+   "fact": "The fourth face is Theodore Roosevelt.",
+   "sayAnswer": "Franklin Roosevelt! The fourth face is Theodore Roosevelt.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Rushmore",
+    "https://en.wikipedia.org/wiki/South_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎩"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which South Dakota park is known for its striped rock spires?",
+   "options": [
+    "Badlands",
+    "Arches",
+    "Zion",
+    "Glacier"
+   ],
+   "answer": 0,
+   "fact": "The Badlands hold some of the world's richest fossil beds.",
+   "sayAnswer": "Badlands! The Badlands hold some of the world's richest fossil beds.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Badlands_National_Park",
+    "https://en.wikipedia.org/wiki/South_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏜️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which South Dakota mountains are named for their dark pine forests?",
+   "options": [
+    "Black Hills",
+    "Blue Ridge",
+    "Green Mountains",
+    "White Mountains"
+   ],
+   "answer": 0,
+   "fact": "From a distance, the pine-covered hills look black.",
+   "sayAnswer": "Black Hills! From a distance, the pine-covered hills look black.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Black_Hills",
+    "https://en.wikipedia.org/wiki/South_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌲"
+   },
+   "kind": "choice"
+  }
+ ]
+}

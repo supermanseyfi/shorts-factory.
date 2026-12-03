@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-034",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "KANSAS QUIZ",
+ "title": [
+  "KANSAS",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Kansas? Five questions, three seconds each. The last one is right in the middle!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Kansas?",
+   "options": [
+    "Wichita",
+    "Topeka",
+    "Kansas City",
+    "Lawrence"
+   ],
+   "answer": 1,
+   "fact": "Topeka has been the capital since Kansas became a state in 1861.",
+   "sayAnswer": "Topeka! Topeka has been the capital since Kansas became a state in 1861.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Topeka,_Kansas",
+    "https://en.wikipedia.org/wiki/Kansas"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:20"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which film begins with a tornado on a Kansas farm?",
+   "options": [
+    "The Wizard of Oz",
+    "Twister",
+    "Gone with the Wind",
+    "Field of Dreams"
+   ],
+   "answer": 0,
+   "fact": "Dorothy says: Toto, I've a feeling we're not in Kansas anymore.",
+   "sayAnswer": "The Wizard of Oz! Dorothy says: Toto, I've a feeling we're not in Kansas anymore.",
+   "src": [
+    "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "https://en.wikipedia.org/wiki/Kansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌪️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Kansas's nickname?",
+   "options": [
+    "The Sunflower State",
+    "The Sooner State",
+    "The Cornhusker State",
+    "The Prairie State"
+   ],
+   "answer": 0,
+   "fact": "Wild sunflowers grow all across the Kansas plains.",
+   "sayAnswer": "The Sunflower State! Wild sunflowers grow all across the Kansas plains.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Kansas",
+    "https://en.wikipedia.org/wiki/Kansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌻"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Kansas usually grows more of which crop than any other state?",
+   "options": [
+    "Wheat",
+    "Corn",
+    "Rice",
+    "Cotton"
+   ],
+   "answer": 0,
+   "fact": "Kansas is called the Breadbasket of America.",
+   "sayAnswer": "Wheat! Kansas is called the Breadbasket of America.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Kansas",
+    "https://en.wikipedia.org/wiki/Kansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌾"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "The center of the lower 48 states is near which Kansas town?",
+   "options": [
+    "Lebanon",
+    "Dodge City",
+    "Salina",
+    "Abilene"
+   ],
+   "answer": 0,
+   "fact": "A small stone monument near Lebanon marks the spot.",
+   "sayAnswer": "Lebanon! A small stone monument near Lebanon marks the spot.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Geographic_center_of_the_United_States",
+    "https://en.wikipedia.org/wiki/Kansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📍"
+   },
+   "kind": "choice"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-014",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "ARIZONA QUIZ",
+ "title": [
+  "ARIZONA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Arizona? Five questions, three seconds each. The last one is about time itself!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Arizona?",
+   "options": [
+    "Tucson",
+    "Phoenix",
+    "Flagstaff",
+    "Mesa"
+   ],
+   "answer": 1,
+   "fact": "Phoenix is the most populous state capital in the USA.",
+   "sayAnswer": "Phoenix! Phoenix is the most populous state capital in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+    "https://en.wikipedia.org/wiki/Arizona"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:04"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which river carved the Grand Canyon?",
+   "options": [
+    "Colorado River",
+    "Gila River",
+    "Rio Grande",
+    "Salt River"
+   ],
+   "answer": 0,
+   "fact": "The canyon is 277 miles long and about a mile deep.",
+   "sayAnswer": "Colorado River! The canyon is 277 miles long and about a mile deep.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Grand_Canyon",
+    "https://en.wikipedia.org/wiki/Arizona"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏜️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which giant cactus is the symbol of Arizona?",
+   "options": [
+    "Saguaro",
+    "Prickly pear",
+    "Barrel cactus",
+    "Cholla"
+   ],
+   "answer": 0,
+   "fact": "A saguaro can live for more than 150 years.",
+   "sayAnswer": "Suh-wahro! A suh-wahro can live for more than 150 years.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Saguaro",
+    "https://en.wikipedia.org/wiki/Arizona"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌵"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which of these states does NOT meet Arizona at the Four Corners?",
+   "options": [
+    "Utah",
+    "Colorado",
+    "Nevada",
+    "New Mexico"
+   ],
+   "answer": 2,
+   "fact": "Arizona, Utah, Colorado and New Mexico meet at a single point.",
+   "sayAnswer": "Nevada! Arizona, Utah, Colorado and New Mexico meet at a single point.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Four_Corners_Monument",
+    "https://en.wikipedia.org/wiki/Arizona"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📍"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is unusual about clocks in most of Arizona?",
+   "options": [
+    "No daylight saving",
+    "Two time zones",
+    "Half-hour offset",
+    "A 25-hour day"
+   ],
+   "answer": 0,
+   "fact": "Most of Arizona has not changed its clocks since 1968.",
+   "sayAnswer": "No daylight saving! Most of Arizona has not changed its clocks since 1968.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Time_in_Arizona",
+    "https://en.wikipedia.org/wiki/Arizona"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⏰"
+   },
+   "kind": "choice"
+  }
+ ]
+}

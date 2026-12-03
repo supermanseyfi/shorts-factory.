@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-049",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "VERMONT QUIZ",
+ "title": [
+  "VERMONT",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Vermont? Five questions, three seconds each. The last one is a very long lake!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Vermont?",
+   "options": [
+    "Burlington",
+    "Montpelier",
+    "Rutland",
+    "Stowe"
+   ],
+   "answer": 1,
+   "fact": "Montpelier is the smallest state capital, with about 8,000 people.",
+   "sayAnswer": "Mont-peel-yer! Mont-peel-yer is the smallest state capital, with about 8000 people.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Montpelier,_Vermont",
+    "https://en.wikipedia.org/wiki/Vermont"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:50"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Vermont makes more of which sweet treat than any other state?",
+   "options": [
+    "Maple syrup",
+    "Honey",
+    "Chocolate",
+    "Fudge"
+   ],
+   "answer": 0,
+   "fact": "Vermont makes about half of all US maple syrup.",
+   "sayAnswer": "Maple syrup! Vermont makes about half of all U.S. maple syrup.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Maple_syrup",
+    "https://en.wikipedia.org/wiki/Vermont"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍁"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Vermont's nickname?",
+   "options": [
+    "Green Mountain State",
+    "The Granite State",
+    "The Pine Tree State",
+    "The Empire State"
+   ],
+   "answer": 0,
+   "fact": "Vermont comes from the French for green mountain.",
+   "sayAnswer": "Green Mountain State! Vermont comes from the French for green mountain.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Vermont",
+    "https://en.wikipedia.org/wiki/Vermont"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which ice cream brand started in a Vermont gas station in 1978?",
+   "options": [
+    "Ben & Jerry's",
+    "Häagen-Dazs",
+    "Baskin-Robbins",
+    "Breyers"
+   ],
+   "answer": 0,
+   "fact": "Ben and Jerry opened their first shop in Burlington.",
+   "sayAnswer": "Ben and Jerry's! Ben and Jerry opened their first shop in Burlington.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s",
+    "https://en.wikipedia.org/wiki/Vermont"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍦"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which large lake forms much of Vermont's border with New York?",
+   "options": [
+    "Lake Champlain",
+    "Lake George",
+    "Lake Placid",
+    "Lake Ontario"
+   ],
+   "answer": 0,
+   "fact": "Lake Champlain is about 120 miles long.",
+   "sayAnswer": "Lake Sham-plain! Lake Sham-plain is about 120 miles long.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Lake_Champlain",
+    "https://en.wikipedia.org/wiki/Vermont"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  }
+ ]
+}

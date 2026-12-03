@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-048",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "ALASKA QUIZ",
+ "title": [
+  "ALASKA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Alaska? Five questions, three seconds each. The last one is closer than you think!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Alaska?",
+   "options": [
+    "Anchorage",
+    "Fairbanks",
+    "Juneau",
+    "Sitka"
+   ],
+   "answer": 2,
+   "fact": "Juneau cannot be reached by road, only by plane or boat.",
+   "sayAnswer": "Juneau! Juneau cannot be reached by road, only by plane or boat.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Juneau,_Alaska",
+    "https://en.wikipedia.org/wiki/Alaska"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:02"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Alaskan peak is the highest mountain in North America?",
+   "options": [
+    "Denali",
+    "Mount Logan",
+    "Mount Rainier",
+    "Mount Whitney"
+   ],
+   "answer": 0,
+   "fact": "Denali is 20,310 feet (6,190 m) high.",
+   "sayAnswer": "Denali! Denali is 20310 feet high.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Denali",
+    "https://en.wikipedia.org/wiki/Alaska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏔️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "From which country did the USA buy Alaska in 1867?",
+   "options": [
+    "Russia",
+    "Canada",
+    "Britain",
+    "Japan"
+   ],
+   "answer": 0,
+   "fact": "The price was 7.2 million dollars, about 2 cents an acre.",
+   "sayAnswer": "Russia! The price was 7.2 million dollars, about 2 cents an acre.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Alaska_Purchase",
+    "https://en.wikipedia.org/wiki/Alaska"
+   ],
+   "say": "From which country did the U.S.A. buy Alaska in 1867?",
+   "visual": {
+    "type": "emoji",
+    "text": "💵"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How big is Alaska compared with Texas, the next largest state?",
+   "options": [
+    "About the same",
+    "1.5 times bigger",
+    "Over twice as big",
+    "Five times bigger"
+   ],
+   "answer": 2,
+   "fact": "Alaska is about 2.5 times the size of Texas.",
+   "sayAnswer": "Over twice as big! Alaska is about 2.5 times the size of Texas.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Alaska",
+    "https://en.wikipedia.org/wiki/Alaska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📏"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "At their closest, how far apart are Alaska and Russia?",
+   "options": [
+    "About 2.5 miles",
+    "About 55 miles",
+    "About 250 miles",
+    "About 500 miles"
+   ],
+   "answer": 0,
+   "fact": "Two small islands, Little and Big Diomede, face each other.",
+   "sayAnswer": "About 2.5 miles! Two small islands, Little and Big Dye-oh-meed, face each other.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Diomede_Islands",
+    "https://en.wikipedia.org/wiki/Alaska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧊"
+   },
+   "kind": "choice"
+  }
+ ]
+}

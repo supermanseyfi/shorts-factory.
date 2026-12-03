@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-031",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "IOWA QUIZ",
+ "title": [
+  "IOWA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Iowa? Five questions, three seconds each. If you build it, you will get the last one!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Iowa?",
+   "options": [
+    "Des Moines",
+    "Cedar Rapids",
+    "Davenport",
+    "Iowa City"
+   ],
+   "answer": 0,
+   "fact": "Des Moines takes its name from the Des Moines River.",
+   "sayAnswer": "Des Moines! Des Moines takes its name from the Des Moines River.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "https://en.wikipedia.org/wiki/Iowa"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:19"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Iowa is the top US producer of which crop?",
+   "options": [
+    "Corn",
+    "Rice",
+    "Cotton",
+    "Oranges"
+   ],
+   "answer": 0,
+   "fact": "Iowa also raises more pigs than any other state.",
+   "sayAnswer": "Corn! Iowa also raises more pigs than any other state.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Iowa",
+    "https://en.wikipedia.org/wiki/Iowa"
+   ],
+   "say": "Iowa is the top U.S. producer of which crop?",
+   "visual": {
+    "type": "emoji",
+    "text": "🌽"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Iowa's nickname?",
+   "options": [
+    "The Hawkeye State",
+    "The Buckeye State",
+    "The Badger State",
+    "The Gopher State"
+   ],
+   "answer": 0,
+   "fact": "The name honors Chief Black Hawk.",
+   "sayAnswer": "The Hawkeye State! The name honors Chief Black Hawk.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Iowa",
+    "https://en.wikipedia.org/wiki/Iowa"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦅"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which two great rivers form Iowa's east and west borders?",
+   "options": [
+    "Mississippi & Missouri",
+    "Ohio & Mississippi",
+    "Missouri & Platte",
+    "Red & Mississippi"
+   ],
+   "answer": 0,
+   "fact": "The Mississippi is on the east and the Missouri on the west.",
+   "sayAnswer": "Mississippi and Missouri! The Mississippi is on the east and the Missouri on the west.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Iowa",
+    "https://en.wikipedia.org/wiki/Iowa"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which baseball film was shot in a cornfield in Dyersville, Iowa?",
+   "options": [
+    "Field of Dreams",
+    "The Natural",
+    "Bull Durham",
+    "Major League"
+   ],
+   "answer": 0,
+   "fact": "The baseball field built for the 1989 film is still there to visit.",
+   "sayAnswer": "Field of Dreams! The baseball field built for the 1989 film is still there to visit.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Field_of_Dreams",
+    "https://en.wikipedia.org/wiki/Iowa"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⚾"
+   },
+   "kind": "choice"
+  }
+ ]
+}

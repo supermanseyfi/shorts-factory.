@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-013",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WASHINGTON QUIZ",
+ "title": [
+  "WASHINGTON",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Washington State? Five questions, three seconds each. The last one is good for your health!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Washington State?",
+   "options": [
+    "Seattle",
+    "Spokane",
+    "Tacoma",
+    "Olympia"
+   ],
+   "answer": 3,
+   "fact": "Olympia sits at the southern tip of Puget Sound.",
+   "sayAnswer": "Olympia! Olympia sits at the southern tip of Puget Sound.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Olympia,_Washington",
+    "https://en.wikipedia.org/wiki/Washington_(state)"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:53"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which tower has been the symbol of Seattle since 1962?",
+   "options": [
+    "Space Needle",
+    "CN Tower",
+    "Gateway Arch",
+    "Willis Tower"
+   ],
+   "answer": 0,
+   "fact": "The Space Needle was built for the 1962 World's Fair.",
+   "sayAnswer": "Space Needle! The Space Needle was built for the 1962 World's Fair.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Space_Needle",
+    "https://en.wikipedia.org/wiki/Washington_(state)"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗼"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the highest mountain in Washington State?",
+   "options": [
+    "Mount St. Helens",
+    "Mount Baker",
+    "Mount Rainier",
+    "Mount Adams"
+   ],
+   "answer": 2,
+   "fact": "Mount Rainier is an active volcano 14,410 feet (4,392 m) high.",
+   "sayAnswer": "Mount Rainier! Mount Rainier is an active volcano 14410 feet high.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "https://en.wikipedia.org/wiki/Washington_(state)"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏔️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Washington volcano erupted violently in 1980?",
+   "options": [
+    "Mount St. Helens",
+    "Mount Rainier",
+    "Mount Baker",
+    "Glacier Peak"
+   ],
+   "answer": 0,
+   "fact": "The blast blew about 1,300 feet off the top of the mountain.",
+   "sayAnswer": "Mount Saint Helens! The blast blew about 1300 feet off the top of the mountain.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_St._Helens",
+    "https://en.wikipedia.org/wiki/Washington_(state)"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌋"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Washington grows more of which fruit than any other state?",
+   "options": [
+    "Oranges",
+    "Peaches",
+    "Apples",
+    "Grapes"
+   ],
+   "answer": 2,
+   "fact": "Washington grows well over half of America's apples.",
+   "sayAnswer": "Apples! Washington grows well over half of America's apples.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Washington_(state)",
+    "https://en.wikipedia.org/wiki/Washington_(state)"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍎"
+   },
+   "kind": "choice"
+  }
+ ]
+}

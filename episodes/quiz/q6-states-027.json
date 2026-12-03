@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-027",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "OREGON QUIZ",
+ "title": [
+  "OREGON",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Oregon? Five questions, three seconds each. The last one has two sides!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Oregon?",
+   "options": [
+    "Portland",
+    "Eugene",
+    "Salem",
+    "Bend"
+   ],
+   "answer": 2,
+   "fact": "Salem lies in the Willamette Valley, south of Portland.",
+   "sayAnswer": "Salem! Salem lies in the Willamette Valley, south of Portland.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Salem,_Oregon",
+    "https://en.wikipedia.org/wiki/Oregon"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:41"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the largest city in Oregon?",
+   "options": [
+    "Portland",
+    "Salem",
+    "Eugene",
+    "Medford"
+   ],
+   "answer": 0,
+   "fact": "Portland is nicknamed the City of Roses.",
+   "sayAnswer": "Portland! Portland is nicknamed the City of Roses.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Portland,_Oregon",
+    "https://en.wikipedia.org/wiki/Oregon"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌹"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Oregon lake is the deepest in the USA?",
+   "options": [
+    "Crater Lake",
+    "Lake Tahoe",
+    "Lake Chelan",
+    "Lake Superior"
+   ],
+   "answer": 0,
+   "fact": "Crater Lake is 1,949 feet (594 m) deep and fills an old volcano.",
+   "sayAnswer": "Crater Lake! Crater Lake is 1949 feet deep and fills an old volcano.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Crater_Lake",
+    "https://en.wikipedia.org/wiki/Oregon"
+   ],
+   "say": "Which Oregon lake is the deepest in the U.S.A.?",
+   "visual": {
+    "type": "emoji",
+    "text": "🌋"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which river forms most of Oregon's border with Washington?",
+   "options": [
+    "Columbia River",
+    "Snake River",
+    "Willamette River",
+    "Klamath River"
+   ],
+   "answer": 0,
+   "fact": "No North American river carries more water into the Pacific.",
+   "sayAnswer": "Columbia River! No North American river carries more water into the Pacific.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Columbia_River",
+    "https://en.wikipedia.org/wiki/Oregon"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Oregon's nickname?",
+   "options": [
+    "The Beaver State",
+    "The Badger State",
+    "The Evergreen State",
+    "The Golden State"
+   ],
+   "answer": 0,
+   "fact": "A beaver is on the back of Oregon's flag, the only two-sided state flag.",
+   "sayAnswer": "The Beaver State! A beaver is on the back of Oregon's flag, the only two-sided state flag.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Flag_of_Oregon",
+    "https://en.wikipedia.org/wiki/Oregon"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦫"
+   },
+   "kind": "choice"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-020",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WISCONSIN QUIZ",
+ "title": [
+  "WISCONSIN",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Wisconsin? Five questions, three seconds each. The last one needs a good map!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Wisconsin?",
+   "options": [
+    "Milwaukee",
+    "Green Bay",
+    "Madison",
+    "Kenosha"
+   ],
+   "answer": 2,
+   "fact": "Madison is built on a narrow strip of land between two lakes.",
+   "sayAnswer": "Madison! Madison is built on a narrow strip of land between two lakes.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Madison,_Wisconsin",
+    "https://en.wikipedia.org/wiki/Wisconsin"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:55"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Wisconsin is famous for which food?",
+   "options": [
+    "Cheese",
+    "Peanuts",
+    "Maple syrup",
+    "Potatoes"
+   ],
+   "answer": 0,
+   "fact": "Wisconsin makes about a quarter of all the cheese in the USA.",
+   "sayAnswer": "Cheese! Wisconsin makes about a quarter of all the cheese in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Wisconsin_cheese",
+    "https://en.wikipedia.org/wiki/Wisconsin"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧀"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Wisconsin's nickname?",
+   "options": [
+    "The Badger State",
+    "The Gopher State",
+    "The Beaver State",
+    "The Wolverine State"
+   ],
+   "answer": 0,
+   "fact": "Early lead miners lived in hillside dugouts, like badgers.",
+   "sayAnswer": "The Badger State! Early lead miners lived in hillside dugouts, like badgers.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Wisconsin",
+    "https://en.wikipedia.org/wiki/Wisconsin"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦡"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which NFL team is owned by its fans, not a billionaire?",
+   "options": [
+    "Green Bay Packers",
+    "Chicago Bears",
+    "Dallas Cowboys",
+    "Detroit Lions"
+   ],
+   "answer": 0,
+   "fact": "The Packers have been a publicly owned team since 1923.",
+   "sayAnswer": "Green Bay Packers! The Packers have been a publicly owned team since 1923.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Green_Bay_Packers",
+    "https://en.wikipedia.org/wiki/Wisconsin"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏈"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which two Great Lakes border Wisconsin?",
+   "options": [
+    "Michigan and Superior",
+    "Michigan and Huron",
+    "Superior and Huron",
+    "Erie and Michigan"
+   ],
+   "answer": 0,
+   "fact": "Lake Michigan lies to the east and Lake Superior to the north.",
+   "sayAnswer": "Michigan and Superior! Lake Michigan lies to the east and Lake Superior to the north.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Wisconsin",
+    "https://en.wikipedia.org/wiki/Wisconsin"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-015",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "TENNESSEE QUIZ",
+ "title": [
+  "TENNESSEE",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Tennessee? Five questions, three seconds each. Count carefully on the last one!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Tennessee?",
+   "options": [
+    "Memphis",
+    "Knoxville",
+    "Nashville",
+    "Chattanooga"
+   ],
+   "answer": 2,
+   "fact": "Nashville is known as Music City, the home of country music.",
+   "sayAnswer": "Nashville! Nashville is known as Music City, the home of country music.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
+    "https://en.wikipedia.org/wiki/Tennessee"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:47"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Whose home, Graceland, is in Memphis?",
+   "options": [
+    "Elvis Presley",
+    "Johnny Cash",
+    "Dolly Parton",
+    "B.B. King"
+   ],
+   "answer": 0,
+   "fact": "Elvis bought Graceland in 1957, when he was just 22.",
+   "sayAnswer": "Elvis Presley! Elvis bought Graceland in 1957, when he was just 22.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Graceland",
+    "https://en.wikipedia.org/wiki/Tennessee"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎸"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Tennessee's nickname?",
+   "options": [
+    "The Volunteer State",
+    "The Bluegrass State",
+    "The Show-Me State",
+    "The Peach State"
+   ],
+   "answer": 0,
+   "fact": "It honors the volunteer soldiers Tennessee sent to the War of 1812.",
+   "sayAnswer": "The Volunteer State! It honors the volunteer soldiers Tennessee sent to the War of 1812.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Tennessee",
+    "https://en.wikipedia.org/wiki/Tennessee"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎖️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is America's most visited national park, shared with North Carolina?",
+   "options": [
+    "Great Smoky Mountains",
+    "Yellowstone",
+    "Grand Canyon",
+    "Shenandoah"
+   ],
+   "answer": 0,
+   "fact": "The Great Smoky Mountains get about 12 million visits a year.",
+   "sayAnswer": "Great Smoky Mountains! The Great Smoky Mountains get about 12 million visits a year.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
+    "https://en.wikipedia.org/wiki/Tennessee"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌲"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How many states border Tennessee?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "fact": "Eight states touch Tennessee. Only Missouri has as many neighbors.",
+   "sayAnswer": "8! Eight states touch Tennessee. Only Missouri has as many neighbors.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Tennessee",
+    "https://en.wikipedia.org/wiki/Tennessee"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗺️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

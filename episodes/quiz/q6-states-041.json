@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-041",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NEW HAMPSHIRE QUIZ",
+ "title": [
+  "NEW HAMPSHIRE",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know New Hampshire? Five questions, three seconds each. The last one is a famous motto!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of New Hampshire?",
+   "options": [
+    "Manchester",
+    "Concord",
+    "Nashua",
+    "Portsmouth"
+   ],
+   "answer": 1,
+   "fact": "Concord has been the capital since 1808.",
+   "sayAnswer": "Concord! Concord has been the capital since 1808.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Concord,_New_Hampshire",
+    "https://en.wikipedia.org/wiki/New_Hampshire"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:33"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is New Hampshire's nickname?",
+   "options": [
+    "The Granite State",
+    "The Bay State",
+    "The Pine Tree State",
+    "The Garden State"
+   ],
+   "answer": 0,
+   "fact": "It is named for its huge granite quarries.",
+   "sayAnswer": "The Granite State! It is named for its huge granite quarries.",
+   "src": [
+    "https://en.wikipedia.org/wiki/New_Hampshire",
+    "https://en.wikipedia.org/wiki/New_Hampshire"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🪨"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the highest peak in the northeastern United States?",
+   "options": [
+    "Mount Washington",
+    "Mount Marcy",
+    "Mount Katahdin",
+    "Mount Mansfield"
+   ],
+   "answer": 0,
+   "fact": "Mount Washington is 6,288 feet (1,917 m) high.",
+   "sayAnswer": "Mount Washington! Mount Washington is 6288 feet high.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Washington",
+    "https://en.wikipedia.org/wiki/New_Hampshire"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏔️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What weather record was set on Mount Washington in 1934?",
+   "options": [
+    "A 231 mph wind gust",
+    "12 ft of snow in a day",
+    "Minus 80 degrees",
+    "A month of fog"
+   ],
+   "answer": 0,
+   "fact": "It was the world record for surface wind for more than 60 years.",
+   "sayAnswer": "A 231 miles per hour wind gust! It was the world record for surface wind for more than 60 years.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Washington",
+    "https://en.wikipedia.org/wiki/New_Hampshire"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌬️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is New Hampshire's famous state motto?",
+   "options": [
+    "Live Free or Die",
+    "Don't Tread on Me",
+    "In God We Trust",
+    "Ever Upward"
+   ],
+   "answer": 0,
+   "fact": "The words come from General John Stark in 1809.",
+   "sayAnswer": "Live Free or Die! The words come from General John Stark in 1809.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Live_Free_or_Die",
+    "https://en.wikipedia.org/wiki/New_Hampshire"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗽"
+   },
+   "kind": "choice"
+  }
+ ]
+}

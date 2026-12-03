@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-021",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "COLORADO QUIZ",
+ "title": [
+  "COLORADO",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Colorado? Five questions, three seconds each. The last one will take your breath away!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Colorado?",
+   "options": [
+    "Boulder",
+    "Denver",
+    "Aspen",
+    "Colorado Springs"
+   ],
+   "answer": 1,
+   "fact": "Denver is the Mile High City, 5,280 feet above sea level.",
+   "sayAnswer": "Denver! Denver is the Mile High City, 5280 feet above sea level.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Denver",
+    "https://en.wikipedia.org/wiki/Colorado"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:08"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which mountain range runs through Colorado?",
+   "options": [
+    "Rocky Mountains",
+    "Appalachians",
+    "Sierra Nevada",
+    "Cascades"
+   ],
+   "answer": 0,
+   "fact": "Colorado has more than 50 peaks above 14,000 feet.",
+   "sayAnswer": "Rocky Mountains! Colorado has more than 50 peaks above 14000 feet.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Rocky_Mountains",
+    "https://en.wikipedia.org/wiki/Colorado"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏔️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the highest peak in the whole Rocky Mountains?",
+   "options": [
+    "Pikes Peak",
+    "Mount Elbert",
+    "Longs Peak",
+    "Mount Blue Sky"
+   ],
+   "answer": 1,
+   "fact": "Mount Elbert is 14,440 feet (4,401 m) high.",
+   "sayAnswer": "Mount Elbert! Mount Elbert is 14440 feet high.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Elbert",
+    "https://en.wikipedia.org/wiki/Colorado"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What does the Spanish word Colorado mean?",
+   "options": [
+    "Colored red",
+    "Snowy",
+    "Mountainous",
+    "Golden"
+   ],
+   "answer": 0,
+   "fact": "Spanish explorers named the Colorado River for its red, muddy water.",
+   "sayAnswer": "Colored red! Spanish explorers named the Colorado River for its red, muddy water.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Colorado",
+    "https://en.wikipedia.org/wiki/Colorado"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🟥"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Colorado is the highest state. What is its average elevation?",
+   "options": [
+    "2,800 feet",
+    "4,800 feet",
+    "6,800 feet",
+    "8,800 feet"
+   ],
+   "answer": 2,
+   "fact": "Colorado's average elevation is about 6,800 feet (2,070 m).",
+   "sayAnswer": "6800 feet! Colorado's average elevation is about 6800 feet.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_elevation",
+    "https://en.wikipedia.org/wiki/Colorado"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📏"
+   },
+   "kind": "choice"
+  }
+ ]
+}

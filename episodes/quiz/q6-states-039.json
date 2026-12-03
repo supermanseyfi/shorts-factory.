@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-039",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WEST VIRGINIA QUIZ",
+ "title": [
+  "WEST VIRGINIA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know West Virginia? Five questions, three seconds each. The last one is a real leap!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of West Virginia?",
+   "options": [
+    "Charleston",
+    "Huntington",
+    "Morgantown",
+    "Wheeling"
+   ],
+   "answer": 0,
+   "fact": "Charleston stands where the Elk and Kanawha rivers meet.",
+   "sayAnswer": "Charleston! Charleston stands where the Elk and Kuh-naw rivers meet.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Charleston,_West_Virginia",
+    "https://en.wikipedia.org/wiki/West_Virginia"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:54"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is West Virginia's nickname?",
+   "options": [
+    "The Mountain State",
+    "The Old Dominion",
+    "The Coal State",
+    "The Bluegrass State"
+   ],
+   "answer": 0,
+   "fact": "It lies entirely within the Appalachian Mountains.",
+   "sayAnswer": "The Mountain State! It lies entirely within the Appalachian Mountains.",
+   "src": [
+    "https://en.wikipedia.org/wiki/West_Virginia",
+    "https://en.wikipedia.org/wiki/West_Virginia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "West Virginia split from which state in 1863?",
+   "options": [
+    "Virginia",
+    "Pennsylvania",
+    "Kentucky",
+    "Maryland"
+   ],
+   "answer": 0,
+   "fact": "It became the 35th state on June 20, 1863.",
+   "sayAnswer": "Virginia! It became the 35th state on June 20, 1863.",
+   "src": [
+    "https://en.wikipedia.org/wiki/West_Virginia",
+    "https://en.wikipedia.org/wiki/West_Virginia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "✂️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which song calls West Virginia almost heaven?",
+   "options": [
+    "Country Roads",
+    "Sweet Home Alabama",
+    "Rocky Top",
+    "Wagon Wheel"
+   ],
+   "answer": 0,
+   "fact": "John Denver's Take Me Home, Country Roads came out in 1971.",
+   "sayAnswer": "Country Roads! John Denver's Take Me Home, Country Roads came out in 1971.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Take_Me_Home,_Country_Roads",
+    "https://en.wikipedia.org/wiki/West_Virginia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎵"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which West Virginia bridge hosts parachute jumps once a year?",
+   "options": [
+    "New River Gorge Bridge",
+    "Golden Gate Bridge",
+    "Royal Gorge Bridge",
+    "Mackinac Bridge"
+   ],
+   "answer": 0,
+   "fact": "On Bridge Day, jumpers leap 876 feet into the gorge.",
+   "sayAnswer": "New River Gorge Bridge! On Bridge Day, jumpers leap 876 feet into the gorge.",
+   "src": [
+    "https://en.wikipedia.org/wiki/New_River_Gorge_Bridge",
+    "https://en.wikipedia.org/wiki/West_Virginia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🪂"
+   },
+   "kind": "choice"
+  }
+ ]
+}

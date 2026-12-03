@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-016",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MASSACHUSETTS QUIZ",
+ "title": [
+  "MASSACHUSETTS",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Massachusetts? Five questions, three seconds each. The last one made a very big splash!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Massachusetts?",
+   "options": [
+    "Boston",
+    "Worcester",
+    "Springfield",
+    "Cambridge"
+   ],
+   "answer": 0,
+   "fact": "Boston, founded in 1630, is one of America's oldest cities.",
+   "sayAnswer": "Boston! Boston, founded in 1630, is one of America's oldest cities.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Boston",
+    "https://en.wikipedia.org/wiki/Massachusetts"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:25"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which ship brought the Pilgrims to Plymouth in 1620?",
+   "options": [
+    "Mayflower",
+    "Santa Maria",
+    "Endeavour",
+    "Discovery"
+   ],
+   "answer": 0,
+   "fact": "About 100 passengers made the 66-day crossing.",
+   "sayAnswer": "Mayflower! About 100 passengers made the 66-day crossing.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mayflower",
+    "https://en.wikipedia.org/wiki/Massachusetts"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛵"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the oldest university in the USA, founded in 1636?",
+   "options": [
+    "Yale",
+    "Harvard",
+    "Princeton",
+    "MIT"
+   ],
+   "answer": 1,
+   "fact": "Harvard is in Cambridge, just across the river from Boston.",
+   "sayAnswer": "Harvard! Harvard is in Cambridge, just across the river from Boston.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Harvard_University",
+    "https://en.wikipedia.org/wiki/Massachusetts"
+   ],
+   "say": "Which is the oldest university in the U.S.A., founded in 1636?",
+   "visual": {
+    "type": "emoji",
+    "text": "🎓"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which sport was invented in Springfield, Massachusetts, in 1891?",
+   "options": [
+    "Baseball",
+    "Basketball",
+    "Ice hockey",
+    "Tennis"
+   ],
+   "answer": 1,
+   "fact": "James Naismith used two peach baskets as the first hoops.",
+   "sayAnswer": "Basketball! James Naismith used two peach baskets as the first hoops.",
+   "src": [
+    "https://en.wikipedia.org/wiki/History_of_basketball",
+    "https://en.wikipedia.org/wiki/Massachusetts"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏀"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What was thrown into Boston Harbor in the famous protest of 1773?",
+   "options": [
+    "Tea",
+    "Coffee",
+    "Sugar",
+    "Rum"
+   ],
+   "answer": 0,
+   "fact": "Colonists dumped 342 chests of British tea into the harbor.",
+   "sayAnswer": "Tea! Colonists dumped 342 chests of British tea into the harbor.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Boston_Tea_Party",
+    "https://en.wikipedia.org/wiki/Massachusetts"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🫖"
+   },
+   "kind": "choice"
+  }
+ ]
+}

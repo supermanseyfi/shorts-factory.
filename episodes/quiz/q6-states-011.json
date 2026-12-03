@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-011",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NEW JERSEY QUIZ",
+ "title": [
+  "NEW JERSEY",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know New Jersey? Five questions, three seconds each. The last one is a board game!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of New Jersey?",
+   "options": [
+    "Newark",
+    "Jersey City",
+    "Trenton",
+    "Atlantic City"
+   ],
+   "answer": 2,
+   "fact": "Trenton has been the capital since 1790.",
+   "sayAnswer": "Trenton! Trenton has been the capital since 1790.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Trenton,_New_Jersey",
+    "https://en.wikipedia.org/wiki/New_Jersey"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:34"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is New Jersey's nickname?",
+   "options": [
+    "The Garden State",
+    "The Empire State",
+    "The Bay State",
+    "The Ocean State"
+   ],
+   "answer": 0,
+   "fact": "New Jersey is still famous for its tomatoes, blueberries and cranberries.",
+   "sayAnswer": "The Garden State! New Jersey is still famous for its tomatoes, blueberries and cranberries.",
+   "src": [
+    "https://en.wikipedia.org/wiki/New_Jersey",
+    "https://en.wikipedia.org/wiki/New_Jersey"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍅"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which river separates New Jersey from New York City?",
+   "options": [
+    "Hudson River",
+    "Delaware River",
+    "East River",
+    "Raritan River"
+   ],
+   "answer": 0,
+   "fact": "The George Washington Bridge crosses the Hudson to Manhattan.",
+   "sayAnswer": "Hudson River! The George Washington Bridge crosses the Hudson to Manhattan.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hudson_River",
+    "https://en.wikipedia.org/wiki/New_Jersey"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌉"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which inventor built his famous laboratory at Menlo Park, New Jersey?",
+   "options": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Alexander Graham Bell",
+    "Henry Ford"
+   ],
+   "answer": 0,
+   "fact": "Edison developed his light bulb and the phonograph there.",
+   "sayAnswer": "Thomas Edison! Edison developed his light bulb and the phonograph there.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Menlo_Park,_New_Jersey",
+    "https://en.wikipedia.org/wiki/New_Jersey"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💡"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which board game takes its street names from Atlantic City?",
+   "options": [
+    "Monopoly",
+    "Risk",
+    "Clue",
+    "Scrabble"
+   ],
+   "answer": 0,
+   "fact": "Boardwalk and Park Place are real places in Atlantic City.",
+   "sayAnswer": "Monopoly! Boardwalk and Park Place are real places in Atlantic City.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "https://en.wikipedia.org/wiki/New_Jersey"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎲"
+   },
+   "kind": "choice"
+  }
+ ]
+}

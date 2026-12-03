@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-036",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NEW MEXICO QUIZ",
+ "title": [
+  "NEW MEXICO",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know New Mexico? Five questions, three seconds each. The last one looks like snow!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of New Mexico?",
+   "options": [
+    "Albuquerque",
+    "Santa Fe",
+    "Las Cruces",
+    "Roswell"
+   ],
+   "answer": 1,
+   "fact": "Founded in 1610, Santa Fe is the oldest state capital in the USA.",
+   "sayAnswer": "Santa Fay! Founded in 1610, Santa Fay is the oldest state capital in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "https://en.wikipedia.org/wiki/New_Mexico"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:35"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which New Mexico town is famous for a 1947 UFO story?",
+   "options": [
+    "Roswell",
+    "Taos",
+    "Gallup",
+    "Carlsbad"
+   ],
+   "answer": 0,
+   "fact": "The town now has a UFO museum and alien street lamps.",
+   "sayAnswer": "Roswell! The town now has a UFO museum and alien street lamps.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Roswell_incident",
+    "https://en.wikipedia.org/wiki/New_Mexico"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🛸"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What fills the sky over Albuquerque every October?",
+   "options": [
+    "Hot-air balloons",
+    "Fireworks",
+    "Kites",
+    "Northern lights"
+   ],
+   "answer": 0,
+   "fact": "It is the largest hot-air balloon festival in the world.",
+   "sayAnswer": "Hot-air balloons! It is the largest hot-air balloon festival in the world.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Albuquerque_International_Balloon_Fiesta",
+    "https://en.wikipedia.org/wiki/New_Mexico"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎈"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Santa Fe is the highest state capital in the USA. How high is it?",
+   "options": [
+    "About 3,000 feet",
+    "About 5,000 feet",
+    "About 7,000 feet",
+    "About 9,000 feet"
+   ],
+   "answer": 2,
+   "fact": "Santa Fe sits about 7,000 feet (2,130 m) above sea level.",
+   "sayAnswer": "About 7000 feet! Santa Fay sits about 7000 feet above sea level.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+    "https://en.wikipedia.org/wiki/New_Mexico"
+   ],
+   "say": "Santa Fay is the highest state capital in the U.S.A. How high is it?",
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What makes the dunes of White Sands National Park white?",
+   "options": [
+    "Gypsum",
+    "Salt",
+    "Snow",
+    "Quartz"
+   ],
+   "answer": 0,
+   "fact": "It is the largest gypsum dune field in the world.",
+   "sayAnswer": "Gypsum! It is the largest gypsum dune field in the world.",
+   "src": [
+    "https://en.wikipedia.org/wiki/White_Sands_National_Park",
+    "https://en.wikipedia.org/wiki/New_Mexico"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏜️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

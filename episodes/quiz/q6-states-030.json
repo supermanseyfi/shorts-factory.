@@ -1,0 +1,150 @@
+{
+ "id": "q6-states-030",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "UTAH QUIZ",
+ "title": [
+  "UTAH",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Utah? Five questions, three seconds each. The last one is worth its weight in gold!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Utah?",
+   "options": [
+    "Salt Lake City",
+    "Provo",
+    "Ogden",
+    "Moab"
+   ],
+   "answer": 0,
+   "fact": "Salt Lake City was founded by Mormon pioneers in 1847.",
+   "sayAnswer": "Salt Lake City! Salt Lake City was founded by Mormon pioneers in 1847.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Salt_Lake_City",
+    "https://en.wikipedia.org/wiki/Utah"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:49"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Why can you float so easily in Utah's Great Salt Lake?",
+   "options": [
+    "It is very salty",
+    "It is very warm",
+    "It is very shallow",
+    "It has strong currents"
+   ],
+   "answer": 0,
+   "fact": "The lake is several times saltier than the ocean.",
+   "sayAnswer": "It is very salty! The lake is several times saltier than the ocean.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Great_Salt_Lake",
+    "https://en.wikipedia.org/wiki/Utah"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧂"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How many national parks does Utah have?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "fact": "The Mighty Five: Zion, Bryce Canyon, Arches, Canyonlands, Capitol Reef.",
+   "sayAnswer": "5! The Mighty Five: Zion, Bryce Canyon, Arches, Canyonlands, Capitol Reef.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States",
+    "https://en.wikipedia.org/wiki/Utah"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏞️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Utah park is famous for more than 2,000 natural stone arches?",
+   "options": [
+    "Arches",
+    "Zion",
+    "Bryce Canyon",
+    "Capitol Reef"
+   ],
+   "answer": 0,
+   "fact": "Delicate Arch even appears on Utah license plates.",
+   "sayAnswer": "Arches! Delicate Arch even appears on Utah license plates.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Arches_National_Park",
+    "https://en.wikipedia.org/wiki/Utah"
+   ],
+   "say": "Which Utah park is famous for more than 2000 natural stone arches?",
+   "visual": {
+    "type": "emoji",
+    "text": "🏜️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "The first railroad across the USA was finished in Utah with a spike of what?",
+   "options": [
+    "Gold",
+    "Silver",
+    "Iron",
+    "Copper"
+   ],
+   "answer": 0,
+   "fact": "The golden spike was driven at Promontory Summit in 1869.",
+   "sayAnswer": "Gold! The golden spike was driven at Promontory Summit in 1869.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Golden_spike",
+    "https://en.wikipedia.org/wiki/Utah"
+   ],
+   "say": "The first railroad across the U.S.A. was finished in Utah with a spike of what?",
+   "visual": {
+    "type": "emoji",
+    "text": "🚂"
+   },
+   "kind": "choice"
+  }
+ ]
+}

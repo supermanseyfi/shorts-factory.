@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-033",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "ARKANSAS QUIZ",
+ "title": [
+  "ARKANSAS",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Arkansas? Five questions, three seconds each. The last one is a real gem!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Arkansas?",
+   "options": [
+    "Little Rock",
+    "Fayetteville",
+    "Fort Smith",
+    "Hot Springs"
+   ],
+   "answer": 0,
+   "fact": "Little Rock is named after a small rock outcrop on the Arkansas River.",
+   "sayAnswer": "Little Rock! Little Rock is named after a small rock outcrop on the Arkansas River.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Little_Rock,_Arkansas",
+    "https://en.wikipedia.org/wiki/Arkansas"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:05"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Arkansas's nickname?",
+   "options": [
+    "The Natural State",
+    "The Sunshine State",
+    "The Treasure State",
+    "The Prairie State"
+   ],
+   "answer": 0,
+   "fact": "It celebrates the state's mountains, forests, rivers and hot springs.",
+   "sayAnswer": "The Natural State! It celebrates the state's mountains, forests, rivers and hot springs.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Arkansas",
+    "https://en.wikipedia.org/wiki/Arkansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌳"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which retail giant was founded in Arkansas in 1962?",
+   "options": [
+    "Walmart",
+    "Target",
+    "Costco",
+    "Kmart"
+   ],
+   "answer": 0,
+   "fact": "Sam Walton opened the first Walmart in Rogers, Arkansas.",
+   "sayAnswer": "Walmart! Sam Walton opened the first Walmart in Rogers, Arkansas.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Walmart",
+    "https://en.wikipedia.org/wiki/Arkansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🛒"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which mountains cover northern Arkansas?",
+   "options": [
+    "The Ozarks",
+    "The Rockies",
+    "The Smokies",
+    "The Catskills"
+   ],
+   "answer": 0,
+   "fact": "The Ozarks stretch across Arkansas, Missouri and Oklahoma.",
+   "sayAnswer": "The Ozarks! The Ozarks stretch across Arkansas, Missouri and Oklahoma.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Ozarks",
+    "https://en.wikipedia.org/wiki/Arkansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "At one Arkansas state park, visitors can dig for and keep what?",
+   "options": [
+    "Diamonds",
+    "Gold",
+    "Emeralds",
+    "Fossils"
+   ],
+   "answer": 0,
+   "fact": "Crater of Diamonds is the only public diamond mine in the world.",
+   "sayAnswer": "Diamonds! Crater of Diamonds is the only public diamond mine in the world.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Crater_of_Diamonds_State_Park",
+    "https://en.wikipedia.org/wiki/Arkansas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💎"
+   },
+   "kind": "choice"
+  }
+ ]
+}

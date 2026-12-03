@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-017",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "INDIANA QUIZ",
+ "title": [
+  "INDIANA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Indiana? Five questions, three seconds each. The last one is paved with a surprise!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Indiana?",
+   "options": [
+    "Fort Wayne",
+    "Indianapolis",
+    "Evansville",
+    "South Bend"
+   ],
+   "answer": 1,
+   "fact": "Indianapolis sits almost exactly in the center of the state.",
+   "sayAnswer": "Indianapolis! Indianapolis sits almost exactly in the center of the state.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Indianapolis",
+    "https://en.wikipedia.org/wiki/Indiana"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:18"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What are people from Indiana called?",
+   "options": [
+    "Hoosiers",
+    "Buckeyes",
+    "Badgers",
+    "Sooners"
+   ],
+   "answer": 0,
+   "fact": "Nobody is sure where the word Hoosier comes from.",
+   "sayAnswer": "Hoosiers! Nobody is sure where the word Hoosier comes from.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hoosier",
+    "https://en.wikipedia.org/wiki/Indiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🤔"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous car race is held in Indianapolis every May?",
+   "options": [
+    "Indy 500",
+    "Daytona 500",
+    "Le Mans",
+    "Monaco Grand Prix"
+   ],
+   "answer": 0,
+   "fact": "The Indianapolis 500 was first run in 1911.",
+   "sayAnswer": "Indy 500! The Indianapolis 500 was first run in 1911.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Indianapolis_500",
+    "https://en.wikipedia.org/wiki/Indiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏎️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Great Lake touches northern Indiana?",
+   "options": [
+    "Lake Erie",
+    "Lake Michigan",
+    "Lake Huron",
+    "Lake Superior"
+   ],
+   "answer": 1,
+   "fact": "Indiana Dunes National Park lines the Lake Michigan shore.",
+   "sayAnswer": "Lake Michigan! Indiana Dunes National Park lines the Lake Michigan shore.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Indiana_Dunes_National_Park",
+    "https://en.wikipedia.org/wiki/Indiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "The Indy 500 track is nicknamed after what it was once paved with?",
+   "options": [
+    "Bricks",
+    "Cobblestones",
+    "Wood",
+    "Gravel"
+   ],
+   "answer": 0,
+   "fact": "The Brickyard was paved with 3.2 million bricks in 1909.",
+   "sayAnswer": "Bricks! The Brickyard was paved with 3.2 million bricks in 1909.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway",
+    "https://en.wikipedia.org/wiki/Indiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧱"
+   },
+   "kind": "choice"
+  }
+ ]
+}

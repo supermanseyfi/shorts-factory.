@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-042",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MAINE QUIZ",
+ "title": [
+  "MAINE",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Maine? Five questions, three seconds each. The last one is wild and blue!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Maine?",
+   "options": [
+    "Portland",
+    "Augusta",
+    "Bangor",
+    "Bar Harbor"
+   ],
+   "answer": 1,
+   "fact": "Augusta is on the Kennebec River.",
+   "sayAnswer": "Augusta! Augusta is on the Kennebec River.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Augusta,_Maine",
+    "https://en.wikipedia.org/wiki/Maine"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:23"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Maine is famous for which seafood?",
+   "options": [
+    "Lobster",
+    "Blue crab",
+    "Oysters",
+    "Tuna"
+   ],
+   "answer": 0,
+   "fact": "Maine lands most of the lobster caught in the United States.",
+   "sayAnswer": "Lobster! Maine lands most of the lobster caught in the United States.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Maine",
+    "https://en.wikipedia.org/wiki/Maine"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦞"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How many other states does Maine share a border with?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "fact": "Only New Hampshire. No other state borders just one state.",
+   "sayAnswer": "1! Only New Hampshire. No other state borders just one state.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Maine",
+    "https://en.wikipedia.org/wiki/Maine"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗺️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which national park is on the coast of Maine?",
+   "options": [
+    "Acadia",
+    "Shenandoah",
+    "Olympic",
+    "Everglades"
+   ],
+   "answer": 0,
+   "fact": "Acadia's Cadillac Mountain is one of the first US spots to see sunrise.",
+   "sayAnswer": "Acadia! Acadia's Cadillac Mountain is one of the first U.S. spots to see sunrise.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Acadia_National_Park",
+    "https://en.wikipedia.org/wiki/Maine"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌅"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Maine grows almost all of America's wild what?",
+   "options": [
+    "Blueberries",
+    "Strawberries",
+    "Cranberries",
+    "Mushrooms"
+   ],
+   "answer": 0,
+   "fact": "Maine produces nearly all the wild blueberries in the USA.",
+   "sayAnswer": "Blueberries! Maine produces nearly all the wild blueberries in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Maine",
+    "https://en.wikipedia.org/wiki/Maine"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🫐"
+   },
+   "kind": "choice"
+  }
+ ]
+}

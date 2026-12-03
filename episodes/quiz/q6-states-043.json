@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-043",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MONTANA QUIZ",
+ "title": [
+  "MONTANA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Montana? Five questions, three seconds each. The last one needs a map of Canada!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Montana?",
+   "options": [
+    "Billings",
+    "Helena",
+    "Missoula",
+    "Bozeman"
+   ],
+   "answer": 1,
+   "fact": "Helena began as a gold rush camp in 1864.",
+   "sayAnswer": "Hellena! Hellena began as a gold rush camp in 1864.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Helena,_Montana",
+    "https://en.wikipedia.org/wiki/Montana"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:30"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Montana's nickname?",
+   "options": [
+    "Big Sky Country",
+    "Land of Enchantment",
+    "The Last Frontier",
+    "The Great Plains"
+   ],
+   "answer": 0,
+   "fact": "Montana is the fourth largest state but has just over a million people.",
+   "sayAnswer": "Big Sky Country! Montana is the fourth largest state but has just over a million people.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Montana",
+    "https://en.wikipedia.org/wiki/Montana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌤️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Montana national park is called the Crown of the Continent?",
+   "options": [
+    "Glacier",
+    "Yellowstone",
+    "Grand Teton",
+    "Badlands"
+   ],
+   "answer": 0,
+   "fact": "Glacier National Park borders Canada's Waterton Lakes park.",
+   "sayAnswer": "Glacier! Glacier National Park borders Canada's Waterton Lakes park.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Glacier_National_Park_(U.S.)",
+    "https://en.wikipedia.org/wiki/Montana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏔️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Montana comes from a Spanish word. What does it mean?",
+   "options": [
+    "Mountain",
+    "Meadow",
+    "Snow",
+    "Buffalo"
+   ],
+   "answer": 0,
+   "fact": "The Rocky Mountains fill the western third of the state.",
+   "sayAnswer": "Mountain! The Rocky Mountains fill the western third of the state.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Montana",
+    "https://en.wikipedia.org/wiki/Montana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Montana borders how many Canadian provinces?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "fact": "British Columbia, Alberta and Saskatchewan. No state touches more.",
+   "sayAnswer": "3! British Columbia, Alberta and Saskatchewan. No state touches more.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Montana",
+    "https://en.wikipedia.org/wiki/Montana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍁"
+   },
+   "kind": "choice"
+  }
+ ]
+}

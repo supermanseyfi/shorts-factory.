@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-038",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "IDAHO QUIZ",
+ "title": [
+  "IDAHO",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Idaho? Five questions, three seconds each. The last one beats Niagara!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Idaho?",
+   "options": [
+    "Boise",
+    "Idaho Falls",
+    "Pocatello",
+    "Coeur d'Alene"
+   ],
+   "answer": 0,
+   "fact": "Boise comes from the French word for wooded.",
+   "sayAnswer": "Boise! Boise comes from the French word for wooded.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Boise,_Idaho",
+    "https://en.wikipedia.org/wiki/Idaho"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:16"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Idaho is famous for growing which vegetable?",
+   "options": [
+    "Potatoes",
+    "Carrots",
+    "Pumpkins",
+    "Onions"
+   ],
+   "answer": 0,
+   "fact": "Idaho grows about a third of all potatoes in the USA.",
+   "sayAnswer": "Potatoes! Idaho grows about a third of all potatoes in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Idaho",
+    "https://en.wikipedia.org/wiki/Idaho"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🥔"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Idaho's nickname?",
+   "options": [
+    "The Gem State",
+    "The Potato State",
+    "The Treasure State",
+    "The Silver State"
+   ],
+   "answer": 0,
+   "fact": "Idaho produces more than 70 kinds of precious stones.",
+   "sayAnswer": "The Gem State! Idaho produces more than 70 kinds of precious stones.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Idaho",
+    "https://en.wikipedia.org/wiki/Idaho"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💎"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which canyon on Idaho's border is North America's deepest river gorge?",
+   "options": [
+    "Hells Canyon",
+    "Grand Canyon",
+    "Black Canyon",
+    "Kings Canyon"
+   ],
+   "answer": 0,
+   "fact": "Hells Canyon on the Snake River is almost 8,000 feet deep.",
+   "sayAnswer": "Hells Canyon! Hells Canyon on the Snake River is almost 8000 feet deep.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hells_Canyon",
+    "https://en.wikipedia.org/wiki/Idaho"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏞️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Idaho waterfall is taller than Niagara Falls?",
+   "options": [
+    "Shoshone Falls",
+    "Multnomah Falls",
+    "Yosemite Falls",
+    "Snoqualmie Falls"
+   ],
+   "answer": 0,
+   "fact": "Shoshone Falls drops 212 feet on the Snake River.",
+   "sayAnswer": "Sho-sho-nee Falls! Sho-sho-nee Falls drops 212 feet on the Snake River.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Shoshone_Falls",
+    "https://en.wikipedia.org/wiki/Idaho"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💦"
+   },
+   "kind": "choice"
+  }
+ ]
+}

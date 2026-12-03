@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-018",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MARYLAND QUIZ",
+ "title": [
+  "MARYLAND",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Maryland? Five questions, three seconds each. You sing the last answer at every ball game!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Maryland?",
+   "options": [
+    "Baltimore",
+    "Annapolis",
+    "Frederick",
+    "Rockville"
+   ],
+   "answer": 1,
+   "fact": "Annapolis is also home to the US Naval Academy.",
+   "sayAnswer": "Annapolis! Annapolis is also home to the U.S. Naval Academy.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Annapolis,_Maryland",
+    "https://en.wikipedia.org/wiki/Maryland"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:24"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the largest city in Maryland?",
+   "options": [
+    "Baltimore",
+    "Annapolis",
+    "Bethesda",
+    "Columbia"
+   ],
+   "answer": 0,
+   "fact": "Baltimore grew up around one of America's great seaports.",
+   "sayAnswer": "Baltimore! Baltimore grew up around one of America's great seaports.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Baltimore",
+    "https://en.wikipedia.org/wiki/Maryland"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏙️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which large bay almost cuts Maryland in two?",
+   "options": [
+    "Chesapeake Bay",
+    "Delaware Bay",
+    "Tampa Bay",
+    "Hudson Bay"
+   ],
+   "answer": 0,
+   "fact": "Chesapeake Bay is the largest estuary in the United States.",
+   "sayAnswer": "Chesapeake Bay! Chesapeake Bay is the largest estuary in the United States.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Chesapeake_Bay",
+    "https://en.wikipedia.org/wiki/Maryland"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which seafood is Maryland most famous for?",
+   "options": [
+    "Lobster",
+    "Blue crab",
+    "Salmon",
+    "Shrimp"
+   ],
+   "answer": 1,
+   "fact": "Steamed blue crabs and crab cakes are Maryland classics.",
+   "sayAnswer": "Blue crab! Steamed blue crabs and crab cakes are Maryland classics.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Callinectes_sapidus",
+    "https://en.wikipedia.org/wiki/Maryland"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦀"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which song was written at Baltimore's Fort McHenry in 1814?",
+   "options": [
+    "Star-Spangled Banner",
+    "America the Beautiful",
+    "Yankee Doodle",
+    "God Bless America"
+   ],
+   "answer": 0,
+   "fact": "Francis Scott Key wrote the words that became the national anthem.",
+   "sayAnswer": "Star-Spangled Banner! Francis Scott Key wrote the words that became the national anthem.",
+   "src": [
+    "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner",
+    "https://en.wikipedia.org/wiki/Maryland"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎵"
+   },
+   "kind": "choice"
+  }
+ ]
+}

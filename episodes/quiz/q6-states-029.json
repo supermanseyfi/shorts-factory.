@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-029",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "CONNECTICUT QUIZ",
+ "title": [
+  "CONNECTICUT",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Connecticut? Five questions, three seconds each. The last one runs on atoms!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Connecticut?",
+   "options": [
+    "New Haven",
+    "Hartford",
+    "Stamford",
+    "Bridgeport"
+   ],
+   "answer": 1,
+   "fact": "Hartford is known as the insurance capital of the world.",
+   "sayAnswer": "Hartford! Hartford is known as the insurance capital of the world.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hartford,_Connecticut",
+    "https://en.wikipedia.org/wiki/Connecticut"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:09"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous university is in New Haven, Connecticut?",
+   "options": [
+    "Yale",
+    "Harvard",
+    "Brown",
+    "Princeton"
+   ],
+   "answer": 0,
+   "fact": "Yale was founded in 1701.",
+   "sayAnswer": "Yale! Yale was founded in 1701.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Yale_University",
+    "https://en.wikipedia.org/wiki/Connecticut"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎓"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Connecticut's nickname?",
+   "options": [
+    "The Constitution State",
+    "The Bay State",
+    "The Granite State",
+    "The Garden State"
+   ],
+   "answer": 0,
+   "fact": "Its Fundamental Orders of 1639 are called the first written constitution.",
+   "sayAnswer": "The Constitution State! Its Fundamental Orders of 1639 are called the first written constitution.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Fundamental_Orders_of_Connecticut",
+    "https://en.wikipedia.org/wiki/Connecticut"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📜"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which dictionary maker was born in Connecticut in 1758?",
+   "options": [
+    "Noah Webster",
+    "Samuel Johnson",
+    "Peter Roget",
+    "Mark Twain"
+   ],
+   "answer": 0,
+   "fact": "Noah Webster published his first American dictionary in 1806.",
+   "sayAnswer": "Noah Webster! Noah Webster published his first American dictionary in 1806.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Noah_Webster",
+    "https://en.wikipedia.org/wiki/Connecticut"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📖"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What was the first nuclear-powered submarine, built in Groton?",
+   "options": [
+    "USS Nautilus",
+    "USS Enterprise",
+    "USS Arizona",
+    "USS Constitution"
+   ],
+   "answer": 0,
+   "fact": "USS Nautilus was launched in 1954 and is now a museum in Groton.",
+   "sayAnswer": "USS Nautilus! USS Nautilus was launched in 1954 and is now a museum in Grotton.",
+   "src": [
+    "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)",
+    "https://en.wikipedia.org/wiki/Connecticut"
+   ],
+   "say": "What was the first nuclear-powered submarine, built in Grotton?",
+   "visual": {
+    "type": "emoji",
+    "text": "⚓"
+   },
+   "kind": "choice"
+  }
+ ]
+}

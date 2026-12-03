@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-026",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "KENTUCKY QUIZ",
+ "title": [
+  "KENTUCKY",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Kentucky? Five questions, three seconds each. The last one goes deep underground!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Kentucky?",
+   "options": [
+    "Louisville",
+    "Lexington",
+    "Frankfort",
+    "Bowling Green"
+   ],
+   "answer": 2,
+   "fact": "Frankfort is one of the smallest state capitals in the USA.",
+   "sayAnswer": "Frankfort! Frankfort is one of the smallest state capitals in the U.S.A.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Frankfort,_Kentucky",
+    "https://en.wikipedia.org/wiki/Kentucky"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:21"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous horse race is run in Louisville every May?",
+   "options": [
+    "Kentucky Derby",
+    "Preakness Stakes",
+    "Belmont Stakes",
+    "Grand National"
+   ],
+   "answer": 0,
+   "fact": "The Kentucky Derby has been run every year since 1875.",
+   "sayAnswer": "Kentucky Derby! The Kentucky Derby has been run every year since 1875.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Kentucky_Derby",
+    "https://en.wikipedia.org/wiki/Kentucky"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏇"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Kentucky's nickname?",
+   "options": [
+    "The Bluegrass State",
+    "The Volunteer State",
+    "The Hoosier State",
+    "The Mountain State"
+   ],
+   "answer": 0,
+   "fact": "Bluegrass is the lush grass that feeds its famous horses.",
+   "sayAnswer": "The Bluegrass State! Bluegrass is the lush grass that feeds its famous horses.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Kentucky",
+    "https://en.wikipedia.org/wiki/Kentucky"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌱"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which fried chicken chain started in Kentucky?",
+   "options": [
+    "KFC",
+    "Popeyes",
+    "Chick-fil-A",
+    "Wendy's"
+   ],
+   "answer": 0,
+   "fact": "Colonel Sanders first served his chicken in Corbin, Kentucky.",
+   "sayAnswer": "KFC! Colonel Sanders first served his chicken in Corbin, Kentucky.",
+   "src": [
+    "https://en.wikipedia.org/wiki/KFC",
+    "https://en.wikipedia.org/wiki/Kentucky"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍗"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is the name of the world's longest known cave system, in Kentucky?",
+   "options": [
+    "Mammoth Cave",
+    "Carlsbad Caverns",
+    "Wind Cave",
+    "Luray Caverns"
+   ],
+   "answer": 0,
+   "fact": "More than 420 miles of Mammoth Cave have been mapped.",
+   "sayAnswer": "Mammoth Cave! More than 420 miles of Mammoth Cave have been mapped.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park",
+    "https://en.wikipedia.org/wiki/Kentucky"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦇"
+   },
+   "kind": "choice"
+  }
+ ]
+}

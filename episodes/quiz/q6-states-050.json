@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-050",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WYOMING QUIZ",
+ "title": [
+  "WYOMING",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Wyoming? Five questions, three seconds each. The last one is the final question of all 50 states!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Wyoming?",
+   "options": [
+    "Cheyenne",
+    "Casper",
+    "Jackson",
+    "Laramie"
+   ],
+   "answer": 0,
+   "fact": "Cheyenne is named after the Cheyenne people.",
+   "sayAnswer": "Cheyenne! Cheyenne is named after the Cheyenne people.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Cheyenne,_Wyoming",
+    "https://en.wikipedia.org/wiki/Wyoming"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:56"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which was the world's first national park, mostly in Wyoming?",
+   "options": [
+    "Yellowstone",
+    "Yosemite",
+    "Grand Teton",
+    "Glacier"
+   ],
+   "answer": 0,
+   "fact": "Yellowstone was created in 1872.",
+   "sayAnswer": "Yellowstone! Yellowstone was created in 1872.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+    "https://en.wikipedia.org/wiki/Wyoming"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦬"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Yellowstone geyser is famous for erupting on schedule?",
+   "options": [
+    "Old Faithful",
+    "Steamboat",
+    "Castle",
+    "Grand"
+   ],
+   "answer": 0,
+   "fact": "Old Faithful erupts about every 90 minutes.",
+   "sayAnswer": "Old Faithful! Old Faithful erupts about every 90 minutes.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Old_Faithful",
+    "https://en.wikipedia.org/wiki/Wyoming"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛲"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Wyoming holds which US population record?",
+   "options": [
+    "Fewest people",
+    "Youngest people",
+    "Oldest people",
+    "Most people per mile"
+   ],
+   "answer": 0,
+   "fact": "Fewer than 600,000 people live in the whole state.",
+   "sayAnswer": "Fewest people! Fewer than 600000 people live in the whole state.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Wyoming",
+    "https://en.wikipedia.org/wiki/Wyoming"
+   ],
+   "say": "Wyoming holds which U.S. population record?",
+   "visual": {
+    "type": "emoji",
+    "text": "👥"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Wyoming rock tower was America's first national monument?",
+   "options": [
+    "Devils Tower",
+    "Chimney Rock",
+    "Shiprock",
+    "Independence Rock"
+   ],
+   "answer": 0,
+   "fact": "President Theodore Roosevelt protected Devils Tower in 1906.",
+   "sayAnswer": "Devils Tower! President Theodore Roosevelt protected Devils Tower in 1906.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Devils_Tower",
+    "https://en.wikipedia.org/wiki/Wyoming"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗿"
+   },
+   "kind": "choice"
+  }
+ ]
+}

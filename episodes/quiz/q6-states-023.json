@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-023",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "SOUTH CAROLINA QUIZ",
+ "title": [
+  "SOUTH CAROLINA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know South Carolina? Five questions, three seconds each. You can dance to the last answer!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of South Carolina?",
+   "options": [
+    "Charleston",
+    "Columbia",
+    "Greenville",
+    "Myrtle Beach"
+   ],
+   "answer": 1,
+   "fact": "Columbia was founded in 1786 to be the state capital.",
+   "sayAnswer": "Columbia! Columbia was founded in 1786 to be the state capital.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "https://en.wikipedia.org/wiki/South_Carolina"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:45"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is South Carolina's nickname?",
+   "options": [
+    "The Palmetto State",
+    "The Peach State",
+    "The Magnolia State",
+    "The Pelican State"
+   ],
+   "answer": 0,
+   "fact": "The palmetto tree appears on the state flag.",
+   "sayAnswer": "The Palmetto State! The palmetto tree appears on the state flag.",
+   "src": [
+    "https://en.wikipedia.org/wiki/South_Carolina",
+    "https://en.wikipedia.org/wiki/South_Carolina"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌴"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "South Carolina grows more of which fruit than Georgia?",
+   "options": [
+    "Peaches",
+    "Apples",
+    "Oranges",
+    "Cherries"
+   ],
+   "answer": 0,
+   "fact": "Only California grows more peaches than South Carolina.",
+   "sayAnswer": "Peaches! Only California grows more peaches than South Carolina.",
+   "src": [
+    "https://en.wikipedia.org/wiki/South_Carolina",
+    "https://en.wikipedia.org/wiki/South_Carolina"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍑"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which South Carolina beach resort is known as the Grand Strand?",
+   "options": [
+    "Myrtle Beach",
+    "Hilton Head",
+    "Folly Beach",
+    "Daytona Beach"
+   ],
+   "answer": 0,
+   "fact": "The Grand Strand is about 60 miles of sandy coast.",
+   "sayAnswer": "Myrtle Beach! The Grand Strand is about 60 miles of sandy coast.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Grand_Strand",
+    "https://en.wikipedia.org/wiki/South_Carolina"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏖️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which 1920s dance craze is named after a South Carolina city?",
+   "options": [
+    "The Charleston",
+    "The Tango",
+    "The Twist",
+    "The Foxtrot"
+   ],
+   "answer": 0,
+   "fact": "Charleston, founded in 1670, is the state's oldest city.",
+   "sayAnswer": "The Charleston! Charleston, founded in 1670, is the state's oldest city.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Charleston_(dance)",
+    "https://en.wikipedia.org/wiki/South_Carolina"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💃"
+   },
+   "kind": "choice"
+  }
+ ]
+}

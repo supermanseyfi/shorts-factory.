@@ -1,0 +1,150 @@
+{
+ "id": "q6-states-012",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "VIRGINIA QUIZ",
+ "title": [
+  "VIRGINIA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Virginia? Five questions, three seconds each. Number five is a presidential record!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Virginia?",
+   "options": [
+    "Virginia Beach",
+    "Norfolk",
+    "Richmond",
+    "Arlington"
+   ],
+   "answer": 2,
+   "fact": "Richmond has been Virginia's capital since 1780.",
+   "sayAnswer": "Richmond! Richmond has been Virginia's capital since 1780.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Richmond,_Virginia",
+    "https://en.wikipedia.org/wiki/Virginia"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:51"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which was the first permanent English settlement in America, in 1607?",
+   "options": [
+    "Plymouth",
+    "Jamestown",
+    "Roanoke",
+    "Williamsburg"
+   ],
+   "answer": 1,
+   "fact": "Jamestown was founded 13 years before the Pilgrims reached Plymouth.",
+   "sayAnswer": "Jamestown! Jamestown was founded 13 years before the Pilgrims reached Plymouth.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jamestown,_Virginia",
+    "https://en.wikipedia.org/wiki/Virginia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛵"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which US president lived at Mount Vernon in Virginia?",
+   "options": [
+    "George Washington",
+    "Thomas Jefferson",
+    "James Madison",
+    "James Monroe"
+   ],
+   "answer": 0,
+   "fact": "Washington's home stands on the Potomac River, south of the capital.",
+   "sayAnswer": "George Washington! Washington's home stands on the Potomac River, south of the capital.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Vernon",
+    "https://en.wikipedia.org/wiki/Virginia"
+   ],
+   "say": "Which U.S. president lived at Mount Vernon in Virginia?",
+   "visual": {
+    "type": "emoji",
+    "text": "🏡"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which huge government building stands in Arlington, Virginia?",
+   "options": [
+    "The Pentagon",
+    "The Capitol",
+    "The White House",
+    "Fort Knox"
+   ],
+   "answer": 0,
+   "fact": "The Pentagon is one of the largest office buildings in the world.",
+   "sayAnswer": "The Pentagon! The Pentagon is one of the largest office buildings in the world.",
+   "src": [
+    "https://en.wikipedia.org/wiki/The_Pentagon",
+    "https://en.wikipedia.org/wiki/Virginia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏢"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How many US presidents were born in Virginia, more than any other state?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "fact": "They include Washington, Jefferson, Madison and Monroe.",
+   "sayAnswer": "8! They include Washington, Jefferson, Madison and Monroe.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_home_state",
+    "https://en.wikipedia.org/wiki/Virginia"
+   ],
+   "say": "How many U.S. presidents were born in Virginia, more than any other state?",
+   "visual": {
+    "type": "emoji",
+    "text": "🇺🇸"
+   },
+   "kind": "choice"
+  }
+ ]
+}

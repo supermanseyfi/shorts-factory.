@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-047",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NORTH DAKOTA QUIZ",
+ "title": [
+  "NORTH DAKOTA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know North Dakota? Five questions, three seconds each. The last one puts you in the middle of everything!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of North Dakota?",
+   "options": [
+    "Fargo",
+    "Bismarck",
+    "Grand Forks",
+    "Minot"
+   ],
+   "answer": 1,
+   "fact": "Bismarck was named after the German chancellor to attract investors.",
+   "sayAnswer": "Bismarck! Bismarck was named after the German chancellor to attract investors.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Bismarck,_North_Dakota",
+    "https://en.wikipedia.org/wiki/North_Dakota"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:38"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the largest city in North Dakota?",
+   "options": [
+    "Fargo",
+    "Bismarck",
+    "Minot",
+    "Williston"
+   ],
+   "answer": 0,
+   "fact": "Fargo sits on the Red River, facing Minnesota.",
+   "sayAnswer": "Fargo! Fargo sits on the Red River, facing Minnesota.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Fargo,_North_Dakota",
+    "https://en.wikipedia.org/wiki/North_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏙️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which president has a national park named after him in North Dakota?",
+   "options": [
+    "Theodore Roosevelt",
+    "Abraham Lincoln",
+    "Ulysses Grant",
+    "Thomas Jefferson"
+   ],
+   "answer": 0,
+   "fact": "Roosevelt ranched in the North Dakota Badlands in the 1880s.",
+   "sayAnswer": "Theodore Roosevelt! Roosevelt ranched in the North Dakota Badlands in the 1880s.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+    "https://en.wikipedia.org/wiki/North_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦬"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "North Dakota is the top US producer of which sweet food?",
+   "options": [
+    "Honey",
+    "Maple syrup",
+    "Sugar cane",
+    "Peaches"
+   ],
+   "answer": 0,
+   "fact": "Its bees make more honey than those of any other state.",
+   "sayAnswer": "Honey! Its bees make more honey than those of any other state.",
+   "src": [
+    "https://en.wikipedia.org/wiki/North_Dakota",
+    "https://en.wikipedia.org/wiki/North_Dakota"
+   ],
+   "say": "North Dakota is the top U.S. producer of which sweet food?",
+   "visual": {
+    "type": "emoji",
+    "text": "🍯"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "A monument in Rugby, North Dakota, marks the center of what?",
+   "options": [
+    "North America",
+    "The United States",
+    "The Great Plains",
+    "The 48 states"
+   ],
+   "answer": 0,
+   "fact": "Rugby claims to be the geographic center of North America.",
+   "sayAnswer": "North America! Rugby claims to be the geographic center of North America.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Rugby,_North_Dakota",
+    "https://en.wikipedia.org/wiki/North_Dakota"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📍"
+   },
+   "kind": "choice"
+  }
+ ]
+}

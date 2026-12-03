@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-025",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "LOUISIANA QUIZ",
+ "title": [
+  "LOUISIANA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Louisiana? Five questions, three seconds each. The last one is not a county!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Louisiana?",
+   "options": [
+    "New Orleans",
+    "Baton Rouge",
+    "Lafayette",
+    "Shreveport"
+   ],
+   "answer": 1,
+   "fact": "Baton Rouge means Red Stick in French.",
+   "sayAnswer": "Baton Rouge! Baton Rouge means Red Stick in French.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",
+    "https://en.wikipedia.org/wiki/Louisiana"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:22"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which festival fills New Orleans with parades every year?",
+   "options": [
+    "Mardi Gras",
+    "Oktoberfest",
+    "Carnival of Venice",
+    "Burning Man"
+   ],
+   "answer": 0,
+   "fact": "Mardi Gras means Fat Tuesday in French.",
+   "sayAnswer": "Mardi Grah! Mardi Grah means Fat Tuesday in French.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mardi_Gras_in_New_Orleans",
+    "https://en.wikipedia.org/wiki/Louisiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎭"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which music style was born in New Orleans?",
+   "options": [
+    "Jazz",
+    "Country",
+    "Grunge",
+    "Hip hop"
+   ],
+   "answer": 0,
+   "fact": "Louis Armstrong was born in New Orleans in 1901.",
+   "sayAnswer": "Jazz! Louis Armstrong was born in New Orleans in 1901.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jazz",
+    "https://en.wikipedia.org/wiki/Louisiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎺"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "From which country did the USA buy Louisiana in 1803?",
+   "options": [
+    "France",
+    "Spain",
+    "Britain",
+    "Mexico"
+   ],
+   "answer": 0,
+   "fact": "The Louisiana Purchase doubled the size of the United States.",
+   "sayAnswer": "France! The Louisiana Purchase doubled the size of the United States.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+    "https://en.wikipedia.org/wiki/Louisiana"
+   ],
+   "say": "From which country did the U.S.A. buy Louisiana in 1803?",
+   "visual": {
+    "type": "emoji",
+    "text": "📜"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Instead of counties, Louisiana is divided into what?",
+   "options": [
+    "Parishes",
+    "Boroughs",
+    "Cantons",
+    "Districts"
+   ],
+   "answer": 0,
+   "fact": "Louisiana has 64 parishes, a legacy of its French and Spanish past.",
+   "sayAnswer": "Parishes! Louisiana has 64 parishes, a legacy of its French and Spanish past.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_parishes_in_Louisiana",
+    "https://en.wikipedia.org/wiki/Louisiana"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗺️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

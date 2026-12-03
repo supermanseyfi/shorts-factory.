@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-045",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "DELAWARE QUIZ",
+ "title": [
+  "DELAWARE",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Delaware? Five questions, three seconds each. The last one is all business!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Delaware?",
+   "options": [
+    "Wilmington",
+    "Dover",
+    "Newark",
+    "Rehoboth Beach"
+   ],
+   "answer": 1,
+   "fact": "Dover has been the capital since 1777.",
+   "sayAnswer": "Dover! Dover has been the capital since 1777.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Dover,_Delaware",
+    "https://en.wikipedia.org/wiki/Delaware"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:10"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Delaware's nickname?",
+   "options": [
+    "The First State",
+    "The Last Frontier",
+    "The Old Line State",
+    "The Small Wonder"
+   ],
+   "answer": 0,
+   "fact": "On December 7, 1787, it was the first to ratify the Constitution.",
+   "sayAnswer": "The First State! On December 7, 1787, it was the first to ratify the Constitution.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Delaware",
+    "https://en.wikipedia.org/wiki/Delaware"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🥇"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How many counties does Delaware have, the fewest of any state?",
+   "options": [
+    "3",
+    "8",
+    "14",
+    "23"
+   ],
+   "answer": 0,
+   "fact": "New Castle, Kent and Sussex.",
+   "sayAnswer": "3! New Castle, Kent and Sussex.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_counties_in_Delaware",
+    "https://en.wikipedia.org/wiki/Delaware"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗺️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Delaware is the second smallest state. Which one is smaller?",
+   "options": [
+    "Rhode Island",
+    "Connecticut",
+    "Hawaii",
+    "New Jersey"
+   ],
+   "answer": 0,
+   "fact": "Delaware is about 96 miles long and at most 35 miles wide.",
+   "sayAnswer": "Rhode Island! Delaware is about 96 miles long and at most 35 miles wide.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Delaware",
+    "https://en.wikipedia.org/wiki/Delaware"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🤏"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Why are so many big US companies registered in Delaware?",
+   "options": [
+    "Business-friendly laws",
+    "Cheap land",
+    "A big port",
+    "Its location"
+   ],
+   "answer": 0,
+   "fact": "More than 60% of Fortune 500 companies are incorporated there.",
+   "sayAnswer": "Business-friendly laws! More than 60 percent of Fortune 500 companies are incorporated there.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Delaware_General_Corporation_Law",
+    "https://en.wikipedia.org/wiki/Delaware"
+   ],
+   "say": "Why are so many big U.S. companies registered in Delaware?",
+   "visual": {
+    "type": "emoji",
+    "text": "💼"
+   },
+   "kind": "choice"
+  }
+ ]
+}

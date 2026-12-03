@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-037",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NEBRASKA QUIZ",
+ "title": [
+  "NEBRASKA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Nebraska? Five questions, three seconds each. The last one grows on trees!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Nebraska?",
+   "options": [
+    "Omaha",
+    "Lincoln",
+    "Grand Island",
+    "Kearney"
+   ],
+   "answer": 1,
+   "fact": "Lincoln is named after President Abraham Lincoln.",
+   "sayAnswer": "Lincoln! Lincoln is named after President Abraham Lincoln.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Lincoln,_Nebraska",
+    "https://en.wikipedia.org/wiki/Nebraska"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:31"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is Nebraska's nickname?",
+   "options": [
+    "The Cornhusker State",
+    "The Hawkeye State",
+    "The Sunflower State",
+    "The Wheat State"
+   ],
+   "answer": 0,
+   "fact": "It comes from the old job of husking corn by hand.",
+   "sayAnswer": "The Cornhusker State! It comes from the old job of husking corn by hand.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Nebraska",
+    "https://en.wikipedia.org/wiki/Nebraska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌽"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous investor is known as the Oracle of Omaha?",
+   "options": [
+    "Warren Buffett",
+    "Bill Gates",
+    "Elon Musk",
+    "Jeff Bezos"
+   ],
+   "answer": 0,
+   "fact": "Warren Buffett has lived in the same Omaha house since 1958.",
+   "sayAnswer": "Warren Buffett! Warren Buffett has lived in the same Omaha house since 1958.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Warren_Buffett",
+    "https://en.wikipedia.org/wiki/Nebraska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💰"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which rock tower guided pioneers along the Oregon Trail in Nebraska?",
+   "options": [
+    "Chimney Rock",
+    "Devils Tower",
+    "Shiprock",
+    "Castle Rock"
+   ],
+   "answer": 0,
+   "fact": "Chimney Rock rises about 300 feet above the North Platte valley.",
+   "sayAnswer": "Chimney Rock! Chimney Rock rises about 300 feet above the North Platte valley.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Chimney_Rock_National_Historic_Site",
+    "https://en.wikipedia.org/wiki/Nebraska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🪨"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which tree-planting holiday began in Nebraska in 1872?",
+   "options": [
+    "Arbor Day",
+    "Earth Day",
+    "Labor Day",
+    "Groundhog Day"
+   ],
+   "answer": 0,
+   "fact": "About a million trees were planted on the first Arbor Day.",
+   "sayAnswer": "Arbor Day! About a million trees were planted on the first Arbor Day.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Arbor_Day",
+    "https://en.wikipedia.org/wiki/Nebraska"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌳"
+   },
+   "kind": "choice"
+  }
+ ]
+}
