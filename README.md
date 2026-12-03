@@ -28,6 +28,8 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 
 - `map.center` [lon, lat], `map.highlight` [ISO numeric country ids as strings, e.g. "792" Türkiye, "840" USA],
   optional `map.scale` (world units per degree; 1 for one country, ~0.12 for whole-world topics), optional `map.lakes`.
+  `map.highlight: "all"` raises and lights every country without border lines: a plain physical map for topics that cross many
+  countries (rivers); set `map.frame` with it.
   Optional `map.frame` [lonMin, latMin, lonMax, latMax] frames the hook overview on a region instead of the whole
   highlighted country, and `map.outroZoom` (>1) pulls the outro camera back; use both with `map.scale` 2-3 when the
   items are clustered in a small part of a big country (see episode 002, Alaska).
@@ -44,7 +46,11 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   coastline from the map data, raised out of the sea at true map scale with a beach rim, shallow water and hills; `lat`/`lon` must lie
   inside the island, optional `also` [[lon, lat], ...] adds further map polygons of the same island (Cyprus), optional `fit` (default 0.8,
   larger = camera further away); island items light up their own outlines on the map, so `map.highlight` can stay empty; set `camAngle`
-  ~1.45-1.7 to view them north-up, and use `map.frame` + `map.outro: "overview"`; see episode 041) are purpose-built markers: prefer a marker that looks like the
+  ~1.45-1.7 to view them north-up, and use `map.frame` + `map.outro: "overview"`; see episode 041) and `river` (the river's real course as a glowing
+  ribbon on the map at true map scale, drawn from source to mouth with light running downstream; needs a per-item `path` [[lon, lat], ...]
+  from source to mouth, made with `tools/river_path.py` from Natural Earth's river centrelines; `lat`/`lon` are the mouth, where the outro pin
+  lands; viewed north-up unless `camAngle` is set, optional `fit` (>1 = camera further away); only the river being told is on screen and all
+  ten return for the outro; use `map.highlight: "all"`, `map.frame` and `map.outro: "overview"`; see episode 042) are purpose-built markers: prefer a marker that looks like the
   subject over a plain `column`, and add a new one to template/ranking-map/main.js when a topic needs it.
   Optional per-item `camAngle` (radians) overrides where the camera orbit starts, e.g. 2.5 to look inland (east)
   from an item on the west coast instead of out over the empty ocean (see episode 035, Columbia River).

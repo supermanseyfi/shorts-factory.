@@ -19,7 +19,7 @@ function vnoise(x, y, s = 0) {
 function fbm(x, y, s, o = 4) { let a = .5, f = 1, r = 0; for (let i = 0; i < o; i++) { r += a * vnoise(x * f, y * f, s + i * 13); a *= .5; f *= 2; } return r; }
 function ridged(x, y, s, o = 4) { let a = .5, f = 1, r = 0; for (let i = 0; i < o; i++) { const n = 1 - Math.abs(2 * vnoise(x * f, y * f, s + i * 7) - 1); r += a * n * n; a *= .5; f *= 2.1; } return r; }
 function rng(seed) { let s = seed; return () => (s = (s * 16807 + 11) % 2147483647) / 2147483647; }
-const [CLON, CLAT] = ep.map.center, KX = Math.cos(CLAT * Math.PI / 180), HI = new Set(ep.map.highlight || []), LOC = ep.lang || 'en-US';
+const [CLON, CLAT] = ep.map.center, KX = Math.cos(CLAT * Math.PI / 180), ALL = ep.map.highlight === 'all', HI = new Set(ALL ? [] : ep.map.highlight || []), LOC = ep.lang || 'en-US';
 const MS = ep.map.scale || 1;   // world units per degree (use ~0.12 for whole-world topics)
 const P = (lon, lat) => new THREE.Vector3((lon - CLON) * KX * MS, 0, -(lat - CLAT) * MS);
 
@@ -73,14 +73,14 @@ const islandPts = ep.items.filter(i => i.style === 'island').flatMap(i => [[i.lo
 for (const poly of map) {
   const isIsl = islandPts.some(([lo, la]) => ringHas(poly.ring, lo, la));
   if (isIsl) { scene.add(new THREE.Mesh(new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: .035, bevelEnabled: false }).rotateX(-Math.PI / 2), [islMat, trSide])); continue; }   // low, like unhighlighted land, so small islands are not all cliff
-  const isTR = HI.has(poly.id);
+  const isTR = ALL || HI.has(poly.id);
   const small = MS < .5 && poly.ring.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [999, 999, -999, -999]).reduce((a, v, k, b) => k === 2 ? Math.max(b[2] - b[0], b[3] - b[1]) : a, 0) * MS < .5;   // tiny highlighted islands on world maps stay low: at full height they read as towers
   const g = new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: isTR && !small ? .16 : .035, bevelEnabled: false }).rotateX(-Math.PI / 2);
   scene.add(new THREE.Mesh(g, isTR ? [trMat, trSide] : otherMat));
   if (isTR) {
     hiRings.push(poly.ring); if (!trRing || poly.ring.length > trRing.length) trRing = poly.ring;
     const pts = poly.ring.map(([lo, la]) => P(lo, la).setY(small ? .043 : .168));
-    scene.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: .95 })));
+    if (!ALL) scene.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: .95 })));
   }
 }
 const GROUND = 0.16;
@@ -95,12 +95,13 @@ const BB = ep.map.frame || trRing.reduce((b, [x, y]) => [Math.min(b[0], x), Math
 // relief hills (instanced), clustered with noise
 {
   const r = rng(7), g = new THREE.ConeGeometry(1, 1, 5, 1).translate(0, .5, 0), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), list = [];
-  const avoid = ep.items.map(i => P(i.lon, i.lat));
+  const avoid = ep.items.map(i => P(i.lon, i.lat)), wet = [];   // wet: points along `river` courses, kept free of hills so the water is never hidden
+  for (const i of ep.items) if (i.style === 'river') for (let k = 0; k + 1 < i.path.length; k++) { const a = P(...i.path[k]), b = P(...i.path[k + 1]), n = Math.max(1, Math.ceil(a.distanceTo(b) / .05)); for (let q = 0; q < n; q++) wet.push(a.clone().lerp(b, q / n)); }
   for (let k = 0; k < 9000 && list.length < 1100; k++) {
     const lon = BB[0] + r() * (BB[2] - BB[0]), lat = BB[1] + r() * (BB[3] - BB[1]); if (!inTR(lon, lat)) continue;
     const east = fbm(lon * .35, lat * .35, 11), dens = .08 + 1.1 * fbm(lon * .9, lat * .9, 3) * east;
     if (r() > dens) continue;
-    const p = P(lon, lat); if (avoid.some(a => a.distanceTo(p) < .5)) continue;
+    const p = P(lon, lat); if (avoid.some(a => a.distanceTo(p) < (wet.length ? .15 : .5)) || wet.some(a => Math.abs(a.x - p.x) < .13 && Math.abs(a.z - p.z) < .13)) continue;
     const h = (.03 + .16 * r() * r()) * (.6 + east * 1.0) * clamp(MS, .3, 1), w = h * (1.2 + r());   // smaller relief on zoomed-out maps
     q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), r() * 6.28);
     list.push(m4.clone().compose(p.setY(GROUND - .002), q.clone(), new THREE.Vector3(w, h, w)));
@@ -122,6 +123,7 @@ function buildMountain(it, idx) {
   if (it.style === 'bridge') return buildBridge(it, idx);
   if (it.style === 'city') return buildCity(it, idx);
   if (it.style === 'island') return buildIsland(it, idx);
+  if (it.style === 'river') return buildRiver(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -430,6 +432,46 @@ function buildIsland(it, idx) {   // the island itself: its real coastline from 
   const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera orbits the middle of the island, not the lookup point
   return { it, grp, mesh, Hh, R: half * .8, pk: new THREE.Vector3(pk.x - cx, pk.y, pk.z - cz), dot, beam, ring, halo, clouds: [], pts, pv, base, stadium: Math.max(.16, Math.max((bx[2] - bx[0]) / 2, (bx[3] - bx[1]) / 2 * 1.3) * (it.fit || .8)), el: .72, lift: half * .4, solo: 2.6 };   // tall north-south islands need more distance than wide ones in a vertical frame
 }
+function buildRiver(it, idx) {   // the river itself: its real course (`path` [[lon, lat], ...] source -> mouth, see tools/river_path.py) as a glowing ribbon on the map at true map scale, widening towards the mouth, drawn from source to mouth with light running downstream
+  const top = it.rank <= 3, accent = top ? '#ffd24d' : '#7ff0ff', c0 = P(it.lon, it.lat);   // lat/lon = the mouth (the outro pin lands there)
+  const raw = it.path.map(([lo, la]) => { const q = P(lo, la); return [q.x - c0.x, q.z - c0.z]; });
+  // camera fit: seen from `camAngle` (default: from the south, north up), the course must fit the free window between the rank number and the name card
+  const ang = it.camAngle != null ? it.camAngle : Math.PI / 2, el = .85, vx = -Math.cos(ang), vz = -Math.sin(ang), rx = -vz, rz = vx;
+  let r0 = 9e9, r1 = -9e9, d0 = 9e9, d1 = -9e9; for (const [x, z] of raw) { const a = x * rx + z * rz, b = x * vx + z * vz; r0 = Math.min(r0, a); r1 = Math.max(r1, a); d0 = Math.min(d0, b); d1 = Math.max(d1, b); }
+  const dist = Math.max(4.6 * (r1 - r0), 7.2 * (d1 - d0), 3) * (it.fit || 1), cr = (r0 + r1) / 2, cd = (d0 + d1) / 2, cx = cr * rx + cd * vx, cz = cr * rz + cd * vz;
+  const w0 = .0052 * dist;   // ribbon width follows the camera distance, so every river reads the same on screen and longer rivers are wider on the overview
+  // resample evenly and smooth, so meanders tighter than the ribbon is wide do not fold over themselves
+  const step = w0 * .4, pts = [raw[0]]; let carry = 0;
+  for (let i = 0; i + 1 < raw.length; i++) { const [ax, az] = raw[i], [bx, bz] = raw[i + 1], L = Math.hypot(bx - ax, bz - az); let s = step - carry; while (s <= L) { pts.push([ax + (bx - ax) * s / L, az + (bz - az) * s / L]); s += step; } carry = L - (s - step); }
+  pts.push(raw[raw.length - 1]);
+  for (let pass = 0; pass < 3; pass++) for (let i = 1; i + 1 < pts.length; i++) pts[i] = [(pts[i - 1][0] + 2 * pts[i][0] + pts[i + 1][0]) / 4, (pts[i - 1][1] + 2 * pts[i][1] + pts[i + 1][1]) / 4];
+  const n = pts.length, mesh = new THREE.Group(), strips = [];
+  const strip = (wk, y, mat, order) => { const pos = [], ix = [];
+    for (let i = 0; i < n; i++) { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(n - 1, i + 1)], tx = b[0] - a[0], tz = b[1] - a[1], l = Math.hypot(tx, tz) || 1, u = i / (n - 1), hw = w0 * wk * (.3 + .7 * Math.pow(u, .7)) / 2;
+      pos.push(pts[i][0] - tz / l * hw, y, pts[i][1] + tx / l * hw, pts[i][0] + tz / l * hw, y, pts[i][1] - tx / l * hw); if (i) ix.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(ix); const m = new THREE.Mesh(g, mat); m.renderOrder = order; m.frustumCulled = false; mesh.add(m); strips.push(g); };
+  const mat = (color, opacity, add) => new THREE.MeshBasicMaterial({ color, transparent: true, opacity, side: THREE.DoubleSide, depthWrite: false, fog: false, toneMapped: false, blending: add ? THREE.AdditiveBlending : THREE.NormalBlending });
+  strip(3.4, w0 * .10, mat('#1c8dff', .30, true), 1);    // glow on the land
+  strip(1.25, w0 * .16, mat('#06284f', .95, false), 2);  // dark banks, so the water separates from the land
+  strip(1, w0 * .22, mat('#35b8ff', 1, false), 3);       // water
+  strip(.36, w0 * .28, mat('#dff8ff', .95, false), 4);   // bright thread down the middle
+  const src = sprite('#ffffff', .95); src.position.set(pts[0][0], w0 * .5, pts[0][1]); src.scale.setScalar(w0 * 4.5); mesh.add(src);   // the source
+  const flow = []; for (let k = 0; k < 16; k++) { const s = sprite('#ffffff', 0); s.scale.setScalar(w0 * 3.2); mesh.add(s); flow.push(s); }   // light running downstream
+  const reveal = (a, t) => { const seg = Math.floor((n - 1) * clamp(a)); for (const g of strips) g.setDrawRange(0, seg * 6);
+    flow.forEach((s, k) => { const u = (t * .11 + k / flow.length) % 1, i = Math.min(n - 1, Math.floor(u * (n - 1))); s.position.set(pts[i][0], w0 * .45, pts[i][1]); s.material.opacity = u < a ? .85 * Math.sin(u * Math.PI) ** .5 : 0; }); };
+  const grp = new THREE.Group(); grp.add(mesh); grp.position.copy(c0).setY(GROUND);
+  const Hh = w0 * .6;
+  const dot = sprite(accent, 1); dot.position.set(0, Hh, 0); grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.set(0, Hh, 0); grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.y = .012; grp.add(ring);   // ripples out from the mouth
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(cx, .05, cz); halo.material.depthTest = false; grp.add(halo);   // low over flat land: without this the map cuts the glow in half
+  const r2 = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r2() * 6.28, sp = .25 + r2() * .9; pv.push([Math.cos(a) * sp, .5 + r2() * 1.6, Math.sin(a) * sp, r2()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const ptsM = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(ptsM);
+  scene.add(grp);
+  const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera looks at the middle of the course, not at the mouth
+  return { it, grp, mesh, Hh, R: Math.max(r1 - r0, d1 - d0) * .22, pk: new THREE.Vector3(-cx, Hh, -cz), dot, beam, ring, halo, clouds: [], pts: ptsM, pv, base, stadium: (dist - .8) / 11, el, ang, lift: .052 * dist, solo: 1e9, reveal };   // solo: only the river being told is on screen; all ten return for the outro
+}
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)
 const teasers = ep.items.map(it => { const s = sprite('#7ff0ff', 0); s.position.copy(P(it.lon, it.lat)).setY(GROUND + .1); scene.add(s); return s; });
@@ -449,7 +491,7 @@ const OUT_A = { pos: new THREE.Vector3(IC.x + (SP * 1.25 + 2.2) * OZ, (SP * .45 
 const OUT_B = { pos: new THREE.Vector3(IC.x + (SP * 1.45 + 2.6) * OZ, (SP * .65 + 2.6) * OZ, IC.z + (SP * 1.1 + 2.8) * OZ), look: new THREE.Vector3(IC.x + .3, .3, IC.z), fov: 40 };
 if (ep.map.outro === 'overview') { Object.assign(OUT_A, OVER_B); Object.assign(OUT_B, OVER_A); }   // wide maps: end on the top-down overview so every pin is in frame
 function itemPose(m, k, idx) {   // k: 0..1 through the segment
-  const top = m.it.rank === 1, ang = m.it.camAngle != null ? m.it.camAngle + .32 * k * (idx % 2 ? -1 : 1) : top ? -2.95 + .95 * k : (-2.1 + idx * 0.47) + .32 * k * (idx % 2 ? -1 : 1);   // item.camAngle (radians): override the orbit start, e.g. to look inland from a coastal item
+  const top = m.it.rank === 1, ca = m.it.camAngle != null ? m.it.camAngle : m.ang, ang = ca != null ? ca + (m.reveal ? .22 : .32) * k * (idx % 2 ? -1 : 1) : top ? -2.95 + .95 * k : (-2.1 + idx * 0.47) + .32 * k * (idx % 2 ? -1 : 1);   // item.camAngle (radians): override the orbit start, e.g. to look inland from a coastal item
   const st = m.stadium, d = (st ? 11 * st + .8 : 2.9 * m.Hh + 3.3) * (1 - .1 * k) * (top ? 1.06 : 1), el = (st ? (m.el || .62) : .30) - .05 * k;   // stadiums: closer and from above, so the bowl and pitch read
   const c = m.base;
   return { pos: new THREE.Vector3(c.x + Math.cos(ang) * Math.cos(el) * d, GROUND + Math.sin(el) * d + m.Hh * .3, c.z + Math.sin(ang) * Math.cos(el) * d), look: new THREE.Vector3(c.x, GROUND + m.Hh * .5 - (m.lift || 0), c.z), fov: 30 };   // lift: raise the model above the name card
@@ -517,6 +559,7 @@ function frame(t) {
     const sg = segs[k + 1], lu = t - sg.start, a = prog(lu, .28, .8), up = lu < 0 ? 0 : eback(a);
     m.grp.visible = lu > .2 && !(m.solo && s.kind === 'item' && k !== s.item && m.base.distanceTo(mts[s.item].base) < m.solo);   // solo: wide markers (bridges) hide while a close neighbour is on screen
     m.mesh.scale.set(lerp(.55, 1, eout(a)), Math.max(.001, up), lerp(.55, 1, eout(a)));
+    if (m.reveal) { m.mesh.scale.set(1, 1, 1); m.reveal(lu < 0 ? 0 : eio(prog(lu, .3, 1.7)), t); }   // rivers are not scaled up: they run from source to mouth
     const cur = k === s.item && s.kind === 'item';
     const g = eout(prog(lu, .75, .5)), pulse = .75 + .25 * Math.sin(t * 5 + k);
     m.dot.position.y = m.Hh * up; m.dot.scale.setScalar((cur ? .34 : .2) * g * pulse + .0001);
