@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-009",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NORTH CAROLINA QUIZ",
+ "title": [
+  "NORTH CAROLINA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know North Carolina? Five questions, three seconds each. The last one is a giant house!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of North Carolina?",
+   "options": [
+    "Charlotte",
+    "Raleigh",
+    "Greensboro",
+    "Asheville"
+   ],
+   "answer": 1,
+   "fact": "Raleigh is named after the English explorer Sir Walter Raleigh.",
+   "sayAnswer": "Raleigh! It is named after the English explorer Sir Walter Raleigh.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Raleigh,_North_Carolina",
+    "https://www.britannica.com/place/Raleigh-North-Carolina"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:37"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Where did the Wright brothers make the first powered flight in 1903?",
+   "options": [
+    "Cape Fear",
+    "Wilmington",
+    "Kitty Hawk",
+    "Asheville"
+   ],
+   "answer": 2,
+   "fact": "The first flight lasted 12 seconds, on the dunes near Kitty Hawk.",
+   "sayAnswer": "Kitty Hawk! The first flight lasted just 12 seconds.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Wright_Flyer",
+    "https://www.nps.gov/wrbr/index.htm"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "✈️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is North Carolina's nickname?",
+   "options": [
+    "The Palmetto State",
+    "The Volunteer State",
+    "The Tar Heel State",
+    "The Old Dominion"
+   ],
+   "answer": 2,
+   "fact": "The name comes from the tar and pitch once made from its pine forests.",
+   "sayAnswer": "The Tar Heel State! The name comes from the tar once made from its pine forests.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Tar_Heel",
+    "https://www.britannica.com/place/North-Carolina-state"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌲"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which peak is the highest in the USA east of the Mississippi?",
+   "options": [
+    "Mount Mitchell",
+    "Mount Washington",
+    "Grandfather Mountain",
+    "Mount Katahdin"
+   ],
+   "answer": 0,
+   "fact": "Mount Mitchell is 6,684 feet (2,037 m) high.",
+   "sayAnswer": "Mount Mitchell! It is six thousand six hundred and eighty-four feet high.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Mitchell",
+    "https://www.britannica.com/place/Mount-Mitchell"
+   ],
+   "say": "Which peak is the highest in the U.S.A. east of the Mississippi?",
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "America's largest private home, Biltmore, is in which city?",
+   "options": [
+    "Charlotte",
+    "Durham",
+    "Wilmington",
+    "Asheville"
+   ],
+   "answer": 3,
+   "fact": "George Vanderbilt's 250-room mansion was finished in 1895.",
+   "sayAnswer": "Asheville! George Vanderbilt's 250 room mansion was finished in 1895.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Biltmore_Estate",
+    "https://www.britannica.com/place/Biltmore-Estate"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏰"
+   },
+   "kind": "choice"
+  }
+ ]
+}

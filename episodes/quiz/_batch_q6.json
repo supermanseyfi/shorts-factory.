@@ -1,0 +1,1148 @@
+[
+ {
+  "id": "q6-states-001",
+  "series": "CALIFORNIA QUIZ",
+  "title": [
+   "CALIFORNIA",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know California? Five questions, three seconds each. The last one is a tall order!",
+  "qs": [
+   {
+    "q": "What is the capital of California?",
+    "options": [
+     "Los Angeles",
+     "San Francisco",
+     "Sacramento",
+     "San Diego"
+    ],
+    "answer": 2,
+    "fact": "Sacramento has been California's capital since 1854.",
+    "sayAnswer": "Sacramento! It has been California's capital since 1854.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Sacramento,_California",
+     "https://www.britannica.com/place/Sacramento-California"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:06"
+     ]
+    }
+   },
+   {
+    "q": "What is California's official nickname?",
+    "options": [
+     "The Sunshine State",
+     "The Golden State",
+     "The Silver State",
+     "The Evergreen State"
+    ],
+    "answer": 1,
+    "fact": "The name recalls the Gold Rush of 1849 and the state's golden poppies.",
+    "sayAnswer": "The Golden State! The name recalls the Gold Rush of 1849.",
+    "src": [
+     "https://en.wikipedia.org/wiki/California",
+     "https://www.britannica.com/place/California-state"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌉"
+    }
+   },
+   {
+    "q": "Which California peak is the highest in the lower 48 states?",
+    "options": [
+     "Mount Shasta",
+     "Half Dome",
+     "Lassen Peak",
+     "Mount Whitney"
+    ],
+    "answer": 3,
+    "fact": "Mount Whitney rises 14,505 feet (4,421 m) in the Sierra Nevada.",
+    "sayAnswer": "Mount Whitney! It rises fourteen thousand five hundred and five feet in the Sierra Nevada.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Mount_Whitney",
+     "https://www.britannica.com/place/Mount-Whitney"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏔️"
+    }
+   },
+   {
+    "q": "Which California valley holds the lowest point in North America?",
+    "options": [
+     "Death Valley",
+     "Napa Valley",
+     "Central Valley",
+     "Yosemite Valley"
+    ],
+    "answer": 0,
+    "fact": "Badwater Basin in Death Valley lies 282 feet (86 m) below sea level.",
+    "sayAnswer": "Death Valley! Its Badwater Basin lies 282 feet below sea level.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Badwater_Basin",
+     "https://www.nps.gov/deva/planyourvisit/badwater.htm"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏜️"
+    }
+   },
+   {
+    "q": "What is the name of the world's tallest living tree, in California?",
+    "options": [
+     "General Sherman",
+     "Methuselah",
+     "Hyperion",
+     "Pando"
+    ],
+    "answer": 2,
+    "fact": "Hyperion, a coast redwood, stands about 380 feet (116 m) tall.",
+    "sayAnswer": "Hyperion! This coast redwood stands about 380 feet tall. General Sherman is the biggest by volume.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+     "https://www.nps.gov/redw/learn/nature/hyperion.htm"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌲"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-002",
+  "series": "TEXAS QUIZ",
+  "title": [
+   "TEXAS",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know Texas? Five questions, three seconds each. Everything is bigger here, even the last question!",
+  "qs": [
+   {
+    "q": "What is the capital of Texas?",
+    "options": [
+     "Houston",
+     "Dallas",
+     "San Antonio",
+     "Austin"
+    ],
+    "answer": 3,
+    "fact": "Austin has been the capital since the days of the Republic of Texas.",
+    "sayAnswer": "Austin! It has been the capital since the days of the Republic of Texas.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Austin,_Texas",
+     "https://www.britannica.com/place/Austin-Texas"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:48"
+     ]
+    }
+   },
+   {
+    "q": "The Alamo stands in the heart of which Texas city?",
+    "options": [
+     "San Antonio",
+     "El Paso",
+     "Houston",
+     "Fort Worth"
+    ],
+    "answer": 0,
+    "fact": "The famous battle of the Alamo was fought there in 1836.",
+    "sayAnswer": "San Antonio! The famous battle of the Alamo was fought there in 1836.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Alamo_Mission",
+     "https://www.britannica.com/place/Alamo"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏛️"
+    }
+   },
+   {
+    "q": "Which river forms the border between Texas and Mexico?",
+    "options": [
+     "Colorado River",
+     "Red River",
+     "Rio Grande",
+     "Pecos River"
+    ],
+    "answer": 2,
+    "fact": "The Rio Grande forms the whole Texas-Mexico border, about 1,250 miles.",
+    "sayAnswer": "The Rio Grande! It forms the whole border between Texas and Mexico.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Rio_Grande",
+     "https://www.britannica.com/place/Rio-Grande-river-United-States-Mexico"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌊"
+    }
+   },
+   {
+    "q": "Which is the biggest city in Texas by population?",
+    "options": [
+     "Dallas",
+     "Houston",
+     "Austin",
+     "San Antonio"
+    ],
+    "answer": 1,
+    "fact": "Houston has about 2.3 million people, the fourth most of any US city.",
+    "sayAnswer": "Houston! With about 2.3 million people, it is the fourth biggest city in America.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Houston",
+     "https://en.wikipedia.org/wiki/List_of_United_States_cities_by_population"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏙️"
+    }
+   },
+   {
+    "q": "For about how long was Texas an independent country?",
+    "options": [
+     "2 years",
+     "9 years",
+     "25 years",
+     "40 years"
+    ],
+    "answer": 1,
+    "fact": "The Republic of Texas lasted from 1836 until it joined the USA in 1845.",
+    "sayAnswer": "Nine years! The Republic of Texas lasted from 1836 until it joined the U.S.A. in 1845.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Republic_of_Texas",
+     "https://www.britannica.com/place/Republic-of-Texas"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "⭐"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-003",
+  "series": "FLORIDA QUIZ",
+  "title": [
+   "FLORIDA",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know Florida? Five questions, three seconds each. Watch out for the capital!",
+  "qs": [
+   {
+    "q": "What is the capital of Florida?",
+    "options": [
+     "Miami",
+     "Orlando",
+     "Tampa",
+     "Tallahassee"
+    ],
+    "answer": 3,
+    "fact": "Tallahassee was chosen in 1824, halfway between St. Augustine and Pensacola.",
+    "sayAnswer": "Tallahassee! It was chosen in 1824, halfway between Saint Augustine and Pensacola.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+     "https://www.britannica.com/place/Tallahassee"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:12"
+     ]
+    }
+   },
+   {
+    "q": "From which Florida cape do NASA's rockets lift off?",
+    "options": [
+     "Cape Coral",
+     "Cape Canaveral",
+     "Cape Sable",
+     "Cape San Blas"
+    ],
+    "answer": 1,
+    "fact": "Every US crewed Moon mission launched from Florida's Space Coast.",
+    "sayAnswer": "Cape Canaveral! Every American crewed mission to the Moon launched from here.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Cape_Canaveral",
+     "https://en.wikipedia.org/wiki/Kennedy_Space_Center"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🚀"
+    }
+   },
+   {
+    "q": "Which Florida city is the oldest European-founded city in the USA?",
+    "options": [
+     "Pensacola",
+     "Key West",
+     "St. Augustine",
+     "Jacksonville"
+    ],
+    "answer": 2,
+    "fact": "The Spanish founded St. Augustine in 1565.",
+    "sayAnswer": "Saint Augustine! The Spanish founded it in 1565.",
+    "src": [
+     "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+     "https://www.britannica.com/place/Saint-Augustine-Florida"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏰"
+    }
+   },
+   {
+    "q": "Which Florida wetland is home to both alligators and crocodiles?",
+    "options": [
+     "The Everglades",
+     "Okefenokee Swamp",
+     "Big Thicket",
+     "The Bayou"
+    ],
+    "answer": 0,
+    "fact": "It is the only place on Earth where the two live side by side.",
+    "sayAnswer": "The Everglades! It is the only place on Earth where the two live side by side.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Everglades_National_Park",
+     "https://www.nps.gov/ever/learn/nature/crocodile.htm"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🐊"
+    }
+   },
+   {
+    "q": "Which is the southernmost city in the contiguous United States?",
+    "options": [
+     "Miami",
+     "Naples",
+     "Homestead",
+     "Key West"
+    ],
+    "answer": 3,
+    "fact": "Key West is closer to Havana, Cuba, than it is to Miami.",
+    "sayAnswer": "Key West! It is closer to Havana, Cuba, than it is to Miami.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Key_West",
+     "https://www.britannica.com/place/Key-West-Florida"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌴"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-004",
+  "series": "NEW YORK QUIZ",
+  "title": [
+   "NEW YORK",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know New York State? Five questions, three seconds each. Careful, the capital is a trap!",
+  "qs": [
+   {
+    "q": "What is the capital of New York State?",
+    "options": [
+     "New York City",
+     "Buffalo",
+     "Albany",
+     "Syracuse"
+    ],
+    "answer": 2,
+    "fact": "Albany has been the state capital since 1797.",
+    "sayAnswer": "Albany! It has been the state capital since 1797.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Albany,_New_York",
+     "https://www.britannica.com/place/Albany-New-York"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:36"
+     ]
+    }
+   },
+   {
+    "q": "Which famous waterfall does New York share with Canada?",
+    "options": [
+     "Niagara Falls",
+     "Angel Falls",
+     "Victoria Falls",
+     "Yosemite Falls"
+    ],
+    "answer": 0,
+    "fact": "Niagara Falls lies on the Niagara River, between Lakes Erie and Ontario.",
+    "sayAnswer": "Niagara Falls! It lies on the Niagara River, between Lake Erie and Lake Ontario.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Niagara_Falls",
+     "https://www.britannica.com/place/Niagara-Falls-waterfall-North-America"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "💦"
+    }
+   },
+   {
+    "q": "Which of these is NOT one of New York City's five boroughs?",
+    "options": [
+     "Queens",
+     "The Bronx",
+     "Staten Island",
+     "Long Island"
+    ],
+    "answer": 3,
+    "fact": "The five are Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+    "sayAnswer": "Long Island! The five boroughs are Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Boroughs_of_New_York_City",
+     "https://www.britannica.com/place/New-York-City"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🗽"
+    }
+   },
+   {
+    "q": "Which canal linked the Great Lakes to the Hudson River in 1825?",
+    "options": [
+     "Panama Canal",
+     "Erie Canal",
+     "Welland Canal",
+     "Champlain Canal"
+    ],
+    "answer": 1,
+    "fact": "The Erie Canal ran 363 miles from Albany to Buffalo.",
+    "sayAnswer": "The Erie Canal! It ran 363 miles from Albany to Buffalo.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Erie_Canal",
+     "https://www.britannica.com/place/Erie-Canal"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🚢"
+    }
+   },
+   {
+    "q": "Which is the highest mountain in New York State?",
+    "options": [
+     "Whiteface Mountain",
+     "Slide Mountain",
+     "Mount Marcy",
+     "Bear Mountain"
+    ],
+    "answer": 2,
+    "fact": "Mount Marcy in the Adirondacks is 5,344 feet (1,629 m) high.",
+    "sayAnswer": "Mount Marcy! It rises five thousand three hundred and forty-four feet in the Adirondacks.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Mount_Marcy",
+     "https://www.britannica.com/place/Mount-Marcy"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "⛰️"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-005",
+  "series": "PENNSYLVANIA QUIZ",
+  "title": [
+   "PENNSYLVANIA",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know Pennsylvania? Five questions, three seconds each. The last one is where a great river begins!",
+  "qs": [
+   {
+    "q": "What is the capital of Pennsylvania?",
+    "options": [
+     "Philadelphia",
+     "Pittsburgh",
+     "Harrisburg",
+     "Allentown"
+    ],
+    "answer": 2,
+    "fact": "Harrisburg, on the Susquehanna River, has been the capital since 1812.",
+    "sayAnswer": "Harrisburg! It has been the capital since 1812.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Harrisburg,_Pennsylvania",
+     "https://www.britannica.com/place/Harrisburg"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:42"
+     ]
+    }
+   },
+   {
+    "q": "In which city was the Declaration of Independence signed?",
+    "options": [
+     "Boston",
+     "Philadelphia",
+     "Washington",
+     "New York"
+    ],
+    "answer": 1,
+    "fact": "It was adopted at Independence Hall in Philadelphia in 1776.",
+    "sayAnswer": "Philadelphia! It was adopted at Independence Hall in 1776.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Independence_Hall",
+     "https://www.britannica.com/place/Declaration-of-Independence"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "📜"
+    }
+   },
+   {
+    "q": "Which Pennsylvania town is famous for its chocolate factory?",
+    "options": [
+     "Hershey",
+     "Scranton",
+     "Lancaster",
+     "Erie"
+    ],
+    "answer": 0,
+    "fact": "Milton Hershey built his chocolate factory and the town around it from 1903.",
+    "sayAnswer": "Hershey! Milton Hershey built his chocolate factory, and the town around it, from 1903.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Hershey,_Pennsylvania",
+     "https://www.britannica.com/place/Hershey-Pennsylvania"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🍫"
+    }
+   },
+   {
+    "q": "Which town hosts America's famous Groundhog Day forecast?",
+    "options": [
+     "Gettysburg",
+     "Bethlehem",
+     "Punxsutawney",
+     "Reading"
+    ],
+    "answer": 2,
+    "fact": "Punxsutawney Phil has been predicting the weather every 2 February since 1887.",
+    "sayAnswer": "Punk-suh-tawny! Phil the groundhog has been predicting the weather there since 1887.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Punxsutawney_Phil",
+     "https://en.wikipedia.org/wiki/Groundhog_Day"
+    ],
+    "say": "Which town hosts America's famous Groundhog Day forecast?",
+    "visual": {
+     "type": "emoji",
+     "text": "🦫"
+    }
+   },
+   {
+    "q": "The Ohio River begins in which Pennsylvania city?",
+    "options": [
+     "Erie",
+     "Pittsburgh",
+     "Philadelphia",
+     "Harrisburg"
+    ],
+    "answer": 1,
+    "fact": "The Allegheny and Monongahela rivers meet in Pittsburgh to form the Ohio.",
+    "sayAnswer": "Pittsburgh! Two rivers, the Alla-gainy and the Monongahela, meet there to form the Ohio.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Ohio_River",
+     "https://www.britannica.com/place/Ohio-River"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌉"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-006",
+  "series": "ILLINOIS QUIZ",
+  "title": [
+   "ILLINOIS",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know Illinois? Five questions, three seconds each. The last one sounds impossible!",
+  "qs": [
+   {
+    "q": "What is the capital of Illinois?",
+    "options": [
+     "Chicago",
+     "Springfield",
+     "Peoria",
+     "Rockford"
+    ],
+    "answer": 1,
+    "fact": "Springfield has been the capital since 1839.",
+    "sayAnswer": "Springfield! It has been the capital since 1839.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Springfield,_Illinois",
+     "https://www.britannica.com/place/Springfield-Illinois"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:17"
+     ]
+    }
+   },
+   {
+    "q": "On the shore of which Great Lake does Chicago stand?",
+    "options": [
+     "Lake Superior",
+     "Lake Erie",
+     "Lake Michigan",
+     "Lake Huron"
+    ],
+    "answer": 2,
+    "fact": "Lake Michigan is the only Great Lake entirely inside the United States.",
+    "sayAnswer": "Lake Michigan! It is the only Great Lake entirely inside the United States.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Lake_Michigan",
+     "https://www.britannica.com/place/Lake-Michigan"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌊"
+    }
+   },
+   {
+    "q": "Illinois calls itself the \"Land of\" which US president?",
+    "options": [
+     "Washington",
+     "Lincoln",
+     "Grant",
+     "Reagan"
+    ],
+    "answer": 1,
+    "fact": "Abraham Lincoln lived in Springfield for 24 years before the White House.",
+    "sayAnswer": "Lincoln! Abraham Lincoln lived in Springfield for 24 years before the White House.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Illinois",
+     "https://en.wikipedia.org/wiki/Lincoln_Home_National_Historic_Site"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🎩"
+    }
+   },
+   {
+    "q": "What did Chicago give the world in 1885?",
+    "options": [
+     "The first skyscraper",
+     "The first subway",
+     "The first airport",
+     "The first highway"
+    ],
+    "answer": 0,
+    "fact": "The 10-storey Home Insurance Building is called the first skyscraper.",
+    "sayAnswer": "The first skyscraper! The Home Insurance Building was ten storeys tall.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Home_Insurance_Building",
+     "https://www.britannica.com/place/Home-Insurance-Company-Building"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏙️"
+    }
+   },
+   {
+    "q": "What did engineers do to the Chicago River in 1900?",
+    "options": [
+     "Drained it",
+     "Buried it",
+     "Reversed its flow",
+     "Froze it"
+    ],
+    "answer": 2,
+    "fact": "They turned it away from Lake Michigan to keep the city's drinking water clean.",
+    "sayAnswer": "They reversed its flow! They turned it away from Lake Michigan to keep the drinking water clean.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Chicago_River",
+     "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🔄"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-007",
+  "series": "OHIO QUIZ",
+  "title": [
+   "OHIO",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know Ohio? Five questions, three seconds each. Number five is a presidential record!",
+  "qs": [
+   {
+    "q": "What is the capital of Ohio?",
+    "options": [
+     "Cleveland",
+     "Cincinnati",
+     "Columbus",
+     "Toledo"
+    ],
+    "answer": 2,
+    "fact": "Columbus is also the biggest city in Ohio.",
+    "sayAnswer": "Columbus! It is also the biggest city in Ohio.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Columbus,_Ohio",
+     "https://www.britannica.com/place/Columbus-Ohio"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:39"
+     ]
+    }
+   },
+   {
+    "q": "Which Great Lake forms Ohio's northern shore?",
+    "options": [
+     "Lake Erie",
+     "Lake Ontario",
+     "Lake Huron",
+     "Lake Michigan"
+    ],
+    "answer": 0,
+    "fact": "Lake Erie is the shallowest and warmest of the five Great Lakes.",
+    "sayAnswer": "Lake Erie! It is the shallowest and warmest of the five Great Lakes.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Lake_Erie",
+     "https://www.britannica.com/place/Lake-Erie"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌊"
+    }
+   },
+   {
+    "q": "What is Ohio's nickname?",
+    "options": [
+     "The Hoosier State",
+     "The Badger State",
+     "The Hawkeye State",
+     "The Buckeye State"
+    ],
+    "answer": 3,
+    "fact": "It is named after the buckeye tree, whose nut looks like a deer's eye.",
+    "sayAnswer": "The Buckeye State! It is named after the buckeye tree, whose nut looks like a deer's eye.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Ohio",
+     "https://www.britannica.com/place/Ohio-state"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌰"
+    }
+   },
+   {
+    "q": "The Wright brothers built their aeroplane in which Ohio city?",
+    "options": [
+     "Akron",
+     "Dayton",
+     "Canton",
+     "Toledo"
+    ],
+    "answer": 1,
+    "fact": "Orville and Wilbur ran a bicycle shop in Dayton.",
+    "sayAnswer": "Dayton! Orville and Wilbur Wright ran a bicycle shop there.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Wright_brothers",
+     "https://www.nps.gov/daav/index.htm"
+    ],
+    "say": "The Wright brothers built their airplane in which Ohio city?",
+    "visual": {
+     "type": "emoji",
+     "text": "✈️"
+    }
+   },
+   {
+    "q": "How many US presidents were born in Ohio?",
+    "options": [
+     "3",
+     "5",
+     "7",
+     "9"
+    ],
+    "answer": 2,
+    "fact": "Grant, Hayes, Garfield, B. Harrison, McKinley, Taft and Harding.",
+    "sayAnswer": "Seven! Grant, Hayes, Garfield, Benjamin Harrison, McKinley, Taft and Harding.",
+    "src": [
+     "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_home_state",
+     "https://ohiosos.gov/"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🇺🇸"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-008",
+  "series": "GEORGIA QUIZ",
+  "title": [
+   "GEORGIA",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know the state of Georgia? Five questions, three seconds each. Only hikers get the last one!",
+  "qs": [
+   {
+    "q": "What is the capital of Georgia, USA?",
+    "options": [
+     "Savannah",
+     "Augusta",
+     "Atlanta",
+     "Macon"
+    ],
+    "answer": 2,
+    "fact": "Atlanta has been Georgia's capital since 1868.",
+    "sayAnswer": "Atlanta! It has been Georgia's capital since 1868.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Atlanta",
+     "https://www.britannica.com/place/Atlanta-Georgia"
+    ],
+    "say": "What is the capital of Georgia, U.S.A.?",
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:13"
+     ]
+    }
+   },
+   {
+    "q": "Which famous drink was invented in Atlanta in 1886?",
+    "options": [
+     "Pepsi",
+     "Dr Pepper",
+     "Coca-Cola",
+     "Root beer"
+    ],
+    "answer": 2,
+    "fact": "Pharmacist John Pemberton first sold it at a soda fountain for 5 cents.",
+    "sayAnswer": "Coca-Cola! Pharmacist John Pemberton first sold it at a soda fountain for five cents.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Coca-Cola",
+     "https://www.britannica.com/place/Coca-Cola"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🥤"
+    }
+   },
+   {
+    "q": "Which golf tournament is played in Augusta every April?",
+    "options": [
+     "The Masters",
+     "The US Open",
+     "The Ryder Cup",
+     "The PGA Championship"
+    ],
+    "answer": 0,
+    "fact": "The winner of the Masters gets the famous green jacket.",
+    "sayAnswer": "The Masters! The winner gets the famous green jacket.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Masters_Tournament",
+     "https://www.britannica.com/place/Masters-Tournament"
+    ],
+    "say": "Which golf tournament is played in Augusta every April?",
+    "visual": {
+     "type": "emoji",
+     "text": "⛳"
+    }
+   },
+   {
+    "q": "Which is Georgia's oldest city, founded in 1733?",
+    "options": [
+     "Atlanta",
+     "Columbus",
+     "Athens",
+     "Savannah"
+    ],
+    "answer": 3,
+    "fact": "James Oglethorpe laid out Savannah around its famous squares.",
+    "sayAnswer": "Savannah! James Oglethorpe laid it out around its famous squares.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+     "https://www.britannica.com/place/Savannah-Georgia"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌳"
+    }
+   },
+   {
+    "q": "The Appalachian Trail starts on which Georgia mountain?",
+    "options": [
+     "Stone Mountain",
+     "Springer Mountain",
+     "Brasstown Bald",
+     "Blood Mountain"
+    ],
+    "answer": 1,
+    "fact": "From Springer Mountain the trail runs about 2,200 miles to Maine.",
+    "sayAnswer": "Springer Mountain! From there the trail runs about 2200 miles to Maine.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Springer_Mountain",
+     "https://en.wikipedia.org/wiki/Appalachian_Trail"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🥾"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-009",
+  "series": "NORTH CAROLINA QUIZ",
+  "title": [
+   "NORTH CAROLINA",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know North Carolina? Five questions, three seconds each. The last one is a giant house!",
+  "qs": [
+   {
+    "q": "What is the capital of North Carolina?",
+    "options": [
+     "Charlotte",
+     "Raleigh",
+     "Greensboro",
+     "Asheville"
+    ],
+    "answer": 1,
+    "fact": "Raleigh is named after the English explorer Sir Walter Raleigh.",
+    "sayAnswer": "Raleigh! It is named after the English explorer Sir Walter Raleigh.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Raleigh,_North_Carolina",
+     "https://www.britannica.com/place/Raleigh-North-Carolina"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:37"
+     ]
+    }
+   },
+   {
+    "q": "Where did the Wright brothers make the first powered flight in 1903?",
+    "options": [
+     "Cape Fear",
+     "Wilmington",
+     "Kitty Hawk",
+     "Asheville"
+    ],
+    "answer": 2,
+    "fact": "The first flight lasted 12 seconds, on the dunes near Kitty Hawk.",
+    "sayAnswer": "Kitty Hawk! The first flight lasted just 12 seconds.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Wright_Flyer",
+     "https://www.nps.gov/wrbr/index.htm"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "✈️"
+    }
+   },
+   {
+    "q": "What is North Carolina's nickname?",
+    "options": [
+     "The Palmetto State",
+     "The Volunteer State",
+     "The Tar Heel State",
+     "The Old Dominion"
+    ],
+    "answer": 2,
+    "fact": "The name comes from the tar and pitch once made from its pine forests.",
+    "sayAnswer": "The Tar Heel State! The name comes from the tar once made from its pine forests.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Tar_Heel",
+     "https://www.britannica.com/place/North-Carolina-state"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌲"
+    }
+   },
+   {
+    "q": "Which peak is the highest in the USA east of the Mississippi?",
+    "options": [
+     "Mount Mitchell",
+     "Mount Washington",
+     "Grandfather Mountain",
+     "Mount Katahdin"
+    ],
+    "answer": 0,
+    "fact": "Mount Mitchell is 6,684 feet (2,037 m) high.",
+    "sayAnswer": "Mount Mitchell! It is six thousand six hundred and eighty-four feet high.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Mount_Mitchell",
+     "https://www.britannica.com/place/Mount-Mitchell"
+    ],
+    "say": "Which peak is the highest in the U.S.A. east of the Mississippi?",
+    "visual": {
+     "type": "emoji",
+     "text": "⛰️"
+    }
+   },
+   {
+    "q": "America's largest private home, Biltmore, is in which city?",
+    "options": [
+     "Charlotte",
+     "Durham",
+     "Wilmington",
+     "Asheville"
+    ],
+    "answer": 3,
+    "fact": "George Vanderbilt's 250-room mansion was finished in 1895.",
+    "sayAnswer": "Asheville! George Vanderbilt's 250 room mansion was finished in 1895.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Biltmore_Estate",
+     "https://www.britannica.com/place/Biltmore-Estate"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🏰"
+    }
+   }
+  ]
+ },
+ {
+  "id": "q6-states-010",
+  "series": "MICHIGAN QUIZ",
+  "title": [
+   "MICHIGAN",
+   "STATE",
+   "QUIZ"
+  ],
+  "hook": "How well do you know Michigan? Five questions, three seconds each. The last one is an island with a strange rule!",
+  "qs": [
+   {
+    "q": "What is the capital of Michigan?",
+    "options": [
+     "Detroit",
+     "Grand Rapids",
+     "Ann Arbor",
+     "Lansing"
+    ],
+    "answer": 3,
+    "fact": "Lansing replaced Detroit as the capital in 1847.",
+    "sayAnswer": "Lansing! It replaced Detroit as the capital in 1847.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Lansing,_Michigan",
+     "https://www.britannica.com/place/Lansing"
+    ],
+    "visual": {
+     "type": "shapes",
+     "ids": [
+      "s:26"
+     ]
+    }
+   },
+   {
+    "q": "Which Michigan city is known as the Motor City?",
+    "options": [
+     "Flint",
+     "Detroit",
+     "Kalamazoo",
+     "Saginaw"
+    ],
+    "answer": 1,
+    "fact": "Ford, General Motors and Chrysler all grew up in and around Detroit.",
+    "sayAnswer": "Detroit! Ford, General Motors and Chrysler all grew up in and around it.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Detroit",
+     "https://www.britannica.com/place/Detroit"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🚗"
+    }
+   },
+   {
+    "q": "How many of the five Great Lakes touch Michigan?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "answer": 2,
+    "fact": "Superior, Michigan, Huron and Erie. Only Lake Ontario does not.",
+    "sayAnswer": "Four! Superior, Michigan, Huron and Erie. Only Lake Ontario does not.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Michigan",
+     "https://www.britannica.com/place/Michigan"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌊"
+    }
+   },
+   {
+    "q": "Which bridge links Michigan's two peninsulas?",
+    "options": [
+     "Ambassador Bridge",
+     "Blue Water Bridge",
+     "Mackinac Bridge",
+     "Zilwaukee Bridge"
+    ],
+    "answer": 2,
+    "fact": "The 5-mile Mackinac Bridge opened in 1957.",
+    "sayAnswer": "The Mackinaw Bridge! The 5 mile bridge opened in 1957.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Mackinac_Bridge",
+     "https://www.britannica.com/place/Mackinac-Bridge"
+    ],
+    "visual": {
+     "type": "emoji",
+     "text": "🌉"
+    }
+   },
+   {
+    "q": "What has been banned on Michigan's Mackinac Island since 1898?",
+    "options": [
+     "Cars",
+     "Bicycles",
+     "Horses",
+     "Dogs"
+    ],
+    "answer": 0,
+    "fact": "People get around on foot, by bicycle or by horse-drawn carriage.",
+    "sayAnswer": "Cars! People get around on foot, by bicycle or by horse-drawn carriage.",
+    "src": [
+     "https://en.wikipedia.org/wiki/Mackinac_Island",
+     "https://www.mackinacisland.org/"
+    ],
+    "say": "What has been banned on Michigan's Mackinaw Island since 1898?",
+    "visual": {
+     "type": "emoji",
+     "text": "🐴"
+    }
+   }
+  ]
+ }
+]

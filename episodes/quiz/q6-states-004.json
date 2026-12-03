@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-004",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "NEW YORK QUIZ",
+ "title": [
+  "NEW YORK",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know New York State? Five questions, three seconds each. Careful, the capital is a trap!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of New York State?",
+   "options": [
+    "New York City",
+    "Buffalo",
+    "Albany",
+    "Syracuse"
+   ],
+   "answer": 2,
+   "fact": "Albany has been the state capital since 1797.",
+   "sayAnswer": "Albany! It has been the state capital since 1797.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Albany,_New_York",
+    "https://www.britannica.com/place/Albany-New-York"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:36"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous waterfall does New York share with Canada?",
+   "options": [
+    "Niagara Falls",
+    "Angel Falls",
+    "Victoria Falls",
+    "Yosemite Falls"
+   ],
+   "answer": 0,
+   "fact": "Niagara Falls lies on the Niagara River, between Lakes Erie and Ontario.",
+   "sayAnswer": "Niagara Falls! It lies on the Niagara River, between Lake Erie and Lake Ontario.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Niagara_Falls",
+    "https://www.britannica.com/place/Niagara-Falls-waterfall-North-America"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "💦"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which of these is NOT one of New York City's five boroughs?",
+   "options": [
+    "Queens",
+    "The Bronx",
+    "Staten Island",
+    "Long Island"
+   ],
+   "answer": 3,
+   "fact": "The five are Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+   "sayAnswer": "Long Island! The five boroughs are Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Boroughs_of_New_York_City",
+    "https://www.britannica.com/place/New-York-City"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗽"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which canal linked the Great Lakes to the Hudson River in 1825?",
+   "options": [
+    "Panama Canal",
+    "Erie Canal",
+    "Welland Canal",
+    "Champlain Canal"
+   ],
+   "answer": 1,
+   "fact": "The Erie Canal ran 363 miles from Albany to Buffalo.",
+   "sayAnswer": "The Erie Canal! It ran 363 miles from Albany to Buffalo.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Erie_Canal",
+    "https://www.britannica.com/place/Erie-Canal"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🚢"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the highest mountain in New York State?",
+   "options": [
+    "Whiteface Mountain",
+    "Slide Mountain",
+    "Mount Marcy",
+    "Bear Mountain"
+   ],
+   "answer": 2,
+   "fact": "Mount Marcy in the Adirondacks is 5,344 feet (1,629 m) high.",
+   "sayAnswer": "Mount Marcy! It rises five thousand three hundred and forty-four feet in the Adirondacks.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Marcy",
+    "https://www.britannica.com/place/Mount-Marcy"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⛰️"
+   },
+   "kind": "choice"
+  }
+ ]
+}

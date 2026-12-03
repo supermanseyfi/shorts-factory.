@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-010",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "MICHIGAN QUIZ",
+ "title": [
+  "MICHIGAN",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Michigan? Five questions, three seconds each. The last one is an island with a strange rule!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Michigan?",
+   "options": [
+    "Detroit",
+    "Grand Rapids",
+    "Ann Arbor",
+    "Lansing"
+   ],
+   "answer": 3,
+   "fact": "Lansing replaced Detroit as the capital in 1847.",
+   "sayAnswer": "Lansing! It replaced Detroit as the capital in 1847.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Lansing,_Michigan",
+    "https://www.britannica.com/place/Lansing"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:26"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Michigan city is known as the Motor City?",
+   "options": [
+    "Flint",
+    "Detroit",
+    "Kalamazoo",
+    "Saginaw"
+   ],
+   "answer": 1,
+   "fact": "Ford, General Motors and Chrysler all grew up in and around Detroit.",
+   "sayAnswer": "Detroit! Ford, General Motors and Chrysler all grew up in and around it.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Detroit",
+    "https://www.britannica.com/place/Detroit"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🚗"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "How many of the five Great Lakes touch Michigan?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "fact": "Superior, Michigan, Huron and Erie. Only Lake Ontario does not.",
+   "sayAnswer": "Four! Superior, Michigan, Huron and Erie. Only Lake Ontario does not.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Michigan",
+    "https://www.britannica.com/place/Michigan"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which bridge links Michigan's two peninsulas?",
+   "options": [
+    "Ambassador Bridge",
+    "Blue Water Bridge",
+    "Mackinac Bridge",
+    "Zilwaukee Bridge"
+   ],
+   "answer": 2,
+   "fact": "The 5-mile Mackinac Bridge opened in 1957.",
+   "sayAnswer": "The Mackinaw Bridge! The 5 mile bridge opened in 1957.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mackinac_Bridge",
+    "https://www.britannica.com/place/Mackinac-Bridge"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌉"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What has been banned on Michigan's Mackinac Island since 1898?",
+   "options": [
+    "Cars",
+    "Bicycles",
+    "Horses",
+    "Dogs"
+   ],
+   "answer": 0,
+   "fact": "People get around on foot, by bicycle or by horse-drawn carriage.",
+   "sayAnswer": "Cars! People get around on foot, by bicycle or by horse-drawn carriage.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mackinac_Island",
+    "https://www.mackinacisland.org/"
+   ],
+   "say": "What has been banned on Michigan's Mackinaw Island since 1898?",
+   "visual": {
+    "type": "emoji",
+    "text": "🐴"
+   },
+   "kind": "choice"
+  }
+ ]
+}

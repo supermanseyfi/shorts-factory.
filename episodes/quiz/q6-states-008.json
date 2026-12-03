@@ -1,0 +1,150 @@
+{
+ "id": "q6-states-008",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "GEORGIA QUIZ",
+ "title": [
+  "GEORGIA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know the state of Georgia? Five questions, three seconds each. Only hikers get the last one!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Georgia, USA?",
+   "options": [
+    "Savannah",
+    "Augusta",
+    "Atlanta",
+    "Macon"
+   ],
+   "answer": 2,
+   "fact": "Atlanta has been Georgia's capital since 1868.",
+   "sayAnswer": "Atlanta! It has been Georgia's capital since 1868.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Atlanta",
+    "https://www.britannica.com/place/Atlanta-Georgia"
+   ],
+   "say": "What is the capital of Georgia, U.S.A.?",
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:13"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which famous drink was invented in Atlanta in 1886?",
+   "options": [
+    "Pepsi",
+    "Dr Pepper",
+    "Coca-Cola",
+    "Root beer"
+   ],
+   "answer": 2,
+   "fact": "Pharmacist John Pemberton first sold it at a soda fountain for 5 cents.",
+   "sayAnswer": "Coca-Cola! Pharmacist John Pemberton first sold it at a soda fountain for five cents.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Coca-Cola",
+    "https://www.britannica.com/place/Coca-Cola"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🥤"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which golf tournament is played in Augusta every April?",
+   "options": [
+    "The Masters",
+    "The US Open",
+    "The Ryder Cup",
+    "The PGA Championship"
+   ],
+   "answer": 0,
+   "fact": "The winner of the Masters gets the famous green jacket.",
+   "sayAnswer": "The Masters! The winner gets the famous green jacket.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Masters_Tournament",
+    "https://www.britannica.com/place/Masters-Tournament"
+   ],
+   "say": "Which golf tournament is played in Augusta every April?",
+   "visual": {
+    "type": "emoji",
+    "text": "⛳"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is Georgia's oldest city, founded in 1733?",
+   "options": [
+    "Atlanta",
+    "Columbus",
+    "Athens",
+    "Savannah"
+   ],
+   "answer": 3,
+   "fact": "James Oglethorpe laid out Savannah around its famous squares.",
+   "sayAnswer": "Savannah! James Oglethorpe laid it out around its famous squares.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Savannah,_Georgia",
+    "https://www.britannica.com/place/Savannah-Georgia"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌳"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "The Appalachian Trail starts on which Georgia mountain?",
+   "options": [
+    "Stone Mountain",
+    "Springer Mountain",
+    "Brasstown Bald",
+    "Blood Mountain"
+   ],
+   "answer": 1,
+   "fact": "From Springer Mountain the trail runs about 2,200 miles to Maine.",
+   "sayAnswer": "Springer Mountain! From there the trail runs about 2200 miles to Maine.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Springer_Mountain",
+    "https://en.wikipedia.org/wiki/Appalachian_Trail"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🥾"
+   },
+   "kind": "choice"
+  }
+ ]
+}

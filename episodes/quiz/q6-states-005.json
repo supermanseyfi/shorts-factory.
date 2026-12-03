@@ -1,0 +1,149 @@
+{
+ "id": "q6-states-005",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "PENNSYLVANIA QUIZ",
+ "title": [
+  "PENNSYLVANIA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Pennsylvania? Five questions, three seconds each. The last one is where a great river begins!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Pennsylvania?",
+   "options": [
+    "Philadelphia",
+    "Pittsburgh",
+    "Harrisburg",
+    "Allentown"
+   ],
+   "answer": 2,
+   "fact": "Harrisburg, on the Susquehanna River, has been the capital since 1812.",
+   "sayAnswer": "Harrisburg! It has been the capital since 1812.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Harrisburg,_Pennsylvania",
+    "https://www.britannica.com/place/Harrisburg"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:42"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "In which city was the Declaration of Independence signed?",
+   "options": [
+    "Boston",
+    "Philadelphia",
+    "Washington",
+    "New York"
+   ],
+   "answer": 1,
+   "fact": "It was adopted at Independence Hall in Philadelphia in 1776.",
+   "sayAnswer": "Philadelphia! It was adopted at Independence Hall in 1776.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Independence_Hall",
+    "https://www.britannica.com/place/Declaration-of-Independence"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "📜"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Pennsylvania town is famous for its chocolate factory?",
+   "options": [
+    "Hershey",
+    "Scranton",
+    "Lancaster",
+    "Erie"
+   ],
+   "answer": 0,
+   "fact": "Milton Hershey built his chocolate factory and the town around it from 1903.",
+   "sayAnswer": "Hershey! Milton Hershey built his chocolate factory, and the town around it, from 1903.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hershey,_Pennsylvania",
+    "https://www.britannica.com/place/Hershey-Pennsylvania"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍫"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which town hosts America's famous Groundhog Day forecast?",
+   "options": [
+    "Gettysburg",
+    "Bethlehem",
+    "Punxsutawney",
+    "Reading"
+   ],
+   "answer": 2,
+   "fact": "Punxsutawney Phil has been predicting the weather every 2 February since 1887.",
+   "sayAnswer": "Punk-suh-tawny! Phil the groundhog has been predicting the weather there since 1887.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Punxsutawney_Phil",
+    "https://en.wikipedia.org/wiki/Groundhog_Day"
+   ],
+   "say": "Which town hosts America's famous Groundhog Day forecast?",
+   "visual": {
+    "type": "emoji",
+    "text": "🦫"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "The Ohio River begins in which Pennsylvania city?",
+   "options": [
+    "Erie",
+    "Pittsburgh",
+    "Philadelphia",
+    "Harrisburg"
+   ],
+   "answer": 1,
+   "fact": "The Allegheny and Monongahela rivers meet in Pittsburgh to form the Ohio.",
+   "sayAnswer": "Pittsburgh! Two rivers, the Alla-gainy and the Monongahela, meet there to form the Ohio.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Ohio_River",
+    "https://www.britannica.com/place/Ohio-River"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌉"
+   },
+   "kind": "choice"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-006",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "ILLINOIS QUIZ",
+ "title": [
+  "ILLINOIS",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Illinois? Five questions, three seconds each. The last one sounds impossible!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Illinois?",
+   "options": [
+    "Chicago",
+    "Springfield",
+    "Peoria",
+    "Rockford"
+   ],
+   "answer": 1,
+   "fact": "Springfield has been the capital since 1839.",
+   "sayAnswer": "Springfield! It has been the capital since 1839.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Springfield,_Illinois",
+    "https://www.britannica.com/place/Springfield-Illinois"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:17"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "On the shore of which Great Lake does Chicago stand?",
+   "options": [
+    "Lake Superior",
+    "Lake Erie",
+    "Lake Michigan",
+    "Lake Huron"
+   ],
+   "answer": 2,
+   "fact": "Lake Michigan is the only Great Lake entirely inside the United States.",
+   "sayAnswer": "Lake Michigan! It is the only Great Lake entirely inside the United States.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Lake_Michigan",
+    "https://www.britannica.com/place/Lake-Michigan"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Illinois calls itself the \"Land of\" which US president?",
+   "options": [
+    "Washington",
+    "Lincoln",
+    "Grant",
+    "Reagan"
+   ],
+   "answer": 1,
+   "fact": "Abraham Lincoln lived in Springfield for 24 years before the White House.",
+   "sayAnswer": "Lincoln! Abraham Lincoln lived in Springfield for 24 years before the White House.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Illinois",
+    "https://en.wikipedia.org/wiki/Lincoln_Home_National_Historic_Site"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎩"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What did Chicago give the world in 1885?",
+   "options": [
+    "The first skyscraper",
+    "The first subway",
+    "The first airport",
+    "The first highway"
+   ],
+   "answer": 0,
+   "fact": "The 10-storey Home Insurance Building is called the first skyscraper.",
+   "sayAnswer": "The first skyscraper! The Home Insurance Building was ten storeys tall.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Home_Insurance_Building",
+    "https://www.britannica.com/place/Home-Insurance-Company-Building"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏙️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What did engineers do to the Chicago River in 1900?",
+   "options": [
+    "Drained it",
+    "Buried it",
+    "Reversed its flow",
+    "Froze it"
+   ],
+   "answer": 2,
+   "fact": "They turned it away from Lake Michigan to keep the city's drinking water clean.",
+   "sayAnswer": "They reversed its flow! They turned it away from Lake Michigan to keep the drinking water clean.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Chicago_River",
+    "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🔄"
+   },
+   "kind": "choice"
+  }
+ ]
+}

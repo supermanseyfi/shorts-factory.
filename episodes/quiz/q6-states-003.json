@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-003",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "FLORIDA QUIZ",
+ "title": [
+  "FLORIDA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Florida? Five questions, three seconds each. Watch out for the capital!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Florida?",
+   "options": [
+    "Miami",
+    "Orlando",
+    "Tampa",
+    "Tallahassee"
+   ],
+   "answer": 3,
+   "fact": "Tallahassee was chosen in 1824, halfway between St. Augustine and Pensacola.",
+   "sayAnswer": "Tallahassee! It was chosen in 1824, halfway between Saint Augustine and Pensacola.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Tallahassee,_Florida",
+    "https://www.britannica.com/place/Tallahassee"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:12"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "From which Florida cape do NASA's rockets lift off?",
+   "options": [
+    "Cape Coral",
+    "Cape Canaveral",
+    "Cape Sable",
+    "Cape San Blas"
+   ],
+   "answer": 1,
+   "fact": "Every US crewed Moon mission launched from Florida's Space Coast.",
+   "sayAnswer": "Cape Canaveral! Every American crewed mission to the Moon launched from here.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Cape_Canaveral",
+    "https://en.wikipedia.org/wiki/Kennedy_Space_Center"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🚀"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Florida city is the oldest European-founded city in the USA?",
+   "options": [
+    "Pensacola",
+    "Key West",
+    "St. Augustine",
+    "Jacksonville"
+   ],
+   "answer": 2,
+   "fact": "The Spanish founded St. Augustine in 1565.",
+   "sayAnswer": "Saint Augustine! The Spanish founded it in 1565.",
+   "src": [
+    "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
+    "https://www.britannica.com/place/Saint-Augustine-Florida"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏰"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which Florida wetland is home to both alligators and crocodiles?",
+   "options": [
+    "The Everglades",
+    "Okefenokee Swamp",
+    "Big Thicket",
+    "The Bayou"
+   ],
+   "answer": 0,
+   "fact": "It is the only place on Earth where the two live side by side.",
+   "sayAnswer": "The Everglades! It is the only place on Earth where the two live side by side.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Everglades_National_Park",
+    "https://www.nps.gov/ever/learn/nature/crocodile.htm"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🐊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the southernmost city in the contiguous United States?",
+   "options": [
+    "Miami",
+    "Naples",
+    "Homestead",
+    "Key West"
+   ],
+   "answer": 3,
+   "fact": "Key West is closer to Havana, Cuba, than it is to Miami.",
+   "sayAnswer": "Key West! It is closer to Havana, Cuba, than it is to Miami.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Key_West",
+    "https://www.britannica.com/place/Key-West-Florida"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌴"
+   },
+   "kind": "choice"
+  }
+ ]
+}

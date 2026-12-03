@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-002",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "TEXAS QUIZ",
+ "title": [
+  "TEXAS",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know Texas? Five questions, three seconds each. Everything is bigger here, even the last question!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of Texas?",
+   "options": [
+    "Houston",
+    "Dallas",
+    "San Antonio",
+    "Austin"
+   ],
+   "answer": 3,
+   "fact": "Austin has been the capital since the days of the Republic of Texas.",
+   "sayAnswer": "Austin! It has been the capital since the days of the Republic of Texas.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Austin,_Texas",
+    "https://www.britannica.com/place/Austin-Texas"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:48"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "The Alamo stands in the heart of which Texas city?",
+   "options": [
+    "San Antonio",
+    "El Paso",
+    "Houston",
+    "Fort Worth"
+   ],
+   "answer": 0,
+   "fact": "The famous battle of the Alamo was fought there in 1836.",
+   "sayAnswer": "San Antonio! The famous battle of the Alamo was fought there in 1836.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Alamo_Mission",
+    "https://www.britannica.com/place/Alamo"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏛️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which river forms the border between Texas and Mexico?",
+   "options": [
+    "Colorado River",
+    "Red River",
+    "Rio Grande",
+    "Pecos River"
+   ],
+   "answer": 2,
+   "fact": "The Rio Grande forms the whole Texas-Mexico border, about 1,250 miles.",
+   "sayAnswer": "The Rio Grande! It forms the whole border between Texas and Mexico.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Rio_Grande",
+    "https://www.britannica.com/place/Rio-Grande-river-United-States-Mexico"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌊"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which is the biggest city in Texas by population?",
+   "options": [
+    "Dallas",
+    "Houston",
+    "Austin",
+    "San Antonio"
+   ],
+   "answer": 1,
+   "fact": "Houston has about 2.3 million people, the fourth most of any US city.",
+   "sayAnswer": "Houston! With about 2.3 million people, it is the fourth biggest city in America.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Houston",
+    "https://en.wikipedia.org/wiki/List_of_United_States_cities_by_population"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏙️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "For about how long was Texas an independent country?",
+   "options": [
+    "2 years",
+    "9 years",
+    "25 years",
+    "40 years"
+   ],
+   "answer": 1,
+   "fact": "The Republic of Texas lasted from 1836 until it joined the USA in 1845.",
+   "sayAnswer": "Nine years! The Republic of Texas lasted from 1836 until it joined the U.S.A. in 1845.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Republic_of_Texas",
+    "https://www.britannica.com/place/Republic-of-Texas"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "⭐"
+   },
+   "kind": "choice"
+  }
+ ]
+}

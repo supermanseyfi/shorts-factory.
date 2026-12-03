@@ -1,0 +1,148 @@
+{
+ "id": "q6-states-001",
+ "template": "quiz",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "CALIFORNIA QUIZ",
+ "title": [
+  "CALIFORNIA",
+  "STATE",
+  "QUIZ"
+ ],
+ "hook": {
+  "say": "How well do you know California? Five questions, three seconds each. The last one is a tall order!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "q": "What is the capital of California?",
+   "options": [
+    "Los Angeles",
+    "San Francisco",
+    "Sacramento",
+    "San Diego"
+   ],
+   "answer": 2,
+   "fact": "Sacramento has been California's capital since 1854.",
+   "sayAnswer": "Sacramento! It has been California's capital since 1854.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Sacramento,_California",
+    "https://www.britannica.com/place/Sacramento-California"
+   ],
+   "visual": {
+    "type": "shapes",
+    "ids": [
+     "s:06"
+    ]
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is California's official nickname?",
+   "options": [
+    "The Sunshine State",
+    "The Golden State",
+    "The Silver State",
+    "The Evergreen State"
+   ],
+   "answer": 1,
+   "fact": "The name recalls the Gold Rush of 1849 and the state's golden poppies.",
+   "sayAnswer": "The Golden State! The name recalls the Gold Rush of 1849.",
+   "src": [
+    "https://en.wikipedia.org/wiki/California",
+    "https://www.britannica.com/place/California-state"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌉"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which California peak is the highest in the lower 48 states?",
+   "options": [
+    "Mount Shasta",
+    "Half Dome",
+    "Lassen Peak",
+    "Mount Whitney"
+   ],
+   "answer": 3,
+   "fact": "Mount Whitney rises 14,505 feet (4,421 m) in the Sierra Nevada.",
+   "sayAnswer": "Mount Whitney! It rises fourteen thousand five hundred and five feet in the Sierra Nevada.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Mount_Whitney",
+    "https://www.britannica.com/place/Mount-Whitney"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏔️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "Which California valley holds the lowest point in North America?",
+   "options": [
+    "Death Valley",
+    "Napa Valley",
+    "Central Valley",
+    "Yosemite Valley"
+   ],
+   "answer": 0,
+   "fact": "Badwater Basin in Death Valley lies 282 feet (86 m) below sea level.",
+   "sayAnswer": "Death Valley! Its Badwater Basin lies 282 feet below sea level.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Badwater_Basin",
+    "https://www.nps.gov/deva/planyourvisit/badwater.htm"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🏜️"
+   },
+   "kind": "choice"
+  },
+  {
+   "q": "What is the name of the world's tallest living tree, in California?",
+   "options": [
+    "General Sherman",
+    "Methuselah",
+    "Hyperion",
+    "Pando"
+   ],
+   "answer": 2,
+   "fact": "Hyperion, a coast redwood, stands about 380 feet (116 m) tall.",
+   "sayAnswer": "Hyperion! This coast redwood stands about 380 feet tall. General Sherman is the biggest by volume.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+    "https://www.nps.gov/redw/learn/nature/hyperion.htm"
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🌲"
+   },
+   "kind": "choice"
+  }
+ ]
+}
