@@ -41,9 +41,9 @@
    "q": "What is the capital of Wyoming?",
    "options": [
     "Cheyenne",
-    "Casper",
     "Jackson",
-    "Laramie"
+    "Laramie",
+    "Casper"
    ],
    "answer": 0,
    "fact": "Cheyenne is named after the Cheyenne people.",
@@ -63,12 +63,12 @@
   {
    "q": "Which was the world's first national park, mostly in Wyoming?",
    "options": [
+    "Grand Teton",
     "Yellowstone",
     "Yosemite",
-    "Grand Teton",
     "Glacier"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Yellowstone was created in 1872.",
    "sayAnswer": "Yellowstone! Yellowstone was created in 1872.",
    "src": [
@@ -86,8 +86,8 @@
    "options": [
     "Old Faithful",
     "Steamboat",
-    "Castle",
-    "Grand"
+    "Grand",
+    "Castle"
    ],
    "answer": 0,
    "fact": "Old Faithful erupts about every 90 minutes.",
@@ -105,12 +105,12 @@
   {
    "q": "Wyoming holds which US population record?",
    "options": [
-    "Fewest people",
     "Youngest people",
     "Oldest people",
-    "Most people per mile"
+    "Most people per mile",
+    "Fewest people"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Fewer than 600,000 people live in the whole state.",
    "sayAnswer": "Fewest people! Fewer than 600000 people live in the whole state.",
    "src": [
@@ -127,12 +127,12 @@
   {
    "q": "Which Wyoming rock tower was America's first national monument?",
    "options": [
-    "Devils Tower",
     "Chimney Rock",
-    "Shiprock",
-    "Independence Rock"
+    "Devils Tower",
+    "Independence Rock",
+    "Shiprock"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "President Theodore Roosevelt protected Devils Tower in 1906.",
    "sayAnswer": "Devils Tower! President Theodore Roosevelt protected Devils Tower in 1906.",
    "src": [

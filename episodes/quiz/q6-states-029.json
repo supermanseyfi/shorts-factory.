@@ -63,12 +63,12 @@
   {
    "q": "Which famous university is in New Haven, Connecticut?",
    "options": [
-    "Yale",
     "Harvard",
     "Brown",
-    "Princeton"
+    "Princeton",
+    "Yale"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Yale was founded in 1701.",
    "sayAnswer": "Yale! Yale was founded in 1701.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "What is Connecticut's nickname?",
    "options": [
-    "The Constitution State",
     "The Bay State",
     "The Granite State",
+    "The Constitution State",
     "The Garden State"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Its Fundamental Orders of 1639 are called the first written constitution.",
    "sayAnswer": "The Constitution State! Its Fundamental Orders of 1639 are called the first written constitution.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which dictionary maker was born in Connecticut in 1758?",
    "options": [
-    "Noah Webster",
-    "Samuel Johnson",
+    "Mark Twain",
     "Peter Roget",
-    "Mark Twain"
+    "Samuel Johnson",
+    "Noah Webster"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Noah Webster published his first American dictionary in 1806.",
    "sayAnswer": "Noah Webster! Noah Webster published his first American dictionary in 1806.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "What was the first nuclear-powered submarine, built in Groton?",
    "options": [
-    "USS Nautilus",
     "USS Enterprise",
-    "USS Arizona",
-    "USS Constitution"
+    "USS Constitution",
+    "USS Nautilus",
+    "USS Arizona"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "USS Nautilus was launched in 1954 and is now a museum in Groton.",
    "sayAnswer": "USS Nautilus! USS Nautilus was launched in 1954 and is now a museum in Grotton.",
    "src": [

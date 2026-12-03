@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Alabama?",
    "options": [
-    "Birmingham",
     "Montgomery",
+    "Huntsville",
     "Mobile",
-    "Huntsville"
+    "Birmingham"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Montgomery has been the capital since 1846.",
    "sayAnswer": "Montgomery! Montgomery has been the capital since 1846.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which Alabama city is called the Rocket City?",
    "options": [
-    "Huntsville",
     "Mobile",
     "Tuscaloosa",
+    "Huntsville",
     "Auburn"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The Saturn V Moon rocket was developed in Huntsville.",
    "sayAnswer": "Huntsville! The Saturn V Moon rocket was developed in Huntsville.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which is Alabama's only seaport, on the Gulf coast?",
    "options": [
-    "Mobile",
-    "Montgomery",
     "Birmingham",
-    "Dothan"
+    "Montgomery",
+    "Dothan",
+    "Mobile"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Mobile claims America's first Mardi Gras, in 1703.",
    "sayAnswer": "Mobile! Mobile claims America's first Mardi Grah, in 1703.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "What is Alabama's nickname?",
    "options": [
-    "The Yellowhammer State",
-    "The Magnolia State",
     "The Pelican State",
-    "The Palmetto State"
+    "The Palmetto State",
+    "The Yellowhammer State",
+    "The Magnolia State"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The yellowhammer, a woodpecker, is also the state bird.",
    "sayAnswer": "The Yellowhammer State! The yellowhammer, a woodpecker, is also the state bird.",
    "src": [

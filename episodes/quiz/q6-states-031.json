@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Iowa?",
    "options": [
-    "Des Moines",
-    "Cedar Rapids",
     "Davenport",
-    "Iowa City"
+    "Iowa City",
+    "Cedar Rapids",
+    "Des Moines"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Des Moines takes its name from the Des Moines River.",
    "sayAnswer": "Des Moines! Des Moines takes its name from the Des Moines River.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Iowa is the top US producer of which crop?",
    "options": [
-    "Corn",
     "Rice",
-    "Cotton",
-    "Oranges"
+    "Oranges",
+    "Corn",
+    "Cotton"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Iowa also raises more pigs than any other state.",
    "sayAnswer": "Corn! Iowa also raises more pigs than any other state.",
    "src": [
@@ -106,12 +106,12 @@
   {
    "q": "Which two great rivers form Iowa's east and west borders?",
    "options": [
-    "Mississippi & Missouri",
     "Ohio & Mississippi",
-    "Missouri & Platte",
-    "Red & Mississippi"
+    "Red & Mississippi",
+    "Mississippi & Missouri",
+    "Missouri & Platte"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The Mississippi is on the east and the Missouri on the west.",
    "sayAnswer": "Mississippi and Missouri! The Mississippi is on the east and the Missouri on the west.",
    "src": [
@@ -127,12 +127,12 @@
   {
    "q": "Which baseball film was shot in a cornfield in Dyersville, Iowa?",
    "options": [
-    "Field of Dreams",
-    "The Natural",
+    "Major League",
     "Bull Durham",
-    "Major League"
+    "The Natural",
+    "Field of Dreams"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The baseball field built for the 1989 film is still there to visit.",
    "sayAnswer": "Field of Dreams! The baseball field built for the 1989 film is still there to visit.",
    "src": [

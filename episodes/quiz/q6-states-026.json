@@ -41,9 +41,9 @@
    "q": "What is the capital of Kentucky?",
    "options": [
     "Louisville",
-    "Lexington",
+    "Bowling Green",
     "Frankfort",
-    "Bowling Green"
+    "Lexington"
    ],
    "answer": 2,
    "fact": "Frankfort is one of the smallest state capitals in the USA.",
@@ -63,12 +63,12 @@
   {
    "q": "Which famous horse race is run in Louisville every May?",
    "options": [
-    "Kentucky Derby",
+    "Grand National",
     "Preakness Stakes",
     "Belmont Stakes",
-    "Grand National"
+    "Kentucky Derby"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The Kentucky Derby has been run every year since 1875.",
    "sayAnswer": "Kentucky Derby! The Kentucky Derby has been run every year since 1875.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "What is Kentucky's nickname?",
    "options": [
+    "The Mountain State",
     "The Bluegrass State",
-    "The Volunteer State",
     "The Hoosier State",
-    "The Mountain State"
+    "The Volunteer State"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Bluegrass is the lush grass that feeds its famous horses.",
    "sayAnswer": "The Bluegrass State! Bluegrass is the lush grass that feeds its famous horses.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which fried chicken chain started in Kentucky?",
    "options": [
-    "KFC",
-    "Popeyes",
     "Chick-fil-A",
+    "Popeyes",
+    "KFC",
     "Wendy's"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Colonel Sanders first served his chicken in Corbin, Kentucky.",
    "sayAnswer": "KFC! Colonel Sanders first served his chicken in Corbin, Kentucky.",
    "src": [
@@ -127,9 +127,9 @@
    "q": "What is the name of the world's longest known cave system, in Kentucky?",
    "options": [
     "Mammoth Cave",
-    "Carlsbad Caverns",
+    "Luray Caverns",
     "Wind Cave",
-    "Luray Caverns"
+    "Carlsbad Caverns"
    ],
    "answer": 0,
    "fact": "More than 420 miles of Mammoth Cave have been mapped.",

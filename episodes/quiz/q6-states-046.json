@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of South Dakota?",
    "options": [
-    "Sioux Falls",
-    "Rapid City",
     "Pierre",
-    "Deadwood"
+    "Sioux Falls",
+    "Deadwood",
+    "Rapid City"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "Pierre is one of the smallest state capitals in the USA.",
    "sayAnswer": "Peer! Peer is one of the smallest state capitals in the U.S.A.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which monument shows four presidents carved in a mountain?",
    "options": [
-    "Mount Rushmore",
-    "Stone Mountain",
     "Crazy Horse",
-    "Devils Tower"
+    "Devils Tower",
+    "Mount Rushmore",
+    "Stone Mountain"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Each face on Mount Rushmore is about 60 feet tall.",
    "sayAnswer": "Mount Rushmore! Each face on Mount Rushmore is about 60 feet tall.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which of these presidents is NOT on Mount Rushmore?",
    "options": [
+    "Thomas Jefferson",
     "Franklin Roosevelt",
     "George Washington",
-    "Thomas Jefferson",
     "Abraham Lincoln"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The fourth face is Theodore Roosevelt.",
    "sayAnswer": "Franklin Roosevelt! The fourth face is Theodore Roosevelt.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which South Dakota park is known for its striped rock spires?",
    "options": [
-    "Badlands",
-    "Arches",
     "Zion",
-    "Glacier"
+    "Arches",
+    "Glacier",
+    "Badlands"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The Badlands hold some of the world's richest fossil beds.",
    "sayAnswer": "Badlands! The Badlands hold some of the world's richest fossil beds.",
    "src": [
@@ -127,9 +127,9 @@
    "q": "Which South Dakota mountains are named for their dark pine forests?",
    "options": [
     "Black Hills",
+    "White Mountains",
     "Blue Ridge",
-    "Green Mountains",
-    "White Mountains"
+    "Green Mountains"
    ],
    "answer": 0,
    "fact": "From a distance, the pine-covered hills look black.",

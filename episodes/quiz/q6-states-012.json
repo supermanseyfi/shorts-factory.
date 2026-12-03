@@ -41,9 +41,9 @@
    "q": "What is the capital of Virginia?",
    "options": [
     "Virginia Beach",
-    "Norfolk",
+    "Arlington",
     "Richmond",
-    "Arlington"
+    "Norfolk"
    ],
    "answer": 2,
    "fact": "Richmond has been Virginia's capital since 1780.",
@@ -63,12 +63,12 @@
   {
    "q": "Which was the first permanent English settlement in America, in 1607?",
    "options": [
-    "Plymouth",
     "Jamestown",
+    "Plymouth",
     "Roanoke",
     "Williamsburg"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Jamestown was founded 13 years before the Pilgrims reached Plymouth.",
    "sayAnswer": "Jamestown! Jamestown was founded 13 years before the Pilgrims reached Plymouth.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which US president lived at Mount Vernon in Virginia?",
    "options": [
+    "James Monroe",
     "George Washington",
     "Thomas Jefferson",
-    "James Madison",
-    "James Monroe"
+    "James Madison"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Washington's home stands on the Potomac River, south of the capital.",
    "sayAnswer": "George Washington! Washington's home stands on the Potomac River, south of the capital.",
    "src": [
@@ -106,12 +106,12 @@
   {
    "q": "Which huge government building stands in Arlington, Virginia?",
    "options": [
-    "The Pentagon",
-    "The Capitol",
     "The White House",
-    "Fort Knox"
+    "Fort Knox",
+    "The Capitol",
+    "The Pentagon"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The Pentagon is one of the largest office buildings in the world.",
    "sayAnswer": "The Pentagon! The Pentagon is one of the largest office buildings in the world.",
    "src": [

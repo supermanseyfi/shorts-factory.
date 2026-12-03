@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of New Hampshire?",
    "options": [
-    "Manchester",
     "Concord",
-    "Nashua",
-    "Portsmouth"
+    "Manchester",
+    "Portsmouth",
+    "Nashua"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Concord has been the capital since 1808.",
    "sayAnswer": "Concord! Concord has been the capital since 1808.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is New Hampshire's nickname?",
    "options": [
-    "The Granite State",
-    "The Bay State",
     "The Pine Tree State",
-    "The Garden State"
+    "The Granite State",
+    "The Garden State",
+    "The Bay State"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "It is named for its huge granite quarries.",
    "sayAnswer": "The Granite State! It is named for its huge granite quarries.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which is the highest peak in the northeastern United States?",
    "options": [
-    "Mount Washington",
     "Mount Marcy",
     "Mount Katahdin",
-    "Mount Mansfield"
+    "Mount Mansfield",
+    "Mount Washington"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Mount Washington is 6,288 feet (1,917 m) high.",
    "sayAnswer": "Mount Washington! Mount Washington is 6288 feet high.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "What weather record was set on Mount Washington in 1934?",
    "options": [
-    "A 231 mph wind gust",
-    "12 ft of snow in a day",
+    "A month of fog",
     "Minus 80 degrees",
-    "A month of fog"
+    "A 231 mph wind gust",
+    "12 ft of snow in a day"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "It was the world record for surface wind for more than 60 years.",
    "sayAnswer": "A 231 miles per hour wind gust! It was the world record for surface wind for more than 60 years.",
    "src": [
@@ -127,9 +127,9 @@
    "q": "What is New Hampshire's famous state motto?",
    "options": [
     "Live Free or Die",
-    "Don't Tread on Me",
+    "Ever Upward",
     "In God We Trust",
-    "Ever Upward"
+    "Don't Tread on Me"
    ],
    "answer": 0,
    "fact": "The words come from General John Stark in 1809.",

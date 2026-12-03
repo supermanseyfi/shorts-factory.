@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Nebraska?",
    "options": [
-    "Omaha",
-    "Lincoln",
+    "Kearney",
     "Grand Island",
-    "Kearney"
+    "Lincoln",
+    "Omaha"
    ],
-   "answer": 1,
+   "answer": 2,
    "fact": "Lincoln is named after President Abraham Lincoln.",
    "sayAnswer": "Lincoln! Lincoln is named after President Abraham Lincoln.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is Nebraska's nickname?",
    "options": [
+    "The Wheat State",
     "The Cornhusker State",
     "The Hawkeye State",
-    "The Sunflower State",
-    "The Wheat State"
+    "The Sunflower State"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "It comes from the old job of husking corn by hand.",
    "sayAnswer": "The Cornhusker State! It comes from the old job of husking corn by hand.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which famous investor is known as the Oracle of Omaha?",
    "options": [
-    "Warren Buffett",
-    "Bill Gates",
+    "Jeff Bezos",
     "Elon Musk",
-    "Jeff Bezos"
+    "Bill Gates",
+    "Warren Buffett"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Warren Buffett has lived in the same Omaha house since 1958.",
    "sayAnswer": "Warren Buffett! Warren Buffett has lived in the same Omaha house since 1958.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which rock tower guided pioneers along the Oregon Trail in Nebraska?",
    "options": [
-    "Chimney Rock",
     "Devils Tower",
-    "Shiprock",
-    "Castle Rock"
+    "Chimney Rock",
+    "Castle Rock",
+    "Shiprock"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Chimney Rock rises about 300 feet above the North Platte valley.",
    "sayAnswer": "Chimney Rock! Chimney Rock rises about 300 feet above the North Platte valley.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Which tree-planting holiday began in Nebraska in 1872?",
    "options": [
-    "Arbor Day",
     "Earth Day",
-    "Labor Day",
-    "Groundhog Day"
+    "Groundhog Day",
+    "Arbor Day",
+    "Labor Day"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "About a million trees were planted on the first Arbor Day.",
    "sayAnswer": "Arbor Day! About a million trees were planted on the first Arbor Day.",
    "src": [

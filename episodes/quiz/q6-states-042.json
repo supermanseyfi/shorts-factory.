@@ -40,10 +40,10 @@
   {
    "q": "What is the capital of Maine?",
    "options": [
-    "Portland",
+    "Bar Harbor",
     "Augusta",
-    "Bangor",
-    "Bar Harbor"
+    "Portland",
+    "Bangor"
    ],
    "answer": 1,
    "fact": "Augusta is on the Kennebec River.",
@@ -63,12 +63,12 @@
   {
    "q": "Maine is famous for which seafood?",
    "options": [
-    "Lobster",
+    "Tuna",
     "Blue crab",
     "Oysters",
-    "Tuna"
+    "Lobster"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Maine lands most of the lobster caught in the United States.",
    "sayAnswer": "Lobster! Maine lands most of the lobster caught in the United States.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which national park is on the coast of Maine?",
    "options": [
-    "Acadia",
+    "Everglades",
     "Shenandoah",
     "Olympic",
-    "Everglades"
+    "Acadia"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Acadia's Cadillac Mountain is one of the first US spots to see sunrise.",
    "sayAnswer": "Acadia! Acadia's Cadillac Mountain is one of the first U.S. spots to see sunrise.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Maine grows almost all of America's wild what?",
    "options": [
-    "Blueberries",
     "Strawberries",
-    "Cranberries",
-    "Mushrooms"
+    "Blueberries",
+    "Mushrooms",
+    "Cranberries"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Maine produces nearly all the wild blueberries in the USA.",
    "sayAnswer": "Blueberries! Maine produces nearly all the wild blueberries in the U.S.A.",
    "src": [

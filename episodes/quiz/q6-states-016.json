@@ -41,8 +41,8 @@
    "q": "What is the capital of Massachusetts?",
    "options": [
     "Boston",
-    "Worcester",
     "Springfield",
+    "Worcester",
     "Cambridge"
    ],
    "answer": 0,
@@ -63,12 +63,12 @@
   {
    "q": "Which ship brought the Pilgrims to Plymouth in 1620?",
    "options": [
-    "Mayflower",
     "Santa Maria",
+    "Discovery",
     "Endeavour",
-    "Discovery"
+    "Mayflower"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "About 100 passengers made the 66-day crossing.",
    "sayAnswer": "Mayflower! About 100 passengers made the 66-day crossing.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which is the oldest university in the USA, founded in 1636?",
    "options": [
-    "Yale",
     "Harvard",
+    "MIT",
     "Princeton",
-    "MIT"
+    "Yale"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Harvard is in Cambridge, just across the river from Boston.",
    "sayAnswer": "Harvard! Harvard is in Cambridge, just across the river from Boston.",
    "src": [
@@ -106,12 +106,12 @@
   {
    "q": "Which sport was invented in Springfield, Massachusetts, in 1891?",
    "options": [
-    "Baseball",
-    "Basketball",
     "Ice hockey",
-    "Tennis"
+    "Tennis",
+    "Baseball",
+    "Basketball"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "James Naismith used two peach baskets as the first hoops.",
    "sayAnswer": "Basketball! James Naismith used two peach baskets as the first hoops.",
    "src": [
@@ -127,12 +127,12 @@
   {
    "q": "What was thrown into Boston Harbor in the famous protest of 1773?",
    "options": [
-    "Tea",
-    "Coffee",
+    "Rum",
     "Sugar",
-    "Rum"
+    "Tea",
+    "Coffee"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Colonists dumped 342 chests of British tea into the harbor.",
    "sayAnswer": "Tea! Colonists dumped 342 chests of British tea into the harbor.",
    "src": [

@@ -12,12 +12,12 @@
    {
     "q": "What is the capital of New Jersey?",
     "options": [
-     "Newark",
-     "Jersey City",
      "Trenton",
-     "Atlantic City"
+     "Newark",
+     "Atlantic City",
+     "Jersey City"
     ],
-    "answer": 2,
+    "answer": 0,
     "fact": "Trenton has been the capital since 1790.",
     "sayAnswer": "Trenton! Trenton has been the capital since 1790.",
     "src": [
@@ -34,12 +34,12 @@
    {
     "q": "What is New Jersey's nickname?",
     "options": [
-     "The Garden State",
+     "The Ocean State",
      "The Empire State",
      "The Bay State",
-     "The Ocean State"
+     "The Garden State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "New Jersey is still famous for its tomatoes, blueberries and cranberries.",
     "sayAnswer": "The Garden State! New Jersey is still famous for its tomatoes, blueberries and cranberries.",
     "src": [
@@ -54,12 +54,12 @@
    {
     "q": "Which river separates New Jersey from New York City?",
     "options": [
-     "Hudson River",
      "Delaware River",
-     "East River",
-     "Raritan River"
+     "Hudson River",
+     "Raritan River",
+     "East River"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The George Washington Bridge crosses the Hudson to Manhattan.",
     "sayAnswer": "Hudson River! The George Washington Bridge crosses the Hudson to Manhattan.",
     "src": [
@@ -75,8 +75,8 @@
     "q": "Which inventor built his famous laboratory at Menlo Park, New Jersey?",
     "options": [
      "Thomas Edison",
-     "Nikola Tesla",
      "Alexander Graham Bell",
+     "Nikola Tesla",
      "Henry Ford"
     ],
     "answer": 0,
@@ -94,12 +94,12 @@
    {
     "q": "Which board game takes its street names from Atlantic City?",
     "options": [
-     "Monopoly",
+     "Scrabble",
      "Risk",
      "Clue",
-     "Scrabble"
+     "Monopoly"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Boardwalk and Park Place are real places in Atlantic City.",
     "sayAnswer": "Monopoly! Boardwalk and Park Place are real places in Atlantic City.",
     "src": [
@@ -127,9 +127,9 @@
     "q": "What is the capital of Virginia?",
     "options": [
      "Virginia Beach",
-     "Norfolk",
+     "Arlington",
      "Richmond",
-     "Arlington"
+     "Norfolk"
     ],
     "answer": 2,
     "fact": "Richmond has been Virginia's capital since 1780.",
@@ -148,12 +148,12 @@
    {
     "q": "Which was the first permanent English settlement in America, in 1607?",
     "options": [
-     "Plymouth",
      "Jamestown",
+     "Plymouth",
      "Roanoke",
      "Williamsburg"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Jamestown was founded 13 years before the Pilgrims reached Plymouth.",
     "sayAnswer": "Jamestown! Jamestown was founded 13 years before the Pilgrims reached Plymouth.",
     "src": [
@@ -168,12 +168,12 @@
    {
     "q": "Which US president lived at Mount Vernon in Virginia?",
     "options": [
+     "James Monroe",
      "George Washington",
      "Thomas Jefferson",
-     "James Madison",
-     "James Monroe"
+     "James Madison"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Washington's home stands on the Potomac River, south of the capital.",
     "sayAnswer": "George Washington! Washington's home stands on the Potomac River, south of the capital.",
     "src": [
@@ -189,12 +189,12 @@
    {
     "q": "Which huge government building stands in Arlington, Virginia?",
     "options": [
-     "The Pentagon",
-     "The Capitol",
      "The White House",
-     "Fort Knox"
+     "Fort Knox",
+     "The Capitol",
+     "The Pentagon"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The Pentagon is one of the largest office buildings in the world.",
     "sayAnswer": "The Pentagon! The Pentagon is one of the largest office buildings in the world.",
     "src": [
@@ -242,12 +242,12 @@
    {
     "q": "What is the capital of Washington State?",
     "options": [
-     "Seattle",
-     "Spokane",
      "Tacoma",
-     "Olympia"
+     "Olympia",
+     "Spokane",
+     "Seattle"
     ],
-    "answer": 3,
+    "answer": 1,
     "fact": "Olympia sits at the southern tip of Puget Sound.",
     "sayAnswer": "Olympia! Olympia sits at the southern tip of Puget Sound.",
     "src": [
@@ -264,12 +264,12 @@
    {
     "q": "Which tower has been the symbol of Seattle since 1962?",
     "options": [
-     "Space Needle",
      "CN Tower",
      "Gateway Arch",
+     "Space Needle",
      "Willis Tower"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The Space Needle was built for the 1962 World's Fair.",
     "sayAnswer": "Space Needle! The Space Needle was built for the 1962 World's Fair.",
     "src": [
@@ -284,12 +284,12 @@
    {
     "q": "Which is the highest mountain in Washington State?",
     "options": [
-     "Mount St. Helens",
      "Mount Baker",
-     "Mount Rainier",
-     "Mount Adams"
+     "Mount St. Helens",
+     "Mount Adams",
+     "Mount Rainier"
     ],
-    "answer": 2,
+    "answer": 3,
     "fact": "Mount Rainier is an active volcano 14,410 feet (4,392 m) high.",
     "sayAnswer": "Mount Rainier! Mount Rainier is an active volcano 14410 feet high.",
     "src": [
@@ -304,12 +304,12 @@
    {
     "q": "Which Washington volcano erupted violently in 1980?",
     "options": [
-     "Mount St. Helens",
+     "Glacier Peak",
      "Mount Rainier",
-     "Mount Baker",
-     "Glacier Peak"
+     "Mount St. Helens",
+     "Mount Baker"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The blast blew about 1,300 feet off the top of the mountain.",
     "sayAnswer": "Mount Saint Helens! The blast blew about 1300 feet off the top of the mountain.",
     "src": [
@@ -324,12 +324,12 @@
    {
     "q": "Washington grows more of which fruit than any other state?",
     "options": [
-     "Oranges",
-     "Peaches",
      "Apples",
-     "Grapes"
+     "Grapes",
+     "Peaches",
+     "Oranges"
     ],
-    "answer": 2,
+    "answer": 0,
     "fact": "Washington grows well over half of America's apples.",
     "sayAnswer": "Apples! Washington grows well over half of America's apples.",
     "src": [
@@ -356,12 +356,12 @@
    {
     "q": "What is the capital of Arizona?",
     "options": [
-     "Tucson",
      "Phoenix",
-     "Flagstaff",
-     "Mesa"
+     "Tucson",
+     "Mesa",
+     "Flagstaff"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Phoenix is the most populous state capital in the USA.",
     "sayAnswer": "Phoenix! Phoenix is the most populous state capital in the U.S.A.",
     "src": [
@@ -378,12 +378,12 @@
    {
     "q": "Which river carved the Grand Canyon?",
     "options": [
+     "Salt River",
      "Colorado River",
      "Gila River",
-     "Rio Grande",
-     "Salt River"
+     "Rio Grande"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The canyon is 277 miles long and about a mile deep.",
     "sayAnswer": "Colorado River! The canyon is 277 miles long and about a mile deep.",
     "src": [
@@ -400,8 +400,8 @@
     "options": [
      "Saguaro",
      "Prickly pear",
-     "Barrel cactus",
-     "Cholla"
+     "Cholla",
+     "Barrel cactus"
     ],
     "answer": 0,
     "fact": "A saguaro can live for more than 150 years.",
@@ -419,11 +419,11 @@
     "q": "Which of these states does NOT meet Arizona at the Four Corners?",
     "options": [
      "Utah",
-     "Colorado",
      "Nevada",
-     "New Mexico"
+     "New Mexico",
+     "Colorado"
     ],
-    "answer": 2,
+    "answer": 1,
     "fact": "Arizona, Utah, Colorado and New Mexico meet at a single point.",
     "sayAnswer": "Nevada! Arizona, Utah, Colorado and New Mexico meet at a single point.",
     "src": [
@@ -438,12 +438,12 @@
    {
     "q": "What is unusual about clocks in most of Arizona?",
     "options": [
-     "No daylight saving",
+     "A 25-hour day",
      "Two time zones",
-     "Half-hour offset",
-     "A 25-hour day"
+     "No daylight saving",
+     "Half-hour offset"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Most of Arizona has not changed its clocks since 1968.",
     "sayAnswer": "No daylight saving! Most of Arizona has not changed its clocks since 1968.",
     "src": [
@@ -470,10 +470,10 @@
    {
     "q": "What is the capital of Tennessee?",
     "options": [
-     "Memphis",
+     "Chattanooga",
      "Knoxville",
      "Nashville",
-     "Chattanooga"
+     "Memphis"
     ],
     "answer": 2,
     "fact": "Nashville is known as Music City, the home of country music.",
@@ -492,12 +492,12 @@
    {
     "q": "Whose home, Graceland, is in Memphis?",
     "options": [
-     "Elvis Presley",
      "Johnny Cash",
      "Dolly Parton",
-     "B.B. King"
+     "B.B. King",
+     "Elvis Presley"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Elvis bought Graceland in 1957, when he was just 22.",
     "sayAnswer": "Elvis Presley! Elvis bought Graceland in 1957, when he was just 22.",
     "src": [
@@ -513,9 +513,9 @@
     "q": "What is Tennessee's nickname?",
     "options": [
      "The Volunteer State",
-     "The Bluegrass State",
      "The Show-Me State",
-     "The Peach State"
+     "The Peach State",
+     "The Bluegrass State"
     ],
     "answer": 0,
     "fact": "It honors the volunteer soldiers Tennessee sent to the War of 1812.",
@@ -532,12 +532,12 @@
    {
     "q": "Which is America's most visited national park, shared with North Carolina?",
     "options": [
+     "Shenandoah",
      "Great Smoky Mountains",
      "Yellowstone",
-     "Grand Canyon",
-     "Shenandoah"
+     "Grand Canyon"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The Great Smoky Mountains get about 12 million visits a year.",
     "sayAnswer": "Great Smoky Mountains! The Great Smoky Mountains get about 12 million visits a year.",
     "src": [
@@ -585,8 +585,8 @@
     "q": "What is the capital of Massachusetts?",
     "options": [
      "Boston",
-     "Worcester",
      "Springfield",
+     "Worcester",
      "Cambridge"
     ],
     "answer": 0,
@@ -606,12 +606,12 @@
    {
     "q": "Which ship brought the Pilgrims to Plymouth in 1620?",
     "options": [
-     "Mayflower",
      "Santa Maria",
+     "Discovery",
      "Endeavour",
-     "Discovery"
+     "Mayflower"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "About 100 passengers made the 66-day crossing.",
     "sayAnswer": "Mayflower! About 100 passengers made the 66-day crossing.",
     "src": [
@@ -626,12 +626,12 @@
    {
     "q": "Which is the oldest university in the USA, founded in 1636?",
     "options": [
-     "Yale",
      "Harvard",
+     "MIT",
      "Princeton",
-     "MIT"
+     "Yale"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Harvard is in Cambridge, just across the river from Boston.",
     "sayAnswer": "Harvard! Harvard is in Cambridge, just across the river from Boston.",
     "src": [
@@ -647,12 +647,12 @@
    {
     "q": "Which sport was invented in Springfield, Massachusetts, in 1891?",
     "options": [
-     "Baseball",
-     "Basketball",
      "Ice hockey",
-     "Tennis"
+     "Tennis",
+     "Baseball",
+     "Basketball"
     ],
-    "answer": 1,
+    "answer": 3,
     "fact": "James Naismith used two peach baskets as the first hoops.",
     "sayAnswer": "Basketball! James Naismith used two peach baskets as the first hoops.",
     "src": [
@@ -667,12 +667,12 @@
    {
     "q": "What was thrown into Boston Harbor in the famous protest of 1773?",
     "options": [
-     "Tea",
-     "Coffee",
+     "Rum",
      "Sugar",
-     "Rum"
+     "Tea",
+     "Coffee"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Colonists dumped 342 chests of British tea into the harbor.",
     "sayAnswer": "Tea! Colonists dumped 342 chests of British tea into the harbor.",
     "src": [
@@ -699,10 +699,10 @@
    {
     "q": "What is the capital of Indiana?",
     "options": [
-     "Fort Wayne",
+     "South Bend",
      "Indianapolis",
      "Evansville",
-     "South Bend"
+     "Fort Wayne"
     ],
     "answer": 1,
     "fact": "Indianapolis sits almost exactly in the center of the state.",
@@ -721,12 +721,12 @@
    {
     "q": "What are people from Indiana called?",
     "options": [
-     "Hoosiers",
      "Buckeyes",
      "Badgers",
-     "Sooners"
+     "Sooners",
+     "Hoosiers"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Nobody is sure where the word Hoosier comes from.",
     "sayAnswer": "Hoosiers! Nobody is sure where the word Hoosier comes from.",
     "src": [
@@ -741,12 +741,12 @@
    {
     "q": "Which famous car race is held in Indianapolis every May?",
     "options": [
-     "Indy 500",
      "Daytona 500",
-     "Le Mans",
-     "Monaco Grand Prix"
+     "Indy 500",
+     "Monaco Grand Prix",
+     "Le Mans"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The Indianapolis 500 was first run in 1911.",
     "sayAnswer": "Indy 500! The Indianapolis 500 was first run in 1911.",
     "src": [
@@ -761,12 +761,12 @@
    {
     "q": "Which Great Lake touches northern Indiana?",
     "options": [
-     "Lake Erie",
-     "Lake Michigan",
+     "Lake Superior",
      "Lake Huron",
-     "Lake Superior"
+     "Lake Michigan",
+     "Lake Erie"
     ],
-    "answer": 1,
+    "answer": 2,
     "fact": "Indiana Dunes National Park lines the Lake Michigan shore.",
     "sayAnswer": "Lake Michigan! Indiana Dunes National Park lines the Lake Michigan shore.",
     "src": [
@@ -782,8 +782,8 @@
     "q": "The Indy 500 track is nicknamed after what it was once paved with?",
     "options": [
      "Bricks",
-     "Cobblestones",
      "Wood",
+     "Cobblestones",
      "Gravel"
     ],
     "answer": 0,
@@ -814,11 +814,11 @@
     "q": "What is the capital of Maryland?",
     "options": [
      "Baltimore",
-     "Annapolis",
      "Frederick",
-     "Rockville"
+     "Rockville",
+     "Annapolis"
     ],
-    "answer": 1,
+    "answer": 3,
     "fact": "Annapolis is also home to the US Naval Academy.",
     "sayAnswer": "Annapolis! Annapolis is also home to the U.S. Naval Academy.",
     "src": [
@@ -835,12 +835,12 @@
    {
     "q": "Which is the largest city in Maryland?",
     "options": [
-     "Baltimore",
+     "Columbia",
      "Annapolis",
-     "Bethesda",
-     "Columbia"
+     "Baltimore",
+     "Bethesda"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Baltimore grew up around one of America's great seaports.",
     "sayAnswer": "Baltimore! Baltimore grew up around one of America's great seaports.",
     "src": [
@@ -857,8 +857,8 @@
     "options": [
      "Chesapeake Bay",
      "Delaware Bay",
-     "Tampa Bay",
-     "Hudson Bay"
+     "Hudson Bay",
+     "Tampa Bay"
     ],
     "answer": 0,
     "fact": "Chesapeake Bay is the largest estuary in the United States.",
@@ -895,12 +895,12 @@
    {
     "q": "Which song was written at Baltimore's Fort McHenry in 1814?",
     "options": [
-     "Star-Spangled Banner",
+     "God Bless America",
      "America the Beautiful",
      "Yankee Doodle",
-     "God Bless America"
+     "Star-Spangled Banner"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Francis Scott Key wrote the words that became the national anthem.",
     "sayAnswer": "Star-Spangled Banner! Francis Scott Key wrote the words that became the national anthem.",
     "src": [
@@ -927,12 +927,12 @@
    {
     "q": "What is the capital of Missouri?",
     "options": [
-     "St. Louis",
-     "Kansas City",
      "Jefferson City",
-     "Springfield"
+     "Kansas City",
+     "Springfield",
+     "St. Louis"
     ],
-    "answer": 2,
+    "answer": 0,
     "fact": "Jefferson City is named after President Thomas Jefferson.",
     "sayAnswer": "Jefferson City! Jefferson City is named after President Thomas Jefferson.",
     "src": [
@@ -949,12 +949,12 @@
    {
     "q": "Which monument towers over St. Louis?",
     "options": [
+     "Liberty Bell",
      "Gateway Arch",
      "Space Needle",
-     "Liberty Bell",
      "Golden Gate"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "At 630 feet (192 m), it is the tallest arch in the world.",
     "sayAnswer": "Gateway Arch! At 630 feet, it is the tallest arch in the world.",
     "src": [
@@ -970,12 +970,12 @@
    {
     "q": "Which river joins the Mississippi just north of St. Louis?",
     "options": [
-     "Missouri River",
-     "Ohio River",
+     "Illinois River",
      "Arkansas River",
-     "Illinois River"
+     "Ohio River",
+     "Missouri River"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The Missouri is the longest river in the United States.",
     "sayAnswer": "Missouri River! The Missouri is the longest river in the United States.",
     "src": [
@@ -992,9 +992,9 @@
     "q": "Which author of Tom Sawyer grew up in Hannibal, Missouri?",
     "options": [
      "Mark Twain",
+     "John Steinbeck",
      "Ernest Hemingway",
-     "Jack London",
-     "John Steinbeck"
+     "Jack London"
     ],
     "answer": 0,
     "fact": "Mark Twain's real name was Samuel Clemens.",
@@ -1011,12 +1011,12 @@
    {
     "q": "What is Missouri's nickname?",
     "options": [
-     "The Show-Me State",
-     "The Gateway State",
      "The Hawkeye State",
-     "The Sooner State"
+     "The Gateway State",
+     "The Sooner State",
+     "The Show-Me State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "It stands for people who want proof, not just words.",
     "sayAnswer": "The Show-Me State! It stands for people who want proof, not just words.",
     "src": [
@@ -1043,12 +1043,12 @@
    {
     "q": "What is the capital of Wisconsin?",
     "options": [
+     "Madison",
      "Milwaukee",
      "Green Bay",
-     "Madison",
      "Kenosha"
     ],
-    "answer": 2,
+    "answer": 0,
     "fact": "Madison is built on a narrow strip of land between two lakes.",
     "sayAnswer": "Madison! Madison is built on a narrow strip of land between two lakes.",
     "src": [
@@ -1065,12 +1065,12 @@
    {
     "q": "Wisconsin is famous for which food?",
     "options": [
+     "Potatoes",
      "Cheese",
-     "Peanuts",
      "Maple syrup",
-     "Potatoes"
+     "Peanuts"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Wisconsin makes about a quarter of all the cheese in the USA.",
     "sayAnswer": "Cheese! Wisconsin makes about a quarter of all the cheese in the U.S.A.",
     "src": [
@@ -1087,8 +1087,8 @@
     "options": [
      "The Badger State",
      "The Gopher State",
-     "The Beaver State",
-     "The Wolverine State"
+     "The Wolverine State",
+     "The Beaver State"
     ],
     "answer": 0,
     "fact": "Early lead miners lived in hillside dugouts, like badgers.",
@@ -1105,12 +1105,12 @@
    {
     "q": "Which NFL team is owned by its fans, not a billionaire?",
     "options": [
-     "Green Bay Packers",
      "Chicago Bears",
+     "Detroit Lions",
      "Dallas Cowboys",
-     "Detroit Lions"
+     "Green Bay Packers"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The Packers have been a publicly owned team since 1923.",
     "sayAnswer": "Green Bay Packers! The Packers have been a publicly owned team since 1923.",
     "src": [
@@ -1125,12 +1125,12 @@
    {
     "q": "Which two Great Lakes border Wisconsin?",
     "options": [
-     "Michigan and Superior",
-     "Michigan and Huron",
      "Superior and Huron",
+     "Michigan and Huron",
+     "Michigan and Superior",
      "Erie and Michigan"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Lake Michigan lies to the east and Lake Superior to the north.",
     "sayAnswer": "Michigan and Superior! Lake Michigan lies to the east and Lake Superior to the north.",
     "src": [
@@ -1157,12 +1157,12 @@
    {
     "q": "What is the capital of Colorado?",
     "options": [
-     "Boulder",
-     "Denver",
      "Aspen",
-     "Colorado Springs"
+     "Colorado Springs",
+     "Boulder",
+     "Denver"
     ],
-    "answer": 1,
+    "answer": 3,
     "fact": "Denver is the Mile High City, 5,280 feet above sea level.",
     "sayAnswer": "Denver! Denver is the Mile High City, 5280 feet above sea level.",
     "src": [
@@ -1179,12 +1179,12 @@
    {
     "q": "Which mountain range runs through Colorado?",
     "options": [
-     "Rocky Mountains",
-     "Appalachians",
      "Sierra Nevada",
+     "Appalachians",
+     "Rocky Mountains",
      "Cascades"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Colorado has more than 50 peaks above 14,000 feet.",
     "sayAnswer": "Rocky Mountains! Colorado has more than 50 peaks above 14000 feet.",
     "src": [
@@ -1199,12 +1199,12 @@
    {
     "q": "Which is the highest peak in the whole Rocky Mountains?",
     "options": [
-     "Pikes Peak",
-     "Mount Elbert",
+     "Mount Blue Sky",
      "Longs Peak",
-     "Mount Blue Sky"
+     "Pikes Peak",
+     "Mount Elbert"
     ],
-    "answer": 1,
+    "answer": 3,
     "fact": "Mount Elbert is 14,440 feet (4,401 m) high.",
     "sayAnswer": "Mount Elbert! Mount Elbert is 14440 feet high.",
     "src": [
@@ -1272,11 +1272,11 @@
     "q": "What is the capital of Minnesota?",
     "options": [
      "Minneapolis",
-     "Saint Paul",
      "Duluth",
+     "Saint Paul",
      "Rochester"
     ],
-    "answer": 1,
+    "answer": 2,
     "fact": "Saint Paul and Minneapolis are known as the Twin Cities.",
     "sayAnswer": "Saint Paul! Saint Paul and Minneapolis are known as the Twin Cities.",
     "src": [
@@ -1294,9 +1294,9 @@
     "q": "Minnesota is the Land of 10,000 what?",
     "options": [
      "Lakes",
-     "Islands",
      "Forests",
-     "Farms"
+     "Farms",
+     "Islands"
     ],
     "answer": 0,
     "fact": "It actually has more than 11,000 lakes.",
@@ -1314,12 +1314,12 @@
    {
     "q": "Which great river begins at Lake Itasca in Minnesota?",
     "options": [
-     "Mississippi River",
      "Missouri River",
      "Red River",
-     "Ohio River"
+     "Ohio River",
+     "Mississippi River"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "At its source you can walk across the Mississippi on stepping stones.",
     "sayAnswer": "Mississippi River! At its source you can walk across the Mississippi on stepping stones.",
     "src": [
@@ -1335,12 +1335,12 @@
    {
     "q": "Which Great Lake does Minnesota touch?",
     "options": [
-     "Lake Superior",
      "Lake Michigan",
-     "Lake Huron",
-     "Lake Erie"
+     "Lake Superior",
+     "Lake Erie",
+     "Lake Huron"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Duluth, on Lake Superior, is a seaport 2,300 miles from the ocean.",
     "sayAnswer": "Lake Superior! Duluth, on Lake Superior, is a seaport 2300 miles from the ocean.",
     "src": [
@@ -1355,12 +1355,12 @@
    {
     "q": "What is the name of the giant shopping mall near Minneapolis?",
     "options": [
-     "Mall of America",
      "King of Prussia",
-     "The Galleria",
-     "South Coast Plaza"
+     "South Coast Plaza",
+     "Mall of America",
+     "The Galleria"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The Mall of America has an indoor theme park in the middle.",
     "sayAnswer": "Mall of America! The Mall of America has an indoor theme park in the middle.",
     "src": [
@@ -1387,12 +1387,12 @@
    {
     "q": "What is the capital of South Carolina?",
     "options": [
-     "Charleston",
-     "Columbia",
      "Greenville",
-     "Myrtle Beach"
+     "Charleston",
+     "Myrtle Beach",
+     "Columbia"
     ],
-    "answer": 1,
+    "answer": 3,
     "fact": "Columbia was founded in 1786 to be the state capital.",
     "sayAnswer": "Columbia! Columbia was founded in 1786 to be the state capital.",
     "src": [
@@ -1409,12 +1409,12 @@
    {
     "q": "What is South Carolina's nickname?",
     "options": [
-     "The Palmetto State",
-     "The Peach State",
+     "The Pelican State",
      "The Magnolia State",
-     "The Pelican State"
+     "The Palmetto State",
+     "The Peach State"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The palmetto tree appears on the state flag.",
     "sayAnswer": "The Palmetto State! The palmetto tree appears on the state flag.",
     "src": [
@@ -1429,12 +1429,12 @@
    {
     "q": "South Carolina grows more of which fruit than Georgia?",
     "options": [
-     "Peaches",
-     "Apples",
      "Oranges",
-     "Cherries"
+     "Apples",
+     "Cherries",
+     "Peaches"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Only California grows more peaches than South Carolina.",
     "sayAnswer": "Peaches! Only California grows more peaches than South Carolina.",
     "src": [
@@ -1449,12 +1449,12 @@
    {
     "q": "Which South Carolina beach resort is known as the Grand Strand?",
     "options": [
+     "Daytona Beach",
      "Myrtle Beach",
-     "Hilton Head",
      "Folly Beach",
-     "Daytona Beach"
+     "Hilton Head"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The Grand Strand is about 60 miles of sandy coast.",
     "sayAnswer": "Myrtle Beach! The Grand Strand is about 60 miles of sandy coast.",
     "src": [
@@ -1470,9 +1470,9 @@
     "q": "Which 1920s dance craze is named after a South Carolina city?",
     "options": [
      "The Charleston",
-     "The Tango",
      "The Twist",
-     "The Foxtrot"
+     "The Foxtrot",
+     "The Tango"
     ],
     "answer": 0,
     "fact": "Charleston, founded in 1670, is the state's oldest city.",
@@ -1501,12 +1501,12 @@
    {
     "q": "What is the capital of Alabama?",
     "options": [
-     "Birmingham",
      "Montgomery",
+     "Huntsville",
      "Mobile",
-     "Huntsville"
+     "Birmingham"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Montgomery has been the capital since 1846.",
     "sayAnswer": "Montgomery! Montgomery has been the capital since 1846.",
     "src": [
@@ -1523,12 +1523,12 @@
    {
     "q": "Which Alabama city is called the Rocket City?",
     "options": [
-     "Huntsville",
      "Mobile",
      "Tuscaloosa",
+     "Huntsville",
      "Auburn"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The Saturn V Moon rocket was developed in Huntsville.",
     "sayAnswer": "Huntsville! The Saturn V Moon rocket was developed in Huntsville.",
     "src": [
@@ -1543,12 +1543,12 @@
    {
     "q": "Which is Alabama's only seaport, on the Gulf coast?",
     "options": [
-     "Mobile",
-     "Montgomery",
      "Birmingham",
-     "Dothan"
+     "Montgomery",
+     "Dothan",
+     "Mobile"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Mobile claims America's first Mardi Gras, in 1703.",
     "sayAnswer": "Mobile! Mobile claims America's first Mardi Grah, in 1703.",
     "src": [
@@ -1563,12 +1563,12 @@
    {
     "q": "What is Alabama's nickname?",
     "options": [
-     "The Yellowhammer State",
-     "The Magnolia State",
      "The Pelican State",
-     "The Palmetto State"
+     "The Palmetto State",
+     "The Yellowhammer State",
+     "The Magnolia State"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The yellowhammer, a woodpecker, is also the state bird.",
     "sayAnswer": "The Yellowhammer State! The yellowhammer, a woodpecker, is also the state bird.",
     "src": [
@@ -1615,10 +1615,10 @@
    {
     "q": "What is the capital of Louisiana?",
     "options": [
-     "New Orleans",
+     "Shreveport",
      "Baton Rouge",
      "Lafayette",
-     "Shreveport"
+     "New Orleans"
     ],
     "answer": 1,
     "fact": "Baton Rouge means Red Stick in French.",
@@ -1637,12 +1637,12 @@
    {
     "q": "Which festival fills New Orleans with parades every year?",
     "options": [
-     "Mardi Gras",
-     "Oktoberfest",
      "Carnival of Venice",
-     "Burning Man"
+     "Burning Man",
+     "Oktoberfest",
+     "Mardi Gras"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Mardi Gras means Fat Tuesday in French.",
     "sayAnswer": "Mardi Grah! Mardi Grah means Fat Tuesday in French.",
     "src": [
@@ -1657,12 +1657,12 @@
    {
     "q": "Which music style was born in New Orleans?",
     "options": [
+     "Hip hop",
      "Jazz",
-     "Country",
      "Grunge",
-     "Hip hop"
+     "Country"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Louis Armstrong was born in New Orleans in 1901.",
     "sayAnswer": "Jazz! Louis Armstrong was born in New Orleans in 1901.",
     "src": [
@@ -1679,8 +1679,8 @@
     "options": [
      "France",
      "Spain",
-     "Britain",
-     "Mexico"
+     "Mexico",
+     "Britain"
     ],
     "answer": 0,
     "fact": "The Louisiana Purchase doubled the size of the United States.",
@@ -1698,12 +1698,12 @@
    {
     "q": "Instead of counties, Louisiana is divided into what?",
     "options": [
-     "Parishes",
-     "Boroughs",
      "Cantons",
-     "Districts"
+     "Districts",
+     "Boroughs",
+     "Parishes"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Louisiana has 64 parishes, a legacy of its French and Spanish past.",
     "sayAnswer": "Parishes! Louisiana has 64 parishes, a legacy of its French and Spanish past.",
     "src": [
@@ -1731,9 +1731,9 @@
     "q": "What is the capital of Kentucky?",
     "options": [
      "Louisville",
-     "Lexington",
+     "Bowling Green",
      "Frankfort",
-     "Bowling Green"
+     "Lexington"
     ],
     "answer": 2,
     "fact": "Frankfort is one of the smallest state capitals in the USA.",
@@ -1752,12 +1752,12 @@
    {
     "q": "Which famous horse race is run in Louisville every May?",
     "options": [
-     "Kentucky Derby",
+     "Grand National",
      "Preakness Stakes",
      "Belmont Stakes",
-     "Grand National"
+     "Kentucky Derby"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The Kentucky Derby has been run every year since 1875.",
     "sayAnswer": "Kentucky Derby! The Kentucky Derby has been run every year since 1875.",
     "src": [
@@ -1772,12 +1772,12 @@
    {
     "q": "What is Kentucky's nickname?",
     "options": [
+     "The Mountain State",
      "The Bluegrass State",
-     "The Volunteer State",
      "The Hoosier State",
-     "The Mountain State"
+     "The Volunteer State"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Bluegrass is the lush grass that feeds its famous horses.",
     "sayAnswer": "The Bluegrass State! Bluegrass is the lush grass that feeds its famous horses.",
     "src": [
@@ -1792,12 +1792,12 @@
    {
     "q": "Which fried chicken chain started in Kentucky?",
     "options": [
-     "KFC",
-     "Popeyes",
      "Chick-fil-A",
+     "Popeyes",
+     "KFC",
      "Wendy's"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Colonel Sanders first served his chicken in Corbin, Kentucky.",
     "sayAnswer": "KFC! Colonel Sanders first served his chicken in Corbin, Kentucky.",
     "src": [
@@ -1813,9 +1813,9 @@
     "q": "What is the name of the world's longest known cave system, in Kentucky?",
     "options": [
      "Mammoth Cave",
-     "Carlsbad Caverns",
+     "Luray Caverns",
      "Wind Cave",
-     "Luray Caverns"
+     "Carlsbad Caverns"
     ],
     "answer": 0,
     "fact": "More than 420 miles of Mammoth Cave have been mapped.",
@@ -1845,11 +1845,11 @@
     "q": "What is the capital of Oregon?",
     "options": [
      "Portland",
+     "Bend",
      "Eugene",
-     "Salem",
-     "Bend"
+     "Salem"
     ],
-    "answer": 2,
+    "answer": 3,
     "fact": "Salem lies in the Willamette Valley, south of Portland.",
     "sayAnswer": "Salem! Salem lies in the Willamette Valley, south of Portland.",
     "src": [
@@ -1866,12 +1866,12 @@
    {
     "q": "Which is the largest city in Oregon?",
     "options": [
+     "Medford",
      "Portland",
-     "Salem",
      "Eugene",
-     "Medford"
+     "Salem"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Portland is nicknamed the City of Roses.",
     "sayAnswer": "Portland! Portland is nicknamed the City of Roses.",
     "src": [
@@ -1888,8 +1888,8 @@
     "options": [
      "Crater Lake",
      "Lake Tahoe",
-     "Lake Chelan",
-     "Lake Superior"
+     "Lake Superior",
+     "Lake Chelan"
     ],
     "answer": 0,
     "fact": "Crater Lake is 1,949 feet (594 m) deep and fills an old volcano.",
@@ -1907,12 +1907,12 @@
    {
     "q": "Which river forms most of Oregon's border with Washington?",
     "options": [
-     "Columbia River",
-     "Snake River",
      "Willamette River",
+     "Snake River",
+     "Columbia River",
      "Klamath River"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "No North American river carries more water into the Pacific.",
     "sayAnswer": "Columbia River! No North American river carries more water into the Pacific.",
     "src": [
@@ -1927,12 +1927,12 @@
    {
     "q": "What is Oregon's nickname?",
     "options": [
-     "The Beaver State",
      "The Badger State",
      "The Evergreen State",
-     "The Golden State"
+     "The Golden State",
+     "The Beaver State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "A beaver is on the back of Oregon's flag, the only two-sided state flag.",
     "sayAnswer": "The Beaver State! A beaver is on the back of Oregon's flag, the only two-sided state flag.",
     "src": [
@@ -1959,12 +1959,12 @@
    {
     "q": "What is the capital of Oklahoma?",
     "options": [
-     "Tulsa",
      "Oklahoma City",
-     "Norman",
-     "Stillwater"
+     "Tulsa",
+     "Stillwater",
+     "Norman"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Oklahoma City is both the capital and the largest city.",
     "sayAnswer": "Oklahoma City! Oklahoma City is both the capital and the largest city.",
     "src": [
@@ -1981,12 +1981,12 @@
    {
     "q": "What is Oklahoma's nickname?",
     "options": [
-     "The Sooner State",
+     "The Cowboy State",
      "The Lone Star State",
      "The Sunflower State",
-     "The Cowboy State"
+     "The Sooner State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Sooners were settlers who claimed land before the 1889 start signal.",
     "sayAnswer": "The Sooner State! Sooners were settlers who claimed land before the 1889 start signal.",
     "src": [
@@ -2001,12 +2001,12 @@
    {
     "q": "What is the narrow strip of western Oklahoma called?",
     "options": [
+     "The Handle",
      "The Panhandle",
      "The Strip",
-     "The Handle",
      "The Corridor"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The Panhandle is 166 miles long and only 34 miles wide.",
     "sayAnswer": "The Panhandle! The Panhandle is 166 miles long and only 34 miles wide.",
     "src": [
@@ -2021,12 +2021,12 @@
    {
     "q": "Which famous road crosses Oklahoma between Chicago and Los Angeles?",
     "options": [
-     "Route 66",
-     "Highway 1",
      "Route 1",
-     "Lincoln Highway"
+     "Lincoln Highway",
+     "Highway 1",
+     "Route 66"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Oklahoma has about 400 miles of the original Route 66.",
     "sayAnswer": "Route 66! Oklahoma has about 400 miles of the original Route 66.",
     "src": [
@@ -2095,12 +2095,12 @@
    {
     "q": "Which famous university is in New Haven, Connecticut?",
     "options": [
-     "Yale",
      "Harvard",
      "Brown",
-     "Princeton"
+     "Princeton",
+     "Yale"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Yale was founded in 1701.",
     "sayAnswer": "Yale! Yale was founded in 1701.",
     "src": [
@@ -2115,12 +2115,12 @@
    {
     "q": "What is Connecticut's nickname?",
     "options": [
-     "The Constitution State",
      "The Bay State",
      "The Granite State",
+     "The Constitution State",
      "The Garden State"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Its Fundamental Orders of 1639 are called the first written constitution.",
     "sayAnswer": "The Constitution State! Its Fundamental Orders of 1639 are called the first written constitution.",
     "src": [
@@ -2135,12 +2135,12 @@
    {
     "q": "Which dictionary maker was born in Connecticut in 1758?",
     "options": [
-     "Noah Webster",
-     "Samuel Johnson",
+     "Mark Twain",
      "Peter Roget",
-     "Mark Twain"
+     "Samuel Johnson",
+     "Noah Webster"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Noah Webster published his first American dictionary in 1806.",
     "sayAnswer": "Noah Webster! Noah Webster published his first American dictionary in 1806.",
     "src": [
@@ -2155,12 +2155,12 @@
    {
     "q": "What was the first nuclear-powered submarine, built in Groton?",
     "options": [
-     "USS Nautilus",
      "USS Enterprise",
-     "USS Arizona",
-     "USS Constitution"
+     "USS Constitution",
+     "USS Nautilus",
+     "USS Arizona"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "USS Nautilus was launched in 1954 and is now a museum in Groton.",
     "sayAnswer": "USS Nautilus! USS Nautilus was launched in 1954 and is now a museum in Grotton.",
     "src": [
@@ -2188,12 +2188,12 @@
    {
     "q": "What is the capital of Utah?",
     "options": [
-     "Salt Lake City",
-     "Provo",
      "Ogden",
-     "Moab"
+     "Salt Lake City",
+     "Moab",
+     "Provo"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Salt Lake City was founded by Mormon pioneers in 1847.",
     "sayAnswer": "Salt Lake City! Salt Lake City was founded by Mormon pioneers in 1847.",
     "src": [
@@ -2212,8 +2212,8 @@
     "options": [
      "It is very salty",
      "It is very warm",
-     "It is very shallow",
-     "It has strong currents"
+     "It has strong currents",
+     "It is very shallow"
     ],
     "answer": 0,
     "fact": "The lake is several times saltier than the ocean.",
@@ -2250,12 +2250,12 @@
    {
     "q": "Which Utah park is famous for more than 2,000 natural stone arches?",
     "options": [
-     "Arches",
      "Zion",
      "Bryce Canyon",
+     "Arches",
      "Capitol Reef"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Delicate Arch even appears on Utah license plates.",
     "sayAnswer": "Arches! Delicate Arch even appears on Utah license plates.",
     "src": [
@@ -2272,9 +2272,9 @@
     "q": "The first railroad across the USA was finished in Utah with a spike of what?",
     "options": [
      "Gold",
-     "Silver",
+     "Copper",
      "Iron",
-     "Copper"
+     "Silver"
     ],
     "answer": 0,
     "fact": "The golden spike was driven at Promontory Summit in 1869.",
@@ -2304,12 +2304,12 @@
    {
     "q": "What is the capital of Iowa?",
     "options": [
-     "Des Moines",
-     "Cedar Rapids",
      "Davenport",
-     "Iowa City"
+     "Iowa City",
+     "Cedar Rapids",
+     "Des Moines"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Des Moines takes its name from the Des Moines River.",
     "sayAnswer": "Des Moines! Des Moines takes its name from the Des Moines River.",
     "src": [
@@ -2326,12 +2326,12 @@
    {
     "q": "Iowa is the top US producer of which crop?",
     "options": [
-     "Corn",
      "Rice",
-     "Cotton",
-     "Oranges"
+     "Oranges",
+     "Corn",
+     "Cotton"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Iowa also raises more pigs than any other state.",
     "sayAnswer": "Corn! Iowa also raises more pigs than any other state.",
     "src": [
@@ -2367,12 +2367,12 @@
    {
     "q": "Which two great rivers form Iowa's east and west borders?",
     "options": [
-     "Mississippi & Missouri",
      "Ohio & Mississippi",
-     "Missouri & Platte",
-     "Red & Mississippi"
+     "Red & Mississippi",
+     "Mississippi & Missouri",
+     "Missouri & Platte"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The Mississippi is on the east and the Missouri on the west.",
     "sayAnswer": "Mississippi and Missouri! The Mississippi is on the east and the Missouri on the west.",
     "src": [
@@ -2387,12 +2387,12 @@
    {
     "q": "Which baseball film was shot in a cornfield in Dyersville, Iowa?",
     "options": [
-     "Field of Dreams",
-     "The Natural",
+     "Major League",
      "Bull Durham",
-     "Major League"
+     "The Natural",
+     "Field of Dreams"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The baseball field built for the 1989 film is still there to visit.",
     "sayAnswer": "Field of Dreams! The baseball field built for the 1989 film is still there to visit.",
     "src": [
@@ -2419,12 +2419,12 @@
    {
     "q": "What is the capital of Nevada?",
     "options": [
-     "Las Vegas",
-     "Reno",
      "Carson City",
+     "Reno",
+     "Las Vegas",
      "Henderson"
     ],
-    "answer": 2,
+    "answer": 0,
     "fact": "Carson City is named after the frontiersman Kit Carson.",
     "sayAnswer": "Carson City! Carson City is named after the frontiersman Kit Carson.",
     "src": [
@@ -2441,12 +2441,12 @@
    {
     "q": "Which is the largest city in Nevada?",
     "options": [
+     "Sparks",
      "Las Vegas",
-     "Reno",
      "Carson City",
-     "Sparks"
+     "Reno"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Las Vegas means The Meadows in Spanish.",
     "sayAnswer": "Las Vegas! Las Vegas means The Meadows in Spanish.",
     "src": [
@@ -2461,12 +2461,12 @@
    {
     "q": "Which giant dam holds back the Colorado River on Nevada's border?",
     "options": [
-     "Hoover Dam",
+     "Oroville Dam",
      "Glen Canyon Dam",
      "Grand Coulee Dam",
-     "Oroville Dam"
+     "Hoover Dam"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Hoover Dam, built in the 1930s, created Lake Mead.",
     "sayAnswer": "Hoover Dam! Hoover Dam, built in the 1930s, created Lake Mead.",
     "src": [
@@ -2501,12 +2501,12 @@
    {
     "q": "Nevada is the driest state. What does its Spanish name mean?",
     "options": [
-     "Snow-covered",
-     "Sandy",
      "Thirsty",
-     "Golden"
+     "Snow-covered",
+     "Golden",
+     "Sandy"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "It is named after the snowy Sierra Nevada mountains.",
     "sayAnswer": "Snow-covered! It is named after the snowy Sierra Nevada mountains.",
     "src": [
@@ -2533,12 +2533,12 @@
    {
     "q": "What is the capital of Arkansas?",
     "options": [
-     "Little Rock",
-     "Fayetteville",
      "Fort Smith",
-     "Hot Springs"
+     "Little Rock",
+     "Hot Springs",
+     "Fayetteville"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Little Rock is named after a small rock outcrop on the Arkansas River.",
     "sayAnswer": "Little Rock! Little Rock is named after a small rock outcrop on the Arkansas River.",
     "src": [
@@ -2555,12 +2555,12 @@
    {
     "q": "What is Arkansas's nickname?",
     "options": [
-     "The Natural State",
      "The Sunshine State",
      "The Treasure State",
-     "The Prairie State"
+     "The Prairie State",
+     "The Natural State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "It celebrates the state's mountains, forests, rivers and hot springs.",
     "sayAnswer": "The Natural State! It celebrates the state's mountains, forests, rivers and hot springs.",
     "src": [
@@ -2575,12 +2575,12 @@
    {
     "q": "Which retail giant was founded in Arkansas in 1962?",
     "options": [
+     "Kmart",
      "Walmart",
      "Target",
-     "Costco",
-     "Kmart"
+     "Costco"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Sam Walton opened the first Walmart in Rogers, Arkansas.",
     "sayAnswer": "Walmart! Sam Walton opened the first Walmart in Rogers, Arkansas.",
     "src": [
@@ -2596,9 +2596,9 @@
     "q": "Which mountains cover northern Arkansas?",
     "options": [
      "The Ozarks",
+     "The Catskills",
      "The Rockies",
-     "The Smokies",
-     "The Catskills"
+     "The Smokies"
     ],
     "answer": 0,
     "fact": "The Ozarks stretch across Arkansas, Missouri and Oklahoma.",
@@ -2615,12 +2615,12 @@
    {
     "q": "At one Arkansas state park, visitors can dig for and keep what?",
     "options": [
-     "Diamonds",
-     "Gold",
+     "Fossils",
      "Emeralds",
-     "Fossils"
+     "Gold",
+     "Diamonds"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Crater of Diamonds is the only public diamond mine in the world.",
     "sayAnswer": "Diamonds! Crater of Diamonds is the only public diamond mine in the world.",
     "src": [
@@ -2648,11 +2648,11 @@
     "q": "What is the capital of Kansas?",
     "options": [
      "Wichita",
-     "Topeka",
      "Kansas City",
+     "Topeka",
      "Lawrence"
     ],
-    "answer": 1,
+    "answer": 2,
     "fact": "Topeka has been the capital since Kansas became a state in 1861.",
     "sayAnswer": "Topeka! Topeka has been the capital since Kansas became a state in 1861.",
     "src": [
@@ -2670,9 +2670,9 @@
     "q": "Which film begins with a tornado on a Kansas farm?",
     "options": [
      "The Wizard of Oz",
+     "Field of Dreams",
      "Twister",
-     "Gone with the Wind",
-     "Field of Dreams"
+     "Gone with the Wind"
     ],
     "answer": 0,
     "fact": "Dorothy says: Toto, I've a feeling we're not in Kansas anymore.",
@@ -2689,12 +2689,12 @@
    {
     "q": "What is Kansas's nickname?",
     "options": [
-     "The Sunflower State",
-     "The Sooner State",
+     "The Prairie State",
      "The Cornhusker State",
-     "The Prairie State"
+     "The Sunflower State",
+     "The Sooner State"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Wild sunflowers grow all across the Kansas plains.",
     "sayAnswer": "The Sunflower State! Wild sunflowers grow all across the Kansas plains.",
     "src": [
@@ -2729,12 +2729,12 @@
    {
     "q": "The center of the lower 48 states is near which Kansas town?",
     "options": [
+     "Abilene",
      "Lebanon",
      "Dodge City",
-     "Salina",
-     "Abilene"
+     "Salina"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "A small stone monument near Lebanon marks the spot.",
     "sayAnswer": "Lebanon! A small stone monument near Lebanon marks the spot.",
     "src": [
@@ -2761,12 +2761,12 @@
    {
     "q": "What is the capital of Mississippi?",
     "options": [
-     "Jackson",
-     "Biloxi",
      "Gulfport",
-     "Tupelo"
+     "Tupelo",
+     "Biloxi",
+     "Jackson"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Jackson is named after President Andrew Jackson.",
     "sayAnswer": "Jackson! Jackson is named after President Andrew Jackson.",
     "src": [
@@ -2783,12 +2783,12 @@
    {
     "q": "What is Mississippi's nickname?",
     "options": [
-     "The Magnolia State",
      "The Pelican State",
-     "The Peach State",
-     "The Palmetto State"
+     "The Palmetto State",
+     "The Magnolia State",
+     "The Peach State"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The magnolia is both the state flower and the state tree.",
     "sayAnswer": "The Magnolia State! The magnolia is both the state flower and the state tree.",
     "src": [
@@ -2803,12 +2803,12 @@
    {
     "q": "Which music style was born in the Mississippi Delta?",
     "options": [
+     "Bluegrass",
      "The blues",
      "Jazz",
-     "Bluegrass",
      "Reggae"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "B.B. King and Muddy Waters both came from Mississippi.",
     "sayAnswer": "The blues! B.B. King and Muddy Waters both came from Mississippi.",
     "src": [
@@ -2824,9 +2824,9 @@
     "q": "Which king of rock and roll was born in Tupelo, Mississippi?",
     "options": [
      "Elvis Presley",
-     "Chuck Berry",
      "Buddy Holly",
-     "Little Richard"
+     "Little Richard",
+     "Chuck Berry"
     ],
     "answer": 0,
     "fact": "Elvis was born in a two-room house in Tupelo in 1935.",
@@ -2844,12 +2844,12 @@
    {
     "q": "Which toy got its name after a 1902 hunting trip in Mississippi?",
     "options": [
-     "Teddy bear",
      "Paddington",
      "Care Bear",
+     "Teddy bear",
      "Winnie-the-Pooh"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "President Teddy Roosevelt refused to shoot a captured bear.",
     "sayAnswer": "Teddy bear! President Teddy Roosevelt refused to shoot a captured bear.",
     "src": [
@@ -2876,12 +2876,12 @@
    {
     "q": "What is the capital of New Mexico?",
     "options": [
-     "Albuquerque",
      "Santa Fe",
+     "Roswell",
      "Las Cruces",
-     "Roswell"
+     "Albuquerque"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Founded in 1610, Santa Fe is the oldest state capital in the USA.",
     "sayAnswer": "Santa Fay! Founded in 1610, Santa Fay is the oldest state capital in the U.S.A.",
     "src": [
@@ -2898,12 +2898,12 @@
    {
     "q": "Which New Mexico town is famous for a 1947 UFO story?",
     "options": [
-     "Roswell",
-     "Taos",
      "Gallup",
-     "Carlsbad"
+     "Taos",
+     "Carlsbad",
+     "Roswell"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The town now has a UFO museum and alien street lamps.",
     "sayAnswer": "Roswell! The town now has a UFO museum and alien street lamps.",
     "src": [
@@ -2919,9 +2919,9 @@
     "q": "What fills the sky over Albuquerque every October?",
     "options": [
      "Hot-air balloons",
-     "Fireworks",
      "Kites",
-     "Northern lights"
+     "Northern lights",
+     "Fireworks"
     ],
     "answer": 0,
     "fact": "It is the largest hot-air balloon festival in the world.",
@@ -2959,12 +2959,12 @@
    {
     "q": "What makes the dunes of White Sands National Park white?",
     "options": [
-     "Gypsum",
+     "Quartz",
      "Salt",
      "Snow",
-     "Quartz"
+     "Gypsum"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "It is the largest gypsum dune field in the world.",
     "sayAnswer": "Gypsum! It is the largest gypsum dune field in the world.",
     "src": [
@@ -2991,12 +2991,12 @@
    {
     "q": "What is the capital of Nebraska?",
     "options": [
-     "Omaha",
-     "Lincoln",
+     "Kearney",
      "Grand Island",
-     "Kearney"
+     "Lincoln",
+     "Omaha"
     ],
-    "answer": 1,
+    "answer": 2,
     "fact": "Lincoln is named after President Abraham Lincoln.",
     "sayAnswer": "Lincoln! Lincoln is named after President Abraham Lincoln.",
     "src": [
@@ -3013,12 +3013,12 @@
    {
     "q": "What is Nebraska's nickname?",
     "options": [
+     "The Wheat State",
      "The Cornhusker State",
      "The Hawkeye State",
-     "The Sunflower State",
-     "The Wheat State"
+     "The Sunflower State"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "It comes from the old job of husking corn by hand.",
     "sayAnswer": "The Cornhusker State! It comes from the old job of husking corn by hand.",
     "src": [
@@ -3033,12 +3033,12 @@
    {
     "q": "Which famous investor is known as the Oracle of Omaha?",
     "options": [
-     "Warren Buffett",
-     "Bill Gates",
+     "Jeff Bezos",
      "Elon Musk",
-     "Jeff Bezos"
+     "Bill Gates",
+     "Warren Buffett"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Warren Buffett has lived in the same Omaha house since 1958.",
     "sayAnswer": "Warren Buffett! Warren Buffett has lived in the same Omaha house since 1958.",
     "src": [
@@ -3053,12 +3053,12 @@
    {
     "q": "Which rock tower guided pioneers along the Oregon Trail in Nebraska?",
     "options": [
-     "Chimney Rock",
      "Devils Tower",
-     "Shiprock",
-     "Castle Rock"
+     "Chimney Rock",
+     "Castle Rock",
+     "Shiprock"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Chimney Rock rises about 300 feet above the North Platte valley.",
     "sayAnswer": "Chimney Rock! Chimney Rock rises about 300 feet above the North Platte valley.",
     "src": [
@@ -3073,12 +3073,12 @@
    {
     "q": "Which tree-planting holiday began in Nebraska in 1872?",
     "options": [
-     "Arbor Day",
      "Earth Day",
-     "Labor Day",
-     "Groundhog Day"
+     "Groundhog Day",
+     "Arbor Day",
+     "Labor Day"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "About a million trees were planted on the first Arbor Day.",
     "sayAnswer": "Arbor Day! About a million trees were planted on the first Arbor Day.",
     "src": [
@@ -3105,12 +3105,12 @@
    {
     "q": "What is the capital of Idaho?",
     "options": [
-     "Boise",
+     "Coeur d'Alene",
      "Idaho Falls",
      "Pocatello",
-     "Coeur d'Alene"
+     "Boise"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Boise comes from the French word for wooded.",
     "sayAnswer": "Boise! Boise comes from the French word for wooded.",
     "src": [
@@ -3129,8 +3129,8 @@
     "options": [
      "Potatoes",
      "Carrots",
-     "Pumpkins",
-     "Onions"
+     "Onions",
+     "Pumpkins"
     ],
     "answer": 0,
     "fact": "Idaho grows about a third of all potatoes in the USA.",
@@ -3147,12 +3147,12 @@
    {
     "q": "What is Idaho's nickname?",
     "options": [
+     "The Silver State",
      "The Gem State",
-     "The Potato State",
      "The Treasure State",
-     "The Silver State"
+     "The Potato State"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Idaho produces more than 70 kinds of precious stones.",
     "sayAnswer": "The Gem State! Idaho produces more than 70 kinds of precious stones.",
     "src": [
@@ -3169,8 +3169,8 @@
     "options": [
      "Hells Canyon",
      "Grand Canyon",
-     "Black Canyon",
-     "Kings Canyon"
+     "Kings Canyon",
+     "Black Canyon"
     ],
     "answer": 0,
     "fact": "Hells Canyon on the Snake River is almost 8,000 feet deep.",
@@ -3187,12 +3187,12 @@
    {
     "q": "Which Idaho waterfall is taller than Niagara Falls?",
     "options": [
-     "Shoshone Falls",
-     "Multnomah Falls",
+     "Snoqualmie Falls",
      "Yosemite Falls",
-     "Snoqualmie Falls"
+     "Multnomah Falls",
+     "Shoshone Falls"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Shoshone Falls drops 212 feet on the Snake River.",
     "sayAnswer": "Sho-sho-nee Falls! Sho-sho-nee Falls drops 212 feet on the Snake River.",
     "src": [
@@ -3219,12 +3219,12 @@
    {
     "q": "What is the capital of West Virginia?",
     "options": [
-     "Charleston",
      "Huntington",
+     "Charleston",
      "Morgantown",
      "Wheeling"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Charleston stands where the Elk and Kanawha rivers meet.",
     "sayAnswer": "Charleston! Charleston stands where the Elk and Kuh-naw rivers meet.",
     "src": [
@@ -3241,12 +3241,12 @@
    {
     "q": "What is West Virginia's nickname?",
     "options": [
-     "The Mountain State",
+     "The Bluegrass State",
      "The Old Dominion",
      "The Coal State",
-     "The Bluegrass State"
+     "The Mountain State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "It lies entirely within the Appalachian Mountains.",
     "sayAnswer": "The Mountain State! It lies entirely within the Appalachian Mountains.",
     "src": [
@@ -3261,12 +3261,12 @@
    {
     "q": "West Virginia split from which state in 1863?",
     "options": [
-     "Virginia",
-     "Pennsylvania",
      "Kentucky",
+     "Pennsylvania",
+     "Virginia",
      "Maryland"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "It became the 35th state on June 20, 1863.",
     "sayAnswer": "Virginia! It became the 35th state on June 20, 1863.",
     "src": [
@@ -3281,12 +3281,12 @@
    {
     "q": "Which song calls West Virginia almost heaven?",
     "options": [
-     "Country Roads",
-     "Sweet Home Alabama",
      "Rocky Top",
-     "Wagon Wheel"
+     "Sweet Home Alabama",
+     "Wagon Wheel",
+     "Country Roads"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "John Denver's Take Me Home, Country Roads came out in 1971.",
     "sayAnswer": "Country Roads! John Denver's Take Me Home, Country Roads came out in 1971.",
     "src": [
@@ -3301,12 +3301,12 @@
    {
     "q": "Which West Virginia bridge hosts parachute jumps once a year?",
     "options": [
-     "New River Gorge Bridge",
-     "Golden Gate Bridge",
      "Royal Gorge Bridge",
+     "Golden Gate Bridge",
+     "New River Gorge Bridge",
      "Mackinac Bridge"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "On Bridge Day, jumpers leap 876 feet into the gorge.",
     "sayAnswer": "New River Gorge Bridge! On Bridge Day, jumpers leap 876 feet into the gorge.",
     "src": [
@@ -3333,12 +3333,12 @@
    {
     "q": "What is the capital of Hawaii?",
     "options": [
-     "Honolulu",
-     "Hilo",
+     "Lahaina",
      "Kailua",
-     "Lahaina"
+     "Hilo",
+     "Honolulu"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Honolulu is on the island of Oahu.",
     "sayAnswer": "Honolulu! Honolulu is on the island of Oahu.",
     "src": [
@@ -3355,12 +3355,12 @@
    {
     "q": "Which is the largest island in Hawaii?",
     "options": [
-     "Hawaii (Big Island)",
+     "Kauai",
      "Maui",
-     "Oahu",
-     "Kauai"
+     "Hawaii (Big Island)",
+     "Oahu"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "The Big Island is larger than all the other islands combined.",
     "sayAnswer": "Hawaii! The Big Island is larger than all the other islands combined.",
     "src": [
@@ -3375,12 +3375,12 @@
    {
     "q": "What does the Hawaiian word aloha mean?",
     "options": [
-     "Hello and goodbye",
      "Thank you",
+     "Hello and goodbye",
      "Welcome home",
      "Good luck"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Aloha also means love, peace and compassion.",
     "sayAnswer": "Hello and goodbye! Aloha also means love, peace and compassion.",
     "src": [
@@ -3415,12 +3415,12 @@
    {
     "q": "Measured from the sea floor, which Hawaiian peak is taller than Everest?",
     "options": [
-     "Mauna Kea",
-     "Diamond Head",
      "Haleakala",
+     "Diamond Head",
+     "Mauna Kea",
      "Kilauea"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Mauna Kea rises about 33,500 feet (10,210 m) from its base.",
     "sayAnswer": "Mowna Kay-uh! Mowna Kay-uh rises about 33500 feet from its base.",
     "src": [
@@ -3447,12 +3447,12 @@
    {
     "q": "What is the capital of New Hampshire?",
     "options": [
-     "Manchester",
      "Concord",
-     "Nashua",
-     "Portsmouth"
+     "Manchester",
+     "Portsmouth",
+     "Nashua"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Concord has been the capital since 1808.",
     "sayAnswer": "Concord! Concord has been the capital since 1808.",
     "src": [
@@ -3469,12 +3469,12 @@
    {
     "q": "What is New Hampshire's nickname?",
     "options": [
-     "The Granite State",
-     "The Bay State",
      "The Pine Tree State",
-     "The Garden State"
+     "The Granite State",
+     "The Garden State",
+     "The Bay State"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "It is named for its huge granite quarries.",
     "sayAnswer": "The Granite State! It is named for its huge granite quarries.",
     "src": [
@@ -3489,12 +3489,12 @@
    {
     "q": "Which is the highest peak in the northeastern United States?",
     "options": [
-     "Mount Washington",
      "Mount Marcy",
      "Mount Katahdin",
-     "Mount Mansfield"
+     "Mount Mansfield",
+     "Mount Washington"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Mount Washington is 6,288 feet (1,917 m) high.",
     "sayAnswer": "Mount Washington! Mount Washington is 6288 feet high.",
     "src": [
@@ -3509,12 +3509,12 @@
    {
     "q": "What weather record was set on Mount Washington in 1934?",
     "options": [
-     "A 231 mph wind gust",
-     "12 ft of snow in a day",
+     "A month of fog",
      "Minus 80 degrees",
-     "A month of fog"
+     "A 231 mph wind gust",
+     "12 ft of snow in a day"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "It was the world record for surface wind for more than 60 years.",
     "sayAnswer": "A 231 miles per hour wind gust! It was the world record for surface wind for more than 60 years.",
     "src": [
@@ -3530,9 +3530,9 @@
     "q": "What is New Hampshire's famous state motto?",
     "options": [
      "Live Free or Die",
-     "Don't Tread on Me",
+     "Ever Upward",
      "In God We Trust",
-     "Ever Upward"
+     "Don't Tread on Me"
     ],
     "answer": 0,
     "fact": "The words come from General John Stark in 1809.",
@@ -3561,10 +3561,10 @@
    {
     "q": "What is the capital of Maine?",
     "options": [
-     "Portland",
+     "Bar Harbor",
      "Augusta",
-     "Bangor",
-     "Bar Harbor"
+     "Portland",
+     "Bangor"
     ],
     "answer": 1,
     "fact": "Augusta is on the Kennebec River.",
@@ -3583,12 +3583,12 @@
    {
     "q": "Maine is famous for which seafood?",
     "options": [
-     "Lobster",
+     "Tuna",
      "Blue crab",
      "Oysters",
-     "Tuna"
+     "Lobster"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Maine lands most of the lobster caught in the United States.",
     "sayAnswer": "Lobster! Maine lands most of the lobster caught in the United States.",
     "src": [
@@ -3623,12 +3623,12 @@
    {
     "q": "Which national park is on the coast of Maine?",
     "options": [
-     "Acadia",
+     "Everglades",
      "Shenandoah",
      "Olympic",
-     "Everglades"
+     "Acadia"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Acadia's Cadillac Mountain is one of the first US spots to see sunrise.",
     "sayAnswer": "Acadia! Acadia's Cadillac Mountain is one of the first U.S. spots to see sunrise.",
     "src": [
@@ -3643,12 +3643,12 @@
    {
     "q": "Maine grows almost all of America's wild what?",
     "options": [
-     "Blueberries",
      "Strawberries",
-     "Cranberries",
-     "Mushrooms"
+     "Blueberries",
+     "Mushrooms",
+     "Cranberries"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Maine produces nearly all the wild blueberries in the USA.",
     "sayAnswer": "Blueberries! Maine produces nearly all the wild blueberries in the U.S.A.",
     "src": [
@@ -3675,12 +3675,12 @@
    {
     "q": "What is the capital of Montana?",
     "options": [
-     "Billings",
-     "Helena",
      "Missoula",
-     "Bozeman"
+     "Billings",
+     "Bozeman",
+     "Helena"
     ],
-    "answer": 1,
+    "answer": 3,
     "fact": "Helena began as a gold rush camp in 1864.",
     "sayAnswer": "Hellena! Hellena began as a gold rush camp in 1864.",
     "src": [
@@ -3697,12 +3697,12 @@
    {
     "q": "What is Montana's nickname?",
     "options": [
-     "Big Sky Country",
-     "Land of Enchantment",
      "The Last Frontier",
-     "The Great Plains"
+     "The Great Plains",
+     "Big Sky Country",
+     "Land of Enchantment"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Montana is the fourth largest state but has just over a million people.",
     "sayAnswer": "Big Sky Country! Montana is the fourth largest state but has just over a million people.",
     "src": [
@@ -3717,12 +3717,12 @@
    {
     "q": "Which Montana national park is called the Crown of the Continent?",
     "options": [
-     "Glacier",
      "Yellowstone",
+     "Badlands",
      "Grand Teton",
-     "Badlands"
+     "Glacier"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Glacier National Park borders Canada's Waterton Lakes park.",
     "sayAnswer": "Glacier! Glacier National Park borders Canada's Waterton Lakes park.",
     "src": [
@@ -3737,12 +3737,12 @@
    {
     "q": "Montana comes from a Spanish word. What does it mean?",
     "options": [
-     "Mountain",
      "Meadow",
+     "Mountain",
      "Snow",
      "Buffalo"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The Rocky Mountains fill the western third of the state.",
     "sayAnswer": "Mountain! The Rocky Mountains fill the western third of the state.",
     "src": [
@@ -3789,12 +3789,12 @@
    {
     "q": "What is the capital of Rhode Island?",
     "options": [
-     "Providence",
+     "Cranston",
      "Newport",
-     "Warwick",
-     "Cranston"
+     "Providence",
+     "Warwick"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Providence was founded by Roger Williams in 1636.",
     "sayAnswer": "Providence! Providence was founded by Roger Williams in 1636.",
     "src": [
@@ -3811,12 +3811,12 @@
    {
     "q": "Rhode Island holds which US record?",
     "options": [
+     "Wettest state",
      "Smallest state",
-     "Oldest state",
      "Flattest state",
-     "Wettest state"
+     "Oldest state"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "It is only about 48 miles long and 37 miles wide.",
     "sayAnswer": "Smallest state! It is only about 48 miles long and 37 miles wide.",
     "src": [
@@ -3832,12 +3832,12 @@
    {
     "q": "What is Rhode Island's nickname?",
     "options": [
-     "The Ocean State",
+     "The Island State",
      "The Bay State",
-     "The Garden State",
-     "The Island State"
+     "The Ocean State",
+     "The Garden State"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "It has about 400 miles of coastline, despite its tiny size.",
     "sayAnswer": "The Ocean State! It has about 400 miles of coastline, despite its tiny size.",
     "src": [
@@ -3852,12 +3852,12 @@
    {
     "q": "Which Rhode Island city is famous for its Gilded Age mansions?",
     "options": [
-     "Newport",
      "Providence",
+     "Newport",
      "Bristol",
      "Westerly"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The Breakers, the Vanderbilt summer home, has 70 rooms.",
     "sayAnswer": "Newport! The Breakers, the Vanderbilt summer home, has 70 rooms.",
     "src": [
@@ -3874,8 +3874,8 @@
     "options": [
      "The mainland",
      "A peninsula",
-     "A sandbar",
-     "Two islands"
+     "Two islands",
+     "A sandbar"
     ],
     "answer": 0,
     "fact": "The original Rhode Island is Aquidneck Island, home to Newport.",
@@ -3904,12 +3904,12 @@
    {
     "q": "What is the capital of Delaware?",
     "options": [
-     "Wilmington",
      "Dover",
      "Newark",
-     "Rehoboth Beach"
+     "Rehoboth Beach",
+     "Wilmington"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Dover has been the capital since 1777.",
     "sayAnswer": "Dover! Dover has been the capital since 1777.",
     "src": [
@@ -3926,12 +3926,12 @@
    {
     "q": "What is Delaware's nickname?",
     "options": [
+     "The Old Line State",
      "The First State",
      "The Last Frontier",
-     "The Old Line State",
      "The Small Wonder"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "On December 7, 1787, it was the first to ratify the Constitution.",
     "sayAnswer": "The First State! On December 7, 1787, it was the first to ratify the Constitution.",
     "src": [
@@ -3966,12 +3966,12 @@
    {
     "q": "Delaware is the second smallest state. Which one is smaller?",
     "options": [
-     "Rhode Island",
-     "Connecticut",
      "Hawaii",
-     "New Jersey"
+     "New Jersey",
+     "Connecticut",
+     "Rhode Island"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Delaware is about 96 miles long and at most 35 miles wide.",
     "sayAnswer": "Rhode Island! Delaware is about 96 miles long and at most 35 miles wide.",
     "src": [
@@ -3986,12 +3986,12 @@
    {
     "q": "Why are so many big US companies registered in Delaware?",
     "options": [
-     "Business-friendly laws",
      "Cheap land",
      "A big port",
+     "Business-friendly laws",
      "Its location"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "More than 60% of Fortune 500 companies are incorporated there.",
     "sayAnswer": "Business-friendly laws! More than 60 percent of Fortune 500 companies are incorporated there.",
     "src": [
@@ -4019,12 +4019,12 @@
    {
     "q": "What is the capital of South Dakota?",
     "options": [
-     "Sioux Falls",
-     "Rapid City",
      "Pierre",
-     "Deadwood"
+     "Sioux Falls",
+     "Deadwood",
+     "Rapid City"
     ],
-    "answer": 2,
+    "answer": 0,
     "fact": "Pierre is one of the smallest state capitals in the USA.",
     "sayAnswer": "Peer! Peer is one of the smallest state capitals in the U.S.A.",
     "src": [
@@ -4041,12 +4041,12 @@
    {
     "q": "Which monument shows four presidents carved in a mountain?",
     "options": [
-     "Mount Rushmore",
-     "Stone Mountain",
      "Crazy Horse",
-     "Devils Tower"
+     "Devils Tower",
+     "Mount Rushmore",
+     "Stone Mountain"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Each face on Mount Rushmore is about 60 feet tall.",
     "sayAnswer": "Mount Rushmore! Each face on Mount Rushmore is about 60 feet tall.",
     "src": [
@@ -4061,12 +4061,12 @@
    {
     "q": "Which of these presidents is NOT on Mount Rushmore?",
     "options": [
+     "Thomas Jefferson",
      "Franklin Roosevelt",
      "George Washington",
-     "Thomas Jefferson",
      "Abraham Lincoln"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "The fourth face is Theodore Roosevelt.",
     "sayAnswer": "Franklin Roosevelt! The fourth face is Theodore Roosevelt.",
     "src": [
@@ -4081,12 +4081,12 @@
    {
     "q": "Which South Dakota park is known for its striped rock spires?",
     "options": [
-     "Badlands",
-     "Arches",
      "Zion",
-     "Glacier"
+     "Arches",
+     "Glacier",
+     "Badlands"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "The Badlands hold some of the world's richest fossil beds.",
     "sayAnswer": "Badlands! The Badlands hold some of the world's richest fossil beds.",
     "src": [
@@ -4102,9 +4102,9 @@
     "q": "Which South Dakota mountains are named for their dark pine forests?",
     "options": [
      "Black Hills",
+     "White Mountains",
      "Blue Ridge",
-     "Green Mountains",
-     "White Mountains"
+     "Green Mountains"
     ],
     "answer": 0,
     "fact": "From a distance, the pine-covered hills look black.",
@@ -4133,12 +4133,12 @@
    {
     "q": "What is the capital of North Dakota?",
     "options": [
-     "Fargo",
      "Bismarck",
      "Grand Forks",
-     "Minot"
+     "Minot",
+     "Fargo"
     ],
-    "answer": 1,
+    "answer": 0,
     "fact": "Bismarck was named after the German chancellor to attract investors.",
     "sayAnswer": "Bismarck! Bismarck was named after the German chancellor to attract investors.",
     "src": [
@@ -4155,12 +4155,12 @@
    {
     "q": "Which is the largest city in North Dakota?",
     "options": [
-     "Fargo",
-     "Bismarck",
      "Minot",
-     "Williston"
+     "Williston",
+     "Fargo",
+     "Bismarck"
     ],
-    "answer": 0,
+    "answer": 2,
     "fact": "Fargo sits on the Red River, facing Minnesota.",
     "sayAnswer": "Fargo! Fargo sits on the Red River, facing Minnesota.",
     "src": [
@@ -4176,9 +4176,9 @@
     "q": "Which president has a national park named after him in North Dakota?",
     "options": [
      "Theodore Roosevelt",
-     "Abraham Lincoln",
+     "Thomas Jefferson",
      "Ulysses Grant",
-     "Thomas Jefferson"
+     "Abraham Lincoln"
     ],
     "answer": 0,
     "fact": "Roosevelt ranched in the North Dakota Badlands in the 1880s.",
@@ -4195,12 +4195,12 @@
    {
     "q": "North Dakota is the top US producer of which sweet food?",
     "options": [
-     "Honey",
+     "Peaches",
      "Maple syrup",
      "Sugar cane",
-     "Peaches"
+     "Honey"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Its bees make more honey than those of any other state.",
     "sayAnswer": "Honey! Its bees make more honey than those of any other state.",
     "src": [
@@ -4216,12 +4216,12 @@
    {
     "q": "A monument in Rugby, North Dakota, marks the center of what?",
     "options": [
+     "The Great Plains",
      "North America",
      "The United States",
-     "The Great Plains",
      "The 48 states"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Rugby claims to be the geographic center of North America.",
     "sayAnswer": "North America! Rugby claims to be the geographic center of North America.",
     "src": [
@@ -4248,12 +4248,12 @@
    {
     "q": "What is the capital of Alaska?",
     "options": [
-     "Anchorage",
+     "Sitka",
      "Fairbanks",
-     "Juneau",
-     "Sitka"
+     "Anchorage",
+     "Juneau"
     ],
-    "answer": 2,
+    "answer": 3,
     "fact": "Juneau cannot be reached by road, only by plane or boat.",
     "sayAnswer": "Juneau! Juneau cannot be reached by road, only by plane or boat.",
     "src": [
@@ -4270,12 +4270,12 @@
    {
     "q": "Which Alaskan peak is the highest mountain in North America?",
     "options": [
-     "Denali",
      "Mount Logan",
+     "Denali",
      "Mount Rainier",
      "Mount Whitney"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Denali is 20,310 feet (6,190 m) high.",
     "sayAnswer": "Denali! Denali is 20310 feet high.",
     "src": [
@@ -4291,8 +4291,8 @@
     "q": "From which country did the USA buy Alaska in 1867?",
     "options": [
      "Russia",
-     "Canada",
      "Britain",
+     "Canada",
      "Japan"
     ],
     "answer": 0,
@@ -4311,12 +4311,12 @@
    {
     "q": "How big is Alaska compared with Texas, the next largest state?",
     "options": [
-     "About the same",
-     "1.5 times bigger",
+     "Five times bigger",
      "Over twice as big",
-     "Five times bigger"
+     "1.5 times bigger",
+     "About the same"
     ],
-    "answer": 2,
+    "answer": 1,
     "fact": "Alaska is about 2.5 times the size of Texas.",
     "sayAnswer": "Over twice as big! Alaska is about 2.5 times the size of Texas.",
     "src": [
@@ -4363,12 +4363,12 @@
    {
     "q": "What is the capital of Vermont?",
     "options": [
+     "Rutland",
      "Burlington",
      "Montpelier",
-     "Rutland",
      "Stowe"
     ],
-    "answer": 1,
+    "answer": 2,
     "fact": "Montpelier is the smallest state capital, with about 8,000 people.",
     "sayAnswer": "Mont-peel-yer! Mont-peel-yer is the smallest state capital, with about 8000 people.",
     "src": [
@@ -4386,9 +4386,9 @@
     "q": "Vermont makes more of which sweet treat than any other state?",
     "options": [
      "Maple syrup",
-     "Honey",
+     "Fudge",
      "Chocolate",
-     "Fudge"
+     "Honey"
     ],
     "answer": 0,
     "fact": "Vermont makes about half of all US maple syrup.",
@@ -4405,12 +4405,12 @@
    {
     "q": "What is Vermont's nickname?",
     "options": [
-     "Green Mountain State",
-     "The Granite State",
      "The Pine Tree State",
-     "The Empire State"
+     "The Empire State",
+     "The Granite State",
+     "Green Mountain State"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Vermont comes from the French for green mountain.",
     "sayAnswer": "Green Mountain State! Vermont comes from the French for green mountain.",
     "src": [
@@ -4426,9 +4426,9 @@
     "q": "Which ice cream brand started in a Vermont gas station in 1978?",
     "options": [
      "Ben & Jerry's",
+     "Breyers",
      "Häagen-Dazs",
-     "Baskin-Robbins",
-     "Breyers"
+     "Baskin-Robbins"
     ],
     "answer": 0,
     "fact": "Ben and Jerry opened their first shop in Burlington.",
@@ -4445,12 +4445,12 @@
    {
     "q": "Which large lake forms much of Vermont's border with New York?",
     "options": [
+     "Lake Placid",
      "Lake Champlain",
      "Lake George",
-     "Lake Placid",
      "Lake Ontario"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Lake Champlain is about 120 miles long.",
     "sayAnswer": "Lake Sham-plain! Lake Sham-plain is about 120 miles long.",
     "src": [
@@ -4478,9 +4478,9 @@
     "q": "What is the capital of Wyoming?",
     "options": [
      "Cheyenne",
-     "Casper",
      "Jackson",
-     "Laramie"
+     "Laramie",
+     "Casper"
     ],
     "answer": 0,
     "fact": "Cheyenne is named after the Cheyenne people.",
@@ -4499,12 +4499,12 @@
    {
     "q": "Which was the world's first national park, mostly in Wyoming?",
     "options": [
+     "Grand Teton",
      "Yellowstone",
      "Yosemite",
-     "Grand Teton",
      "Glacier"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "Yellowstone was created in 1872.",
     "sayAnswer": "Yellowstone! Yellowstone was created in 1872.",
     "src": [
@@ -4521,8 +4521,8 @@
     "options": [
      "Old Faithful",
      "Steamboat",
-     "Castle",
-     "Grand"
+     "Grand",
+     "Castle"
     ],
     "answer": 0,
     "fact": "Old Faithful erupts about every 90 minutes.",
@@ -4539,12 +4539,12 @@
    {
     "q": "Wyoming holds which US population record?",
     "options": [
-     "Fewest people",
      "Youngest people",
      "Oldest people",
-     "Most people per mile"
+     "Most people per mile",
+     "Fewest people"
     ],
-    "answer": 0,
+    "answer": 3,
     "fact": "Fewer than 600,000 people live in the whole state.",
     "sayAnswer": "Fewest people! Fewer than 600000 people live in the whole state.",
     "src": [
@@ -4560,12 +4560,12 @@
    {
     "q": "Which Wyoming rock tower was America's first national monument?",
     "options": [
-     "Devils Tower",
      "Chimney Rock",
-     "Shiprock",
-     "Independence Rock"
+     "Devils Tower",
+     "Independence Rock",
+     "Shiprock"
     ],
-    "answer": 0,
+    "answer": 1,
     "fact": "President Theodore Roosevelt protected Devils Tower in 1906.",
     "sayAnswer": "Devils Tower! President Theodore Roosevelt protected Devils Tower in 1906.",
     "src": [

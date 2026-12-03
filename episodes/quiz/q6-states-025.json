@@ -40,10 +40,10 @@
   {
    "q": "What is the capital of Louisiana?",
    "options": [
-    "New Orleans",
+    "Shreveport",
     "Baton Rouge",
     "Lafayette",
-    "Shreveport"
+    "New Orleans"
    ],
    "answer": 1,
    "fact": "Baton Rouge means Red Stick in French.",
@@ -63,12 +63,12 @@
   {
    "q": "Which festival fills New Orleans with parades every year?",
    "options": [
-    "Mardi Gras",
-    "Oktoberfest",
     "Carnival of Venice",
-    "Burning Man"
+    "Burning Man",
+    "Oktoberfest",
+    "Mardi Gras"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Mardi Gras means Fat Tuesday in French.",
    "sayAnswer": "Mardi Grah! Mardi Grah means Fat Tuesday in French.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which music style was born in New Orleans?",
    "options": [
+    "Hip hop",
     "Jazz",
-    "Country",
     "Grunge",
-    "Hip hop"
+    "Country"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Louis Armstrong was born in New Orleans in 1901.",
    "sayAnswer": "Jazz! Louis Armstrong was born in New Orleans in 1901.",
    "src": [
@@ -107,8 +107,8 @@
    "options": [
     "France",
     "Spain",
-    "Britain",
-    "Mexico"
+    "Mexico",
+    "Britain"
    ],
    "answer": 0,
    "fact": "The Louisiana Purchase doubled the size of the United States.",
@@ -127,12 +127,12 @@
   {
    "q": "Instead of counties, Louisiana is divided into what?",
    "options": [
-    "Parishes",
-    "Boroughs",
     "Cantons",
-    "Districts"
+    "Districts",
+    "Boroughs",
+    "Parishes"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Louisiana has 64 parishes, a legacy of its French and Spanish past.",
    "sayAnswer": "Parishes! Louisiana has 64 parishes, a legacy of its French and Spanish past.",
    "src": [

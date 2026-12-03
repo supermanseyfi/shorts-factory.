@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Colorado?",
    "options": [
-    "Boulder",
-    "Denver",
     "Aspen",
-    "Colorado Springs"
+    "Colorado Springs",
+    "Boulder",
+    "Denver"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "Denver is the Mile High City, 5,280 feet above sea level.",
    "sayAnswer": "Denver! Denver is the Mile High City, 5280 feet above sea level.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which mountain range runs through Colorado?",
    "options": [
-    "Rocky Mountains",
-    "Appalachians",
     "Sierra Nevada",
+    "Appalachians",
+    "Rocky Mountains",
     "Cascades"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Colorado has more than 50 peaks above 14,000 feet.",
    "sayAnswer": "Rocky Mountains! Colorado has more than 50 peaks above 14000 feet.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which is the highest peak in the whole Rocky Mountains?",
    "options": [
-    "Pikes Peak",
-    "Mount Elbert",
+    "Mount Blue Sky",
     "Longs Peak",
-    "Mount Blue Sky"
+    "Pikes Peak",
+    "Mount Elbert"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "Mount Elbert is 14,440 feet (4,401 m) high.",
    "sayAnswer": "Mount Elbert! Mount Elbert is 14440 feet high.",
    "src": [

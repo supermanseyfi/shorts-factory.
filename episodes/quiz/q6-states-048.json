@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Alaska?",
    "options": [
-    "Anchorage",
+    "Sitka",
     "Fairbanks",
-    "Juneau",
-    "Sitka"
+    "Anchorage",
+    "Juneau"
    ],
-   "answer": 2,
+   "answer": 3,
    "fact": "Juneau cannot be reached by road, only by plane or boat.",
    "sayAnswer": "Juneau! Juneau cannot be reached by road, only by plane or boat.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which Alaskan peak is the highest mountain in North America?",
    "options": [
-    "Denali",
     "Mount Logan",
+    "Denali",
     "Mount Rainier",
     "Mount Whitney"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Denali is 20,310 feet (6,190 m) high.",
    "sayAnswer": "Denali! Denali is 20310 feet high.",
    "src": [
@@ -85,8 +85,8 @@
    "q": "From which country did the USA buy Alaska in 1867?",
    "options": [
     "Russia",
-    "Canada",
     "Britain",
+    "Canada",
     "Japan"
    ],
    "answer": 0,
@@ -106,12 +106,12 @@
   {
    "q": "How big is Alaska compared with Texas, the next largest state?",
    "options": [
-    "About the same",
-    "1.5 times bigger",
+    "Five times bigger",
     "Over twice as big",
-    "Five times bigger"
+    "1.5 times bigger",
+    "About the same"
    ],
-   "answer": 2,
+   "answer": 1,
    "fact": "Alaska is about 2.5 times the size of Texas.",
    "sayAnswer": "Over twice as big! Alaska is about 2.5 times the size of Texas.",
    "src": [

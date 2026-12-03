@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Nevada?",
    "options": [
-    "Las Vegas",
-    "Reno",
     "Carson City",
+    "Reno",
+    "Las Vegas",
     "Henderson"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "Carson City is named after the frontiersman Kit Carson.",
    "sayAnswer": "Carson City! Carson City is named after the frontiersman Kit Carson.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which is the largest city in Nevada?",
    "options": [
+    "Sparks",
     "Las Vegas",
-    "Reno",
     "Carson City",
-    "Sparks"
+    "Reno"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Las Vegas means The Meadows in Spanish.",
    "sayAnswer": "Las Vegas! Las Vegas means The Meadows in Spanish.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which giant dam holds back the Colorado River on Nevada's border?",
    "options": [
-    "Hoover Dam",
+    "Oroville Dam",
     "Glen Canyon Dam",
     "Grand Coulee Dam",
-    "Oroville Dam"
+    "Hoover Dam"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Hoover Dam, built in the 1930s, created Lake Mead.",
    "sayAnswer": "Hoover Dam! Hoover Dam, built in the 1930s, created Lake Mead.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Nevada is the driest state. What does its Spanish name mean?",
    "options": [
-    "Snow-covered",
-    "Sandy",
     "Thirsty",
-    "Golden"
+    "Snow-covered",
+    "Golden",
+    "Sandy"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "It is named after the snowy Sierra Nevada mountains.",
    "sayAnswer": "Snow-covered! It is named after the snowy Sierra Nevada mountains.",
    "src": [

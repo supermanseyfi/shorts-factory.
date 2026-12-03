@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Missouri?",
    "options": [
-    "St. Louis",
-    "Kansas City",
     "Jefferson City",
-    "Springfield"
+    "Kansas City",
+    "Springfield",
+    "St. Louis"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "Jefferson City is named after President Thomas Jefferson.",
    "sayAnswer": "Jefferson City! Jefferson City is named after President Thomas Jefferson.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which monument towers over St. Louis?",
    "options": [
+    "Liberty Bell",
     "Gateway Arch",
     "Space Needle",
-    "Liberty Bell",
     "Golden Gate"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "At 630 feet (192 m), it is the tallest arch in the world.",
    "sayAnswer": "Gateway Arch! At 630 feet, it is the tallest arch in the world.",
    "src": [
@@ -85,12 +85,12 @@
   {
    "q": "Which river joins the Mississippi just north of St. Louis?",
    "options": [
-    "Missouri River",
-    "Ohio River",
+    "Illinois River",
     "Arkansas River",
-    "Illinois River"
+    "Ohio River",
+    "Missouri River"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The Missouri is the longest river in the United States.",
    "sayAnswer": "Missouri River! The Missouri is the longest river in the United States.",
    "src": [
@@ -108,9 +108,9 @@
    "q": "Which author of Tom Sawyer grew up in Hannibal, Missouri?",
    "options": [
     "Mark Twain",
+    "John Steinbeck",
     "Ernest Hemingway",
-    "Jack London",
-    "John Steinbeck"
+    "Jack London"
    ],
    "answer": 0,
    "fact": "Mark Twain's real name was Samuel Clemens.",
@@ -128,12 +128,12 @@
   {
    "q": "What is Missouri's nickname?",
    "options": [
-    "The Show-Me State",
-    "The Gateway State",
     "The Hawkeye State",
-    "The Sooner State"
+    "The Gateway State",
+    "The Sooner State",
+    "The Show-Me State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "It stands for people who want proof, not just words.",
    "sayAnswer": "The Show-Me State! It stands for people who want proof, not just words.",
    "src": [

@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Utah?",
    "options": [
-    "Salt Lake City",
-    "Provo",
     "Ogden",
-    "Moab"
+    "Salt Lake City",
+    "Moab",
+    "Provo"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Salt Lake City was founded by Mormon pioneers in 1847.",
    "sayAnswer": "Salt Lake City! Salt Lake City was founded by Mormon pioneers in 1847.",
    "src": [
@@ -65,8 +65,8 @@
    "options": [
     "It is very salty",
     "It is very warm",
-    "It is very shallow",
-    "It has strong currents"
+    "It has strong currents",
+    "It is very shallow"
    ],
    "answer": 0,
    "fact": "The lake is several times saltier than the ocean.",
@@ -105,12 +105,12 @@
   {
    "q": "Which Utah park is famous for more than 2,000 natural stone arches?",
    "options": [
-    "Arches",
     "Zion",
     "Bryce Canyon",
+    "Arches",
     "Capitol Reef"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Delicate Arch even appears on Utah license plates.",
    "sayAnswer": "Arches! Delicate Arch even appears on Utah license plates.",
    "src": [
@@ -128,9 +128,9 @@
    "q": "The first railroad across the USA was finished in Utah with a spike of what?",
    "options": [
     "Gold",
-    "Silver",
+    "Copper",
     "Iron",
-    "Copper"
+    "Silver"
    ],
    "answer": 0,
    "fact": "The golden spike was driven at Promontory Summit in 1869.",

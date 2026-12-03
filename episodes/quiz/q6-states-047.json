@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of North Dakota?",
    "options": [
-    "Fargo",
     "Bismarck",
     "Grand Forks",
-    "Minot"
+    "Minot",
+    "Fargo"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Bismarck was named after the German chancellor to attract investors.",
    "sayAnswer": "Bismarck! Bismarck was named after the German chancellor to attract investors.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which is the largest city in North Dakota?",
    "options": [
-    "Fargo",
-    "Bismarck",
     "Minot",
-    "Williston"
+    "Williston",
+    "Fargo",
+    "Bismarck"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Fargo sits on the Red River, facing Minnesota.",
    "sayAnswer": "Fargo! Fargo sits on the Red River, facing Minnesota.",
    "src": [
@@ -85,9 +85,9 @@
    "q": "Which president has a national park named after him in North Dakota?",
    "options": [
     "Theodore Roosevelt",
-    "Abraham Lincoln",
+    "Thomas Jefferson",
     "Ulysses Grant",
-    "Thomas Jefferson"
+    "Abraham Lincoln"
    ],
    "answer": 0,
    "fact": "Roosevelt ranched in the North Dakota Badlands in the 1880s.",
@@ -105,12 +105,12 @@
   {
    "q": "North Dakota is the top US producer of which sweet food?",
    "options": [
-    "Honey",
+    "Peaches",
     "Maple syrup",
     "Sugar cane",
-    "Peaches"
+    "Honey"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Its bees make more honey than those of any other state.",
    "sayAnswer": "Honey! Its bees make more honey than those of any other state.",
    "src": [
@@ -127,12 +127,12 @@
   {
    "q": "A monument in Rugby, North Dakota, marks the center of what?",
    "options": [
+    "The Great Plains",
     "North America",
     "The United States",
-    "The Great Plains",
     "The 48 states"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Rugby claims to be the geographic center of North America.",
    "sayAnswer": "North America! Rugby claims to be the geographic center of North America.",
    "src": [

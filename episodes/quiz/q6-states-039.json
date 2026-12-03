@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of West Virginia?",
    "options": [
-    "Charleston",
     "Huntington",
+    "Charleston",
     "Morgantown",
     "Wheeling"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Charleston stands where the Elk and Kanawha rivers meet.",
    "sayAnswer": "Charleston! Charleston stands where the Elk and Kuh-naw rivers meet.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is West Virginia's nickname?",
    "options": [
-    "The Mountain State",
+    "The Bluegrass State",
     "The Old Dominion",
     "The Coal State",
-    "The Bluegrass State"
+    "The Mountain State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "It lies entirely within the Appalachian Mountains.",
    "sayAnswer": "The Mountain State! It lies entirely within the Appalachian Mountains.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "West Virginia split from which state in 1863?",
    "options": [
-    "Virginia",
-    "Pennsylvania",
     "Kentucky",
+    "Pennsylvania",
+    "Virginia",
     "Maryland"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "It became the 35th state on June 20, 1863.",
    "sayAnswer": "Virginia! It became the 35th state on June 20, 1863.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which song calls West Virginia almost heaven?",
    "options": [
-    "Country Roads",
-    "Sweet Home Alabama",
     "Rocky Top",
-    "Wagon Wheel"
+    "Sweet Home Alabama",
+    "Wagon Wheel",
+    "Country Roads"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "John Denver's Take Me Home, Country Roads came out in 1971.",
    "sayAnswer": "Country Roads! John Denver's Take Me Home, Country Roads came out in 1971.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Which West Virginia bridge hosts parachute jumps once a year?",
    "options": [
-    "New River Gorge Bridge",
-    "Golden Gate Bridge",
     "Royal Gorge Bridge",
+    "Golden Gate Bridge",
+    "New River Gorge Bridge",
     "Mackinac Bridge"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "On Bridge Day, jumpers leap 876 feet into the gorge.",
    "sayAnswer": "New River Gorge Bridge! On Bridge Day, jumpers leap 876 feet into the gorge.",
    "src": [

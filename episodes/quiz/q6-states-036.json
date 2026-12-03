@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of New Mexico?",
    "options": [
-    "Albuquerque",
     "Santa Fe",
+    "Roswell",
     "Las Cruces",
-    "Roswell"
+    "Albuquerque"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Founded in 1610, Santa Fe is the oldest state capital in the USA.",
    "sayAnswer": "Santa Fay! Founded in 1610, Santa Fay is the oldest state capital in the U.S.A.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which New Mexico town is famous for a 1947 UFO story?",
    "options": [
-    "Roswell",
-    "Taos",
     "Gallup",
-    "Carlsbad"
+    "Taos",
+    "Carlsbad",
+    "Roswell"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The town now has a UFO museum and alien street lamps.",
    "sayAnswer": "Roswell! The town now has a UFO museum and alien street lamps.",
    "src": [
@@ -85,9 +85,9 @@
    "q": "What fills the sky over Albuquerque every October?",
    "options": [
     "Hot-air balloons",
-    "Fireworks",
     "Kites",
-    "Northern lights"
+    "Northern lights",
+    "Fireworks"
    ],
    "answer": 0,
    "fact": "It is the largest hot-air balloon festival in the world.",
@@ -127,12 +127,12 @@
   {
    "q": "What makes the dunes of White Sands National Park white?",
    "options": [
-    "Gypsum",
+    "Quartz",
     "Salt",
     "Snow",
-    "Quartz"
+    "Gypsum"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "It is the largest gypsum dune field in the world.",
    "sayAnswer": "Gypsum! It is the largest gypsum dune field in the world.",
    "src": [

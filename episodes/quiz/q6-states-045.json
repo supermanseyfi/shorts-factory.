@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Delaware?",
    "options": [
-    "Wilmington",
     "Dover",
     "Newark",
-    "Rehoboth Beach"
+    "Rehoboth Beach",
+    "Wilmington"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Dover has been the capital since 1777.",
    "sayAnswer": "Dover! Dover has been the capital since 1777.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is Delaware's nickname?",
    "options": [
+    "The Old Line State",
     "The First State",
     "The Last Frontier",
-    "The Old Line State",
     "The Small Wonder"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "On December 7, 1787, it was the first to ratify the Constitution.",
    "sayAnswer": "The First State! On December 7, 1787, it was the first to ratify the Constitution.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Delaware is the second smallest state. Which one is smaller?",
    "options": [
-    "Rhode Island",
-    "Connecticut",
     "Hawaii",
-    "New Jersey"
+    "New Jersey",
+    "Connecticut",
+    "Rhode Island"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Delaware is about 96 miles long and at most 35 miles wide.",
    "sayAnswer": "Rhode Island! Delaware is about 96 miles long and at most 35 miles wide.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Why are so many big US companies registered in Delaware?",
    "options": [
-    "Business-friendly laws",
     "Cheap land",
     "A big port",
+    "Business-friendly laws",
     "Its location"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "More than 60% of Fortune 500 companies are incorporated there.",
    "sayAnswer": "Business-friendly laws! More than 60 percent of Fortune 500 companies are incorporated there.",
    "src": [

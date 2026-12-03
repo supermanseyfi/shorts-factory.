@@ -41,11 +41,11 @@
    "q": "What is the capital of Oregon?",
    "options": [
     "Portland",
+    "Bend",
     "Eugene",
-    "Salem",
-    "Bend"
+    "Salem"
    ],
-   "answer": 2,
+   "answer": 3,
    "fact": "Salem lies in the Willamette Valley, south of Portland.",
    "sayAnswer": "Salem! Salem lies in the Willamette Valley, south of Portland.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which is the largest city in Oregon?",
    "options": [
+    "Medford",
     "Portland",
-    "Salem",
     "Eugene",
-    "Medford"
+    "Salem"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Portland is nicknamed the City of Roses.",
    "sayAnswer": "Portland! Portland is nicknamed the City of Roses.",
    "src": [
@@ -86,8 +86,8 @@
    "options": [
     "Crater Lake",
     "Lake Tahoe",
-    "Lake Chelan",
-    "Lake Superior"
+    "Lake Superior",
+    "Lake Chelan"
    ],
    "answer": 0,
    "fact": "Crater Lake is 1,949 feet (594 m) deep and fills an old volcano.",
@@ -106,12 +106,12 @@
   {
    "q": "Which river forms most of Oregon's border with Washington?",
    "options": [
-    "Columbia River",
-    "Snake River",
     "Willamette River",
+    "Snake River",
+    "Columbia River",
     "Klamath River"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "No North American river carries more water into the Pacific.",
    "sayAnswer": "Columbia River! No North American river carries more water into the Pacific.",
    "src": [
@@ -127,12 +127,12 @@
   {
    "q": "What is Oregon's nickname?",
    "options": [
-    "The Beaver State",
     "The Badger State",
     "The Evergreen State",
-    "The Golden State"
+    "The Golden State",
+    "The Beaver State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "A beaver is on the back of Oregon's flag, the only two-sided state flag.",
    "sayAnswer": "The Beaver State! A beaver is on the back of Oregon's flag, the only two-sided state flag.",
    "src": [

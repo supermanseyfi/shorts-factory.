@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Washington State?",
    "options": [
-    "Seattle",
-    "Spokane",
     "Tacoma",
-    "Olympia"
+    "Olympia",
+    "Spokane",
+    "Seattle"
    ],
-   "answer": 3,
+   "answer": 1,
    "fact": "Olympia sits at the southern tip of Puget Sound.",
    "sayAnswer": "Olympia! Olympia sits at the southern tip of Puget Sound.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which tower has been the symbol of Seattle since 1962?",
    "options": [
-    "Space Needle",
     "CN Tower",
     "Gateway Arch",
+    "Space Needle",
     "Willis Tower"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The Space Needle was built for the 1962 World's Fair.",
    "sayAnswer": "Space Needle! The Space Needle was built for the 1962 World's Fair.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which is the highest mountain in Washington State?",
    "options": [
-    "Mount St. Helens",
     "Mount Baker",
-    "Mount Rainier",
-    "Mount Adams"
+    "Mount St. Helens",
+    "Mount Adams",
+    "Mount Rainier"
    ],
-   "answer": 2,
+   "answer": 3,
    "fact": "Mount Rainier is an active volcano 14,410 feet (4,392 m) high.",
    "sayAnswer": "Mount Rainier! Mount Rainier is an active volcano 14410 feet high.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which Washington volcano erupted violently in 1980?",
    "options": [
-    "Mount St. Helens",
+    "Glacier Peak",
     "Mount Rainier",
-    "Mount Baker",
-    "Glacier Peak"
+    "Mount St. Helens",
+    "Mount Baker"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The blast blew about 1,300 feet off the top of the mountain.",
    "sayAnswer": "Mount Saint Helens! The blast blew about 1300 feet off the top of the mountain.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Washington grows more of which fruit than any other state?",
    "options": [
-    "Oranges",
-    "Peaches",
     "Apples",
-    "Grapes"
+    "Grapes",
+    "Peaches",
+    "Oranges"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "Washington grows well over half of America's apples.",
    "sayAnswer": "Apples! Washington grows well over half of America's apples.",
    "src": [

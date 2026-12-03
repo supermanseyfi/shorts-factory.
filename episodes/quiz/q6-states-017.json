@@ -40,10 +40,10 @@
   {
    "q": "What is the capital of Indiana?",
    "options": [
-    "Fort Wayne",
+    "South Bend",
     "Indianapolis",
     "Evansville",
-    "South Bend"
+    "Fort Wayne"
    ],
    "answer": 1,
    "fact": "Indianapolis sits almost exactly in the center of the state.",
@@ -63,12 +63,12 @@
   {
    "q": "What are people from Indiana called?",
    "options": [
-    "Hoosiers",
     "Buckeyes",
     "Badgers",
-    "Sooners"
+    "Sooners",
+    "Hoosiers"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Nobody is sure where the word Hoosier comes from.",
    "sayAnswer": "Hoosiers! Nobody is sure where the word Hoosier comes from.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which famous car race is held in Indianapolis every May?",
    "options": [
-    "Indy 500",
     "Daytona 500",
-    "Le Mans",
-    "Monaco Grand Prix"
+    "Indy 500",
+    "Monaco Grand Prix",
+    "Le Mans"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The Indianapolis 500 was first run in 1911.",
    "sayAnswer": "Indy 500! The Indianapolis 500 was first run in 1911.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which Great Lake touches northern Indiana?",
    "options": [
-    "Lake Erie",
-    "Lake Michigan",
+    "Lake Superior",
     "Lake Huron",
-    "Lake Superior"
+    "Lake Michigan",
+    "Lake Erie"
    ],
-   "answer": 1,
+   "answer": 2,
    "fact": "Indiana Dunes National Park lines the Lake Michigan shore.",
    "sayAnswer": "Lake Michigan! Indiana Dunes National Park lines the Lake Michigan shore.",
    "src": [
@@ -127,8 +127,8 @@
    "q": "The Indy 500 track is nicknamed after what it was once paved with?",
    "options": [
     "Bricks",
-    "Cobblestones",
     "Wood",
+    "Cobblestones",
     "Gravel"
    ],
    "answer": 0,

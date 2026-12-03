@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Arizona?",
    "options": [
-    "Tucson",
     "Phoenix",
-    "Flagstaff",
-    "Mesa"
+    "Tucson",
+    "Mesa",
+    "Flagstaff"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Phoenix is the most populous state capital in the USA.",
    "sayAnswer": "Phoenix! Phoenix is the most populous state capital in the U.S.A.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which river carved the Grand Canyon?",
    "options": [
+    "Salt River",
     "Colorado River",
     "Gila River",
-    "Rio Grande",
-    "Salt River"
+    "Rio Grande"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The canyon is 277 miles long and about a mile deep.",
    "sayAnswer": "Colorado River! The canyon is 277 miles long and about a mile deep.",
    "src": [
@@ -86,8 +86,8 @@
    "options": [
     "Saguaro",
     "Prickly pear",
-    "Barrel cactus",
-    "Cholla"
+    "Cholla",
+    "Barrel cactus"
    ],
    "answer": 0,
    "fact": "A saguaro can live for more than 150 years.",
@@ -106,11 +106,11 @@
    "q": "Which of these states does NOT meet Arizona at the Four Corners?",
    "options": [
     "Utah",
-    "Colorado",
     "Nevada",
-    "New Mexico"
+    "New Mexico",
+    "Colorado"
    ],
-   "answer": 2,
+   "answer": 1,
    "fact": "Arizona, Utah, Colorado and New Mexico meet at a single point.",
    "sayAnswer": "Nevada! Arizona, Utah, Colorado and New Mexico meet at a single point.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "What is unusual about clocks in most of Arizona?",
    "options": [
-    "No daylight saving",
+    "A 25-hour day",
     "Two time zones",
-    "Half-hour offset",
-    "A 25-hour day"
+    "No daylight saving",
+    "Half-hour offset"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Most of Arizona has not changed its clocks since 1968.",
    "sayAnswer": "No daylight saving! Most of Arizona has not changed its clocks since 1968.",
    "src": [

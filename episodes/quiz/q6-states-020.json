@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Wisconsin?",
    "options": [
+    "Madison",
     "Milwaukee",
     "Green Bay",
-    "Madison",
     "Kenosha"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "Madison is built on a narrow strip of land between two lakes.",
    "sayAnswer": "Madison! Madison is built on a narrow strip of land between two lakes.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Wisconsin is famous for which food?",
    "options": [
+    "Potatoes",
     "Cheese",
-    "Peanuts",
     "Maple syrup",
-    "Potatoes"
+    "Peanuts"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Wisconsin makes about a quarter of all the cheese in the USA.",
    "sayAnswer": "Cheese! Wisconsin makes about a quarter of all the cheese in the U.S.A.",
    "src": [
@@ -86,8 +86,8 @@
    "options": [
     "The Badger State",
     "The Gopher State",
-    "The Beaver State",
-    "The Wolverine State"
+    "The Wolverine State",
+    "The Beaver State"
    ],
    "answer": 0,
    "fact": "Early lead miners lived in hillside dugouts, like badgers.",
@@ -105,12 +105,12 @@
   {
    "q": "Which NFL team is owned by its fans, not a billionaire?",
    "options": [
-    "Green Bay Packers",
     "Chicago Bears",
+    "Detroit Lions",
     "Dallas Cowboys",
-    "Detroit Lions"
+    "Green Bay Packers"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "The Packers have been a publicly owned team since 1923.",
    "sayAnswer": "Green Bay Packers! The Packers have been a publicly owned team since 1923.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Which two Great Lakes border Wisconsin?",
    "options": [
-    "Michigan and Superior",
-    "Michigan and Huron",
     "Superior and Huron",
+    "Michigan and Huron",
+    "Michigan and Superior",
     "Erie and Michigan"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Lake Michigan lies to the east and Lake Superior to the north.",
    "sayAnswer": "Michigan and Superior! Lake Michigan lies to the east and Lake Superior to the north.",
    "src": [

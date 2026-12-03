@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of South Carolina?",
    "options": [
-    "Charleston",
-    "Columbia",
     "Greenville",
-    "Myrtle Beach"
+    "Charleston",
+    "Myrtle Beach",
+    "Columbia"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "Columbia was founded in 1786 to be the state capital.",
    "sayAnswer": "Columbia! Columbia was founded in 1786 to be the state capital.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is South Carolina's nickname?",
    "options": [
-    "The Palmetto State",
-    "The Peach State",
+    "The Pelican State",
     "The Magnolia State",
-    "The Pelican State"
+    "The Palmetto State",
+    "The Peach State"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The palmetto tree appears on the state flag.",
    "sayAnswer": "The Palmetto State! The palmetto tree appears on the state flag.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "South Carolina grows more of which fruit than Georgia?",
    "options": [
-    "Peaches",
-    "Apples",
     "Oranges",
-    "Cherries"
+    "Apples",
+    "Cherries",
+    "Peaches"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Only California grows more peaches than South Carolina.",
    "sayAnswer": "Peaches! Only California grows more peaches than South Carolina.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which South Carolina beach resort is known as the Grand Strand?",
    "options": [
+    "Daytona Beach",
     "Myrtle Beach",
-    "Hilton Head",
     "Folly Beach",
-    "Daytona Beach"
+    "Hilton Head"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The Grand Strand is about 60 miles of sandy coast.",
    "sayAnswer": "Myrtle Beach! The Grand Strand is about 60 miles of sandy coast.",
    "src": [
@@ -127,9 +127,9 @@
    "q": "Which 1920s dance craze is named after a South Carolina city?",
    "options": [
     "The Charleston",
-    "The Tango",
     "The Twist",
-    "The Foxtrot"
+    "The Foxtrot",
+    "The Tango"
    ],
    "answer": 0,
    "fact": "Charleston, founded in 1670, is the state's oldest city.",

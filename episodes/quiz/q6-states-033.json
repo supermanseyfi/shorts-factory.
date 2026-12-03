@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Arkansas?",
    "options": [
-    "Little Rock",
-    "Fayetteville",
     "Fort Smith",
-    "Hot Springs"
+    "Little Rock",
+    "Hot Springs",
+    "Fayetteville"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Little Rock is named after a small rock outcrop on the Arkansas River.",
    "sayAnswer": "Little Rock! Little Rock is named after a small rock outcrop on the Arkansas River.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is Arkansas's nickname?",
    "options": [
-    "The Natural State",
     "The Sunshine State",
     "The Treasure State",
-    "The Prairie State"
+    "The Prairie State",
+    "The Natural State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "It celebrates the state's mountains, forests, rivers and hot springs.",
    "sayAnswer": "The Natural State! It celebrates the state's mountains, forests, rivers and hot springs.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which retail giant was founded in Arkansas in 1962?",
    "options": [
+    "Kmart",
     "Walmart",
     "Target",
-    "Costco",
-    "Kmart"
+    "Costco"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Sam Walton opened the first Walmart in Rogers, Arkansas.",
    "sayAnswer": "Walmart! Sam Walton opened the first Walmart in Rogers, Arkansas.",
    "src": [
@@ -106,9 +106,9 @@
    "q": "Which mountains cover northern Arkansas?",
    "options": [
     "The Ozarks",
+    "The Catskills",
     "The Rockies",
-    "The Smokies",
-    "The Catskills"
+    "The Smokies"
    ],
    "answer": 0,
    "fact": "The Ozarks stretch across Arkansas, Missouri and Oklahoma.",
@@ -126,12 +126,12 @@
   {
    "q": "At one Arkansas state park, visitors can dig for and keep what?",
    "options": [
-    "Diamonds",
-    "Gold",
+    "Fossils",
     "Emeralds",
-    "Fossils"
+    "Gold",
+    "Diamonds"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Crater of Diamonds is the only public diamond mine in the world.",
    "sayAnswer": "Diamonds! Crater of Diamonds is the only public diamond mine in the world.",
    "src": [

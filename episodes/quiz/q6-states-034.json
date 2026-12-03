@@ -41,11 +41,11 @@
    "q": "What is the capital of Kansas?",
    "options": [
     "Wichita",
-    "Topeka",
     "Kansas City",
+    "Topeka",
     "Lawrence"
    ],
-   "answer": 1,
+   "answer": 2,
    "fact": "Topeka has been the capital since Kansas became a state in 1861.",
    "sayAnswer": "Topeka! Topeka has been the capital since Kansas became a state in 1861.",
    "src": [
@@ -64,9 +64,9 @@
    "q": "Which film begins with a tornado on a Kansas farm?",
    "options": [
     "The Wizard of Oz",
+    "Field of Dreams",
     "Twister",
-    "Gone with the Wind",
-    "Field of Dreams"
+    "Gone with the Wind"
    ],
    "answer": 0,
    "fact": "Dorothy says: Toto, I've a feeling we're not in Kansas anymore.",
@@ -84,12 +84,12 @@
   {
    "q": "What is Kansas's nickname?",
    "options": [
-    "The Sunflower State",
-    "The Sooner State",
+    "The Prairie State",
     "The Cornhusker State",
-    "The Prairie State"
+    "The Sunflower State",
+    "The Sooner State"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Wild sunflowers grow all across the Kansas plains.",
    "sayAnswer": "The Sunflower State! Wild sunflowers grow all across the Kansas plains.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "The center of the lower 48 states is near which Kansas town?",
    "options": [
+    "Abilene",
     "Lebanon",
     "Dodge City",
-    "Salina",
-    "Abilene"
+    "Salina"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "A small stone monument near Lebanon marks the spot.",
    "sayAnswer": "Lebanon! A small stone monument near Lebanon marks the spot.",
    "src": [

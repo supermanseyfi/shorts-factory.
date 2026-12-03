@@ -41,11 +41,11 @@
    "q": "What is the capital of Minnesota?",
    "options": [
     "Minneapolis",
-    "Saint Paul",
     "Duluth",
+    "Saint Paul",
     "Rochester"
    ],
-   "answer": 1,
+   "answer": 2,
    "fact": "Saint Paul and Minneapolis are known as the Twin Cities.",
    "sayAnswer": "Saint Paul! Saint Paul and Minneapolis are known as the Twin Cities.",
    "src": [
@@ -64,9 +64,9 @@
    "q": "Minnesota is the Land of 10,000 what?",
    "options": [
     "Lakes",
-    "Islands",
     "Forests",
-    "Farms"
+    "Farms",
+    "Islands"
    ],
    "answer": 0,
    "fact": "It actually has more than 11,000 lakes.",
@@ -85,12 +85,12 @@
   {
    "q": "Which great river begins at Lake Itasca in Minnesota?",
    "options": [
-    "Mississippi River",
     "Missouri River",
     "Red River",
-    "Ohio River"
+    "Ohio River",
+    "Mississippi River"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "At its source you can walk across the Mississippi on stepping stones.",
    "sayAnswer": "Mississippi River! At its source you can walk across the Mississippi on stepping stones.",
    "src": [
@@ -107,12 +107,12 @@
   {
    "q": "Which Great Lake does Minnesota touch?",
    "options": [
-    "Lake Superior",
     "Lake Michigan",
-    "Lake Huron",
-    "Lake Erie"
+    "Lake Superior",
+    "Lake Erie",
+    "Lake Huron"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Duluth, on Lake Superior, is a seaport 2,300 miles from the ocean.",
    "sayAnswer": "Lake Superior! Duluth, on Lake Superior, is a seaport 2300 miles from the ocean.",
    "src": [
@@ -128,12 +128,12 @@
   {
    "q": "What is the name of the giant shopping mall near Minneapolis?",
    "options": [
-    "Mall of America",
     "King of Prussia",
-    "The Galleria",
-    "South Coast Plaza"
+    "South Coast Plaza",
+    "Mall of America",
+    "The Galleria"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The Mall of America has an indoor theme park in the middle.",
    "sayAnswer": "Mall of America! The Mall of America has an indoor theme park in the middle.",
    "src": [

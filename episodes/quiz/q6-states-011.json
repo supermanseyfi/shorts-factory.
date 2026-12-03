@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of New Jersey?",
    "options": [
-    "Newark",
-    "Jersey City",
     "Trenton",
-    "Atlantic City"
+    "Newark",
+    "Atlantic City",
+    "Jersey City"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "Trenton has been the capital since 1790.",
    "sayAnswer": "Trenton! Trenton has been the capital since 1790.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is New Jersey's nickname?",
    "options": [
-    "The Garden State",
+    "The Ocean State",
     "The Empire State",
     "The Bay State",
-    "The Ocean State"
+    "The Garden State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "New Jersey is still famous for its tomatoes, blueberries and cranberries.",
    "sayAnswer": "The Garden State! New Jersey is still famous for its tomatoes, blueberries and cranberries.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which river separates New Jersey from New York City?",
    "options": [
-    "Hudson River",
     "Delaware River",
-    "East River",
-    "Raritan River"
+    "Hudson River",
+    "Raritan River",
+    "East River"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The George Washington Bridge crosses the Hudson to Manhattan.",
    "sayAnswer": "Hudson River! The George Washington Bridge crosses the Hudson to Manhattan.",
    "src": [
@@ -106,8 +106,8 @@
    "q": "Which inventor built his famous laboratory at Menlo Park, New Jersey?",
    "options": [
     "Thomas Edison",
-    "Nikola Tesla",
     "Alexander Graham Bell",
+    "Nikola Tesla",
     "Henry Ford"
    ],
    "answer": 0,
@@ -126,12 +126,12 @@
   {
    "q": "Which board game takes its street names from Atlantic City?",
    "options": [
-    "Monopoly",
+    "Scrabble",
     "Risk",
     "Clue",
-    "Scrabble"
+    "Monopoly"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Boardwalk and Park Place are real places in Atlantic City.",
    "sayAnswer": "Monopoly! Boardwalk and Park Place are real places in Atlantic City.",
    "src": [

@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Montana?",
    "options": [
-    "Billings",
-    "Helena",
     "Missoula",
-    "Bozeman"
+    "Billings",
+    "Bozeman",
+    "Helena"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "Helena began as a gold rush camp in 1864.",
    "sayAnswer": "Hellena! Hellena began as a gold rush camp in 1864.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is Montana's nickname?",
    "options": [
-    "Big Sky Country",
-    "Land of Enchantment",
     "The Last Frontier",
-    "The Great Plains"
+    "The Great Plains",
+    "Big Sky Country",
+    "Land of Enchantment"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Montana is the fourth largest state but has just over a million people.",
    "sayAnswer": "Big Sky Country! Montana is the fourth largest state but has just over a million people.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which Montana national park is called the Crown of the Continent?",
    "options": [
-    "Glacier",
     "Yellowstone",
+    "Badlands",
     "Grand Teton",
-    "Badlands"
+    "Glacier"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Glacier National Park borders Canada's Waterton Lakes park.",
    "sayAnswer": "Glacier! Glacier National Park borders Canada's Waterton Lakes park.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Montana comes from a Spanish word. What does it mean?",
    "options": [
-    "Mountain",
     "Meadow",
+    "Mountain",
     "Snow",
     "Buffalo"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The Rocky Mountains fill the western third of the state.",
    "sayAnswer": "Mountain! The Rocky Mountains fill the western third of the state.",
    "src": [

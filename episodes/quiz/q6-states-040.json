@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Hawaii?",
    "options": [
-    "Honolulu",
-    "Hilo",
+    "Lahaina",
     "Kailua",
-    "Lahaina"
+    "Hilo",
+    "Honolulu"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Honolulu is on the island of Oahu.",
    "sayAnswer": "Honolulu! Honolulu is on the island of Oahu.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Which is the largest island in Hawaii?",
    "options": [
-    "Hawaii (Big Island)",
+    "Kauai",
     "Maui",
-    "Oahu",
-    "Kauai"
+    "Hawaii (Big Island)",
+    "Oahu"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The Big Island is larger than all the other islands combined.",
    "sayAnswer": "Hawaii! The Big Island is larger than all the other islands combined.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "What does the Hawaiian word aloha mean?",
    "options": [
-    "Hello and goodbye",
     "Thank you",
+    "Hello and goodbye",
     "Welcome home",
     "Good luck"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Aloha also means love, peace and compassion.",
    "sayAnswer": "Hello and goodbye! Aloha also means love, peace and compassion.",
    "src": [
@@ -126,12 +126,12 @@
   {
    "q": "Measured from the sea floor, which Hawaiian peak is taller than Everest?",
    "options": [
-    "Mauna Kea",
-    "Diamond Head",
     "Haleakala",
+    "Diamond Head",
+    "Mauna Kea",
     "Kilauea"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Mauna Kea rises about 33,500 feet (10,210 m) from its base.",
    "sayAnswer": "Mowna Kay-uh! Mowna Kay-uh rises about 33500 feet from its base.",
    "src": [

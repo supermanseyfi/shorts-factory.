@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Idaho?",
    "options": [
-    "Boise",
+    "Coeur d'Alene",
     "Idaho Falls",
     "Pocatello",
-    "Coeur d'Alene"
+    "Boise"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Boise comes from the French word for wooded.",
    "sayAnswer": "Boise! Boise comes from the French word for wooded.",
    "src": [
@@ -65,8 +65,8 @@
    "options": [
     "Potatoes",
     "Carrots",
-    "Pumpkins",
-    "Onions"
+    "Onions",
+    "Pumpkins"
    ],
    "answer": 0,
    "fact": "Idaho grows about a third of all potatoes in the USA.",
@@ -84,12 +84,12 @@
   {
    "q": "What is Idaho's nickname?",
    "options": [
+    "The Silver State",
     "The Gem State",
-    "The Potato State",
     "The Treasure State",
-    "The Silver State"
+    "The Potato State"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Idaho produces more than 70 kinds of precious stones.",
    "sayAnswer": "The Gem State! Idaho produces more than 70 kinds of precious stones.",
    "src": [
@@ -107,8 +107,8 @@
    "options": [
     "Hells Canyon",
     "Grand Canyon",
-    "Black Canyon",
-    "Kings Canyon"
+    "Kings Canyon",
+    "Black Canyon"
    ],
    "answer": 0,
    "fact": "Hells Canyon on the Snake River is almost 8,000 feet deep.",
@@ -126,12 +126,12 @@
   {
    "q": "Which Idaho waterfall is taller than Niagara Falls?",
    "options": [
-    "Shoshone Falls",
-    "Multnomah Falls",
+    "Snoqualmie Falls",
     "Yosemite Falls",
-    "Snoqualmie Falls"
+    "Multnomah Falls",
+    "Shoshone Falls"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Shoshone Falls drops 212 feet on the Snake River.",
    "sayAnswer": "Sho-sho-nee Falls! Sho-sho-nee Falls drops 212 feet on the Snake River.",
    "src": [

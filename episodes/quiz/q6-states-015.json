@@ -40,10 +40,10 @@
   {
    "q": "What is the capital of Tennessee?",
    "options": [
-    "Memphis",
+    "Chattanooga",
     "Knoxville",
     "Nashville",
-    "Chattanooga"
+    "Memphis"
    ],
    "answer": 2,
    "fact": "Nashville is known as Music City, the home of country music.",
@@ -63,12 +63,12 @@
   {
    "q": "Whose home, Graceland, is in Memphis?",
    "options": [
-    "Elvis Presley",
     "Johnny Cash",
     "Dolly Parton",
-    "B.B. King"
+    "B.B. King",
+    "Elvis Presley"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Elvis bought Graceland in 1957, when he was just 22.",
    "sayAnswer": "Elvis Presley! Elvis bought Graceland in 1957, when he was just 22.",
    "src": [
@@ -85,9 +85,9 @@
    "q": "What is Tennessee's nickname?",
    "options": [
     "The Volunteer State",
-    "The Bluegrass State",
     "The Show-Me State",
-    "The Peach State"
+    "The Peach State",
+    "The Bluegrass State"
    ],
    "answer": 0,
    "fact": "It honors the volunteer soldiers Tennessee sent to the War of 1812.",
@@ -105,12 +105,12 @@
   {
    "q": "Which is America's most visited national park, shared with North Carolina?",
    "options": [
+    "Shenandoah",
     "Great Smoky Mountains",
     "Yellowstone",
-    "Grand Canyon",
-    "Shenandoah"
+    "Grand Canyon"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The Great Smoky Mountains get about 12 million visits a year.",
    "sayAnswer": "Great Smoky Mountains! The Great Smoky Mountains get about 12 million visits a year.",
    "src": [

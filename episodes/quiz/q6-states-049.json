@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Vermont?",
    "options": [
+    "Rutland",
     "Burlington",
     "Montpelier",
-    "Rutland",
     "Stowe"
    ],
-   "answer": 1,
+   "answer": 2,
    "fact": "Montpelier is the smallest state capital, with about 8,000 people.",
    "sayAnswer": "Mont-peel-yer! Mont-peel-yer is the smallest state capital, with about 8000 people.",
    "src": [
@@ -64,9 +64,9 @@
    "q": "Vermont makes more of which sweet treat than any other state?",
    "options": [
     "Maple syrup",
-    "Honey",
+    "Fudge",
     "Chocolate",
-    "Fudge"
+    "Honey"
    ],
    "answer": 0,
    "fact": "Vermont makes about half of all US maple syrup.",
@@ -84,12 +84,12 @@
   {
    "q": "What is Vermont's nickname?",
    "options": [
-    "Green Mountain State",
-    "The Granite State",
     "The Pine Tree State",
-    "The Empire State"
+    "The Empire State",
+    "The Granite State",
+    "Green Mountain State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Vermont comes from the French for green mountain.",
    "sayAnswer": "Green Mountain State! Vermont comes from the French for green mountain.",
    "src": [
@@ -106,9 +106,9 @@
    "q": "Which ice cream brand started in a Vermont gas station in 1978?",
    "options": [
     "Ben & Jerry's",
+    "Breyers",
     "Häagen-Dazs",
-    "Baskin-Robbins",
-    "Breyers"
+    "Baskin-Robbins"
    ],
    "answer": 0,
    "fact": "Ben and Jerry opened their first shop in Burlington.",
@@ -126,12 +126,12 @@
   {
    "q": "Which large lake forms much of Vermont's border with New York?",
    "options": [
+    "Lake Placid",
     "Lake Champlain",
     "Lake George",
-    "Lake Placid",
     "Lake Ontario"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "Lake Champlain is about 120 miles long.",
    "sayAnswer": "Lake Sham-plain! Lake Sham-plain is about 120 miles long.",
    "src": [

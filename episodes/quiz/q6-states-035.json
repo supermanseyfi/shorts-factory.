@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Mississippi?",
    "options": [
-    "Jackson",
-    "Biloxi",
     "Gulfport",
-    "Tupelo"
+    "Tupelo",
+    "Biloxi",
+    "Jackson"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Jackson is named after President Andrew Jackson.",
    "sayAnswer": "Jackson! Jackson is named after President Andrew Jackson.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is Mississippi's nickname?",
    "options": [
-    "The Magnolia State",
     "The Pelican State",
-    "The Peach State",
-    "The Palmetto State"
+    "The Palmetto State",
+    "The Magnolia State",
+    "The Peach State"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "The magnolia is both the state flower and the state tree.",
    "sayAnswer": "The Magnolia State! The magnolia is both the state flower and the state tree.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "Which music style was born in the Mississippi Delta?",
    "options": [
+    "Bluegrass",
     "The blues",
     "Jazz",
-    "Bluegrass",
     "Reggae"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "B.B. King and Muddy Waters both came from Mississippi.",
    "sayAnswer": "The blues! B.B. King and Muddy Waters both came from Mississippi.",
    "src": [
@@ -106,9 +106,9 @@
    "q": "Which king of rock and roll was born in Tupelo, Mississippi?",
    "options": [
     "Elvis Presley",
-    "Chuck Berry",
     "Buddy Holly",
-    "Little Richard"
+    "Little Richard",
+    "Chuck Berry"
    ],
    "answer": 0,
    "fact": "Elvis was born in a two-room house in Tupelo in 1935.",
@@ -127,12 +127,12 @@
   {
    "q": "Which toy got its name after a 1902 hunting trip in Mississippi?",
    "options": [
-    "Teddy bear",
     "Paddington",
     "Care Bear",
+    "Teddy bear",
     "Winnie-the-Pooh"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "President Teddy Roosevelt refused to shoot a captured bear.",
    "sayAnswer": "Teddy bear! President Teddy Roosevelt refused to shoot a captured bear.",
    "src": [

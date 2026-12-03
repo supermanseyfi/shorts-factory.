@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Rhode Island?",
    "options": [
-    "Providence",
+    "Cranston",
     "Newport",
-    "Warwick",
-    "Cranston"
+    "Providence",
+    "Warwick"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "Providence was founded by Roger Williams in 1636.",
    "sayAnswer": "Providence! Providence was founded by Roger Williams in 1636.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "Rhode Island holds which US record?",
    "options": [
+    "Wettest state",
     "Smallest state",
-    "Oldest state",
     "Flattest state",
-    "Wettest state"
+    "Oldest state"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "It is only about 48 miles long and 37 miles wide.",
    "sayAnswer": "Smallest state! It is only about 48 miles long and 37 miles wide.",
    "src": [
@@ -85,12 +85,12 @@
   {
    "q": "What is Rhode Island's nickname?",
    "options": [
-    "The Ocean State",
+    "The Island State",
     "The Bay State",
-    "The Garden State",
-    "The Island State"
+    "The Ocean State",
+    "The Garden State"
    ],
-   "answer": 0,
+   "answer": 2,
    "fact": "It has about 400 miles of coastline, despite its tiny size.",
    "sayAnswer": "The Ocean State! It has about 400 miles of coastline, despite its tiny size.",
    "src": [
@@ -106,12 +106,12 @@
   {
    "q": "Which Rhode Island city is famous for its Gilded Age mansions?",
    "options": [
-    "Newport",
     "Providence",
+    "Newport",
     "Bristol",
     "Westerly"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The Breakers, the Vanderbilt summer home, has 70 rooms.",
    "sayAnswer": "Newport! The Breakers, the Vanderbilt summer home, has 70 rooms.",
    "src": [
@@ -129,8 +129,8 @@
    "options": [
     "The mainland",
     "A peninsula",
-    "A sandbar",
-    "Two islands"
+    "Two islands",
+    "A sandbar"
    ],
    "answer": 0,
    "fact": "The original Rhode Island is Aquidneck Island, home to Newport.",

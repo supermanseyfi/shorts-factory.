@@ -40,12 +40,12 @@
   {
    "q": "What is the capital of Oklahoma?",
    "options": [
-    "Tulsa",
     "Oklahoma City",
-    "Norman",
-    "Stillwater"
+    "Tulsa",
+    "Stillwater",
+    "Norman"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "Oklahoma City is both the capital and the largest city.",
    "sayAnswer": "Oklahoma City! Oklahoma City is both the capital and the largest city.",
    "src": [
@@ -63,12 +63,12 @@
   {
    "q": "What is Oklahoma's nickname?",
    "options": [
-    "The Sooner State",
+    "The Cowboy State",
     "The Lone Star State",
     "The Sunflower State",
-    "The Cowboy State"
+    "The Sooner State"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Sooners were settlers who claimed land before the 1889 start signal.",
    "sayAnswer": "The Sooner State! Sooners were settlers who claimed land before the 1889 start signal.",
    "src": [
@@ -84,12 +84,12 @@
   {
    "q": "What is the narrow strip of western Oklahoma called?",
    "options": [
+    "The Handle",
     "The Panhandle",
     "The Strip",
-    "The Handle",
     "The Corridor"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "The Panhandle is 166 miles long and only 34 miles wide.",
    "sayAnswer": "The Panhandle! The Panhandle is 166 miles long and only 34 miles wide.",
    "src": [
@@ -105,12 +105,12 @@
   {
    "q": "Which famous road crosses Oklahoma between Chicago and Los Angeles?",
    "options": [
-    "Route 66",
-    "Highway 1",
     "Route 1",
-    "Lincoln Highway"
+    "Lincoln Highway",
+    "Highway 1",
+    "Route 66"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "Oklahoma has about 400 miles of the original Route 66.",
    "sayAnswer": "Route 66! Oklahoma has about 400 miles of the original Route 66.",
    "src": [
