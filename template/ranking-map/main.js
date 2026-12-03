@@ -67,7 +67,12 @@ const shapeOf = ring => { const s = new THREE.Shape(); ring.forEach(([lo, la], i
 const otherMat = new THREE.MeshStandardMaterial({ color: '#0f2c4a', roughness: .95 });
 const trMat = new THREE.MeshStandardMaterial({ color: LAND, roughness: .85, metalness: .05 });
 const trSide = new THREE.MeshStandardMaterial({ color: '#0e3d4a', roughness: .9 });
+const ringHas = (r, lon, lat) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { if ((r[i][1] > lat) !== (r[j][1] > lat) && lon < (r[j][0] - r[i][0]) * (lat - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; } return c; };
+const islMat = new THREE.MeshStandardMaterial({ color: '#2a8f8a', emissive: '#1fa7a0', emissiveIntensity: .55, roughness: .85 });
+const islandPts = ep.items.filter(i => i.style === 'island').flatMap(i => [[i.lon, i.lat], ...(i.also || [])]);   // `island` items light up their own coastline on the map instead of a whole country
 for (const poly of map) {
+  const isIsl = islandPts.some(([lo, la]) => ringHas(poly.ring, lo, la));
+  if (isIsl) { scene.add(new THREE.Mesh(new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: .035, bevelEnabled: false }).rotateX(-Math.PI / 2), [islMat, trSide])); continue; }   // low, like unhighlighted land, so small islands are not all cliff
   const isTR = HI.has(poly.id);
   const small = MS < .5 && poly.ring.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [999, 999, -999, -999]).reduce((a, v, k, b) => k === 2 ? Math.max(b[2] - b[0], b[3] - b[1]) : a, 0) * MS < .5;   // tiny highlighted islands on world maps stay low: at full height they read as towers
   const g = new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: isTR && !small ? .16 : .035, bevelEnabled: false }).rotateX(-Math.PI / 2);
@@ -116,6 +121,7 @@ function buildMountain(it, idx) {
   if (it.style === 'dam') return buildDam(it, idx);
   if (it.style === 'bridge') return buildBridge(it, idx);
   if (it.style === 'city') return buildCity(it, idx);
+  if (it.style === 'island') return buildIsland(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -372,6 +378,58 @@ function buildCity(it, idx) {   // town on a rock plateau: plateau height follow
   scene.add(grp);
   return { it, grp, mesh, Hh: Hp + Rt * .3, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .34, lift: Rt * .5, solo: 3.6 };
 }
+function buildIsland(it, idx) {   // the island itself: its real coastline from the map data raised out of the sea, with a beach rim, shallow water and hills inside; drawn at true map scale, so bigger islands are bigger
+  const top = it.rank <= 3, seed = idx * 31 + 29, accent = top ? '#ffd24d' : '#7ff0ff', c0 = P(it.lon, it.lat);
+  const sst = (x, a, b) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const want = [[it.lon, it.lat], ...(it.also || [])];   // `also`: points inside further map polygons that belong to the same island (Cyprus is two polygons in Natural Earth)
+  const rings = map.filter(p => want.some(([lo, la]) => ringHas(p.ring, lo, la))).map(p => { const r = p.ring.map(([lo, la]) => { const q = P(lo, la); return [q.x - c0.x, q.z - c0.z]; }); if (r.length > 1 && Math.hypot(r[0][0] - r[r.length - 1][0], r[0][1] - r[r.length - 1][1]) < 1e-6) r.pop(); return r; });
+  if (!rings.length) throw new Error('island: no map polygon contains ' + it.name);
+  const all = rings.flat(), same = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 2e-3;
+  // coast = ring edges that are not shared with another piece of the same island
+  const coast = []; rings.forEach((r, k) => r.forEach((a, i) => { const b = r[(i + 1) % r.length]; if (!rings.some((o, j) => j !== k && o.some(q => same(q, a)) && o.some(q => same(q, b)))) coast.push([a, b]); }));
+  const bx = all.reduce((b, [x, z]) => [Math.min(b[0], x), Math.min(b[1], z), Math.max(b[2], x), Math.max(b[3], z)], [9e9, 9e9, -9e9, -9e9]);
+  const cx = (bx[0] + bx[2]) / 2, cz = (bx[1] + bx[3]) / 2, half = Math.max(bx[2] - bx[0], bx[3] - bx[1]) / 2, IG = .035, TOP = Math.min(.022, half * .06), Hr = half * .3;
+  const inside = (x, z) => rings.some(r => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { if ((r[i][1] > z) !== (r[j][1] > z) && x < (r[j][0] - r[i][0]) * (z - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; } return c; });
+  const dCoast = (x, z) => { let d = 9e9; for (const [a, b] of coast) { const ux = b[0] - a[0], uz = b[1] - a[1], t = clamp(((x - a[0]) * ux + (z - a[1]) * uz) / (ux * ux + uz * uz || 1)); d = Math.min(d, Math.hypot(x - a[0] - ux * t, z - a[1] - uz * t)); } return d; };
+  const mesh = new THREE.Group();
+  const flat = r => { const s = new THREE.Shape(); r.forEach(([x, z], i) => i ? s.lineTo(x, -z) : s.moveTo(x, -z)); return s; };
+  // shallow water around the coast
+  const sea = new THREE.MeshStandardMaterial({ color: '#27b3d6', emissive: '#0f86b8', emissiveIntensity: .55, roughness: .2, metalness: .2, transparent: true, opacity: .5, depthWrite: false });
+  for (const r of rings) { const m = new THREE.Mesh(new THREE.ShapeGeometry(flat(r.map(([x, z]) => [cx + (x - cx) * 1.16, cz + (z - cz) * 1.16]))).rotateX(-Math.PI / 2), sea); m.position.y = -IG + .008; mesh.add(m); }
+  // slab with the exact coastline: sand cliffs, green coastal plain on top
+  const sand = new THREE.MeshStandardMaterial({ color: '#ead9a0', emissive: '#8a7a45', emissiveIntensity: .35, roughness: .8 }), plain = new THREE.MeshStandardMaterial({ color: '#4fae6a', emissive: '#1d5a34', emissiveIntensity: .3, roughness: .85 });
+  for (const r of rings) mesh.add(new THREE.Mesh(new THREE.ExtrudeGeometry(flat(r), { depth: IG + TOP, bevelEnabled: false }).rotateX(-Math.PI / 2).translate(0, -IG, 0), [plain, sand]));
+  // hills: a height field that rises with the distance from the coast (hidden under the slab top at the shore and outside)
+  const N = 72, g = new THREE.PlaneGeometry(bx[2] - bx[0], bx[3] - bx[1], N, Math.max(8, Math.round(N * (bx[3] - bx[1]) / (bx[2] - bx[0])))).rotateX(-Math.PI / 2).translate(cx, 0, cz), pos = g.attributes.position, col = [];
+  let dmax = 1e-6; const dd = new Float32Array(pos.count); for (let i = 0; i < pos.count; i++) { const x = pos.getX(i), z = pos.getZ(i); dd[i] = inside(x, z) ? dCoast(x, z) : 0; dmax = Math.max(dmax, dd[i]); }
+  let pk = new THREE.Vector3(cx, TOP, cz), hm = 0; const green = new THREE.Color('#3f9a5c'), dry = new THREE.Color('#b9a56a');
+  for (let i = 0; i < pos.count; i++) {
+    const x = pos.getX(i), z = pos.getZ(i), q = dd[i] / dmax, n = ridged(x / half * 2.2 + 3, z / half * 2.2 + 3, seed), n2 = fbm(x / half * 5, z / half * 5, seed + 4);
+    const h = Hr * sst(q, .04, .85) * (.35 + .95 * n) * (.8 + .4 * n2);
+    pos.setY(i, TOP * .8 + h); if (h > hm) { hm = h; pk.set(x, TOP + h, z); }
+    const f = h / Hr, c = new THREE.Color().lerpColors(green, dry, clamp(f / .35) * .7); c.lerp(rock1, clamp((f - .3) / .4) * .8); c.lerp(rock2, clamp((f - .6) / .4)); c.lerp(warm, n2 * .25); col.push(c.r, c.g, c.b);
+  }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  const ng = g.toNonIndexed(), np = ng.attributes.position, nc = ng.attributes.color, kp = [], kc = [];   // keep only the triangles that lie inside the coastline
+  for (let i = 0; i < np.count; i += 3) { if (![0, 1, 2].every(k => inside(np.getX(i + k), np.getZ(i + k)))) continue; for (let k = 0; k < 3; k++) { kp.push(np.getX(i + k), np.getY(i + k), np.getZ(i + k)); kc.push(nc.getX(i + k), nc.getY(i + k), nc.getZ(i + k)); } }
+  const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(kp, 3)); tg.setAttribute('color', new THREE.Float32BufferAttribute(kc, 3)); tg.computeVertexNormals();
+  mesh.add(new THREE.Mesh(tg, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .85 })));
+  // glowing coastline, coloured by rank
+  const lp = []; for (const [a, b] of coast) lp.push(new THREE.Vector3(a[0], TOP + .003, a[1]), new THREE.Vector3(b[0], TOP + .003, b[1]));
+  mesh.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(lp), new THREE.LineBasicMaterial({ color: accent, transparent: true, opacity: .95 })));
+  const grp = new THREE.Group(); grp.add(mesh); grp.position.copy(c0).setY(IG);
+  const Hh = TOP + hm;
+  const dot = sprite(accent, 1); dot.position.copy(pk); dot.visible = false; grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.copy(pk); beam.visible = false; grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.set(cx, .03, cz); grp.add(ring);
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(cx, Hh * .55, cz); grp.add(halo);
+  const r2 = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r2() * 6.28, sp = .25 + r2() * .9; pv.push([Math.cos(a) * sp, .5 + r2() * 1.6, Math.sin(a) * sp, r2()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); pts.position.set(cx, 0, cz); grp.add(pts);
+  scene.add(grp);
+  const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera orbits the middle of the island, not the lookup point
+  return { it, grp, mesh, Hh, R: half * .8, pk: new THREE.Vector3(pk.x - cx, pk.y, pk.z - cz), dot, beam, ring, halo, clouds: [], pts, pv, base, stadium: Math.max(.16, Math.max((bx[2] - bx[0]) / 2, (bx[3] - bx[1]) / 2 * 1.3) * (it.fit || .8)), el: .72, lift: half * .4, solo: 2.6 };   // tall north-south islands need more distance than wide ones in a vertical frame
+}
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)
 const teasers = ep.items.map(it => { const s = sprite('#7ff0ff', 0); s.position.copy(P(it.lon, it.lat)).setY(GROUND + .1); scene.add(s); return s; });
@@ -471,6 +529,7 @@ function frame(t) {
   });
   // teaser sprites in hook
   teasers.forEach((sp, k) => { const a = s.kind === 'hook' ? prog(t, 1.0 + k * .22, .35) : 0, out = s.kind === 'hook' ? 1 : 0; sp.material.opacity = eout(a) * out * .95; const sc = .25 + .5 * eback(a) + .08 * Math.sin(t * 6 + k); sp.scale.set(sc, sc * 2.2, 1); sp.position.y = GROUND + .25; });
+  islMat.emissiveIntensity = s.kind === 'item' ? .12 : .6; islMat.color.set(s.kind === 'item' ? '#17525c' : '#2a8f8a');   // island outlines glow on the overviews, stay quiet behind the cards
   renderer.render(scene, camera);
 
   // HUD ---------------------------------------------------
