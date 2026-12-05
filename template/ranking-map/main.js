@@ -244,7 +244,7 @@ function buildDam(it, idx) {   // concrete arch dam in a rock gorge with its res
   const N = 56, g = new THREE.PlaneGeometry(2 * Rt, 2 * Rt, N, N).rotateX(-Math.PI / 2), pos = g.attributes.position, col = [];
   for (let i = 0; i < pos.count; i++) {
     const u = pos.getX(i) / Rt, v = pos.getZ(i) / Rt, r = Math.hypot(u, v), n = fbm(u * 3 + 7, v * 3 + 7, seed);
-    const fl = 1 + 1.1 * Math.max(u, 0), env = sst(1 - r, 0, .4), valley = Math.max(sst(Math.abs(v) + .06 * (n - .5), .08 * fl, .42 * fl), sst(-u, .5, .8));
+    const fl = 1 + 1.1 * Math.max(u, 0), env = sst(1 - r, 0, .4), valley = Math.max(sst(Math.abs(v) + .06 * (n - .5), (it.kind === 'embankment' ? .2 : .08) * fl, (it.kind === 'embankment' ? .64 : .42) * fl), sst(-u, .5, .8));   // embankment dams sit in a wider valley
     const h = Hd * 1.2 * env * valley * (.86 + .3 * n) * (1 - .4 * sst(u, .15, .9)) + .012 * n * env;
     pos.setY(i, h);
     const q = h / (Hd * 1.2), c = new THREE.Color().lerpColors(LAND, rock1, clamp(q / .2)); c.lerp(rock2, clamp((q - .3) / .7) * .7); c.lerp(warm, n * .35);
@@ -254,23 +254,29 @@ function buildDam(it, idx) {   // concrete arch dam in a rock gorge with its res
   const tg = g.toNonIndexed(); tg.computeVertexNormals();
   mesh.add(new THREE.Mesh(tg, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .85, metalness: 0 })));
   // arch wall (convex towards the reservoir), thicker at the base
-  const HA = .62, Wc = .5 * Rt, Rc = Wc / Math.sin(HA), ax = -.03 * Rt, cx = ax + Rc, tT = .035 * Rt, tB = .1 * Rt;
+  // it.kind: default thin arch | 'gravity' (thick, almost straight concrete wall) | 'embankment' (broad sloped earth-and-rock fill, no concrete)
+  const kind = it.kind || 'arch', emb = kind === 'embankment';
+  const HA = emb ? .16 : kind === 'gravity' ? .24 : .62, Wc = (emb ? .72 : .5) * Rt, Rc = Wc / Math.sin(HA), ax = -.03 * Rt, cx = ax + Rc, tT = (emb ? .05 : .035) * Rt, tB = (emb ? .88 : kind === 'gravity' ? .3 : .1) * Rt;
   const lathe = (pts, half, mat) => { const m = new THREE.Mesh(new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 28, 1.5 * Math.PI - half, 2 * half), mat); m.position.x = cx; mesh.add(m); return m; };
-  lathe([[Rc - tB, 0], [Rc - tT, Hd], [Rc + tT, Hd], [Rc + tT * 1.4, 0]], HA, new THREE.MeshStandardMaterial({ color: '#cfd6dc', roughness: .75, metalness: .05, flatShading: true, side: THREE.DoubleSide, emissive: '#5a6570', emissiveIntensity: .25 }));
+  if (emb) {   // stepped fill: two benches on the downstream slope, a gentler slope into the reservoir
+    const dn = y => Rc - tT - (tB - tT) * (1 - y), b = .035 * Rt;
+    lathe([[dn(0), 0], [dn(.34) - b, Hd * .34], [dn(.34), Hd * .34], [dn(.68) - b, Hd * .68], [dn(.68), Hd * .68], [Rc - tT, Hd], [Rc + tT, Hd], [Rc + .45 * Rt, 0]], HA, new THREE.MeshStandardMaterial({ color: '#a8977a', roughness: .95, metalness: 0, flatShading: true, side: THREE.DoubleSide, emissive: '#4a3f30', emissiveIntensity: .25 }));
+  } else lathe([[Rc - tB, 0], [Rc - tT, Hd], [Rc + tT, Hd], [Rc + tT * 1.4, 0]], HA, new THREE.MeshStandardMaterial({ color: '#cfd6dc', roughness: .75, metalness: .05, flatShading: true, side: THREE.DoubleSide, emissive: '#5a6570', emissiveIntensity: .25 }));
   const accent = top ? '#ffd24d' : '#7ff0ff';
   lathe([[Rc - tT * 1.25, Hd], [Rc - tT * 1.25, Hd + tT * .5], [Rc + tT * 1.25, Hd + tT * .5], [Rc + tT * 1.25, Hd]], HA, new THREE.MeshStandardMaterial({ color: accent, emissive: accent, emissiveIntensity: .8, roughness: .4, side: THREE.DoubleSide }));   // crest road, coloured by rank
-  lathe([[Rc - tB - .004, .01], [Rc - tT - .004, Hd * .93]], .1, new THREE.MeshStandardMaterial({ color: '#eaf8ff', emissive: '#9fdcff', emissiveIntensity: .7, roughness: .3, side: THREE.DoubleSide }));   // spillway water down the downstream face
+  if (!emb) lathe([[Rc - tB - .004, .01], [Rc - tT - .004, Hd * .93]], .086 * Wc / Rc, new THREE.MeshStandardMaterial({ color: '#eaf8ff', emissive: '#9fdcff', emissiveIntensity: .7, roughness: .3, side: THREE.DoubleSide }));   // spillway water down the downstream face
   // reservoir surface, bounded by the wall's upstream face
   const sh = new THREE.Shape(), K = 20;
-  for (let k = 0; k <= K; k++) { const a = -HA + 2 * HA * k / K, x = cx - (Rc + tT) * Math.cos(a), z = (Rc + tT) * Math.sin(a); k ? sh.lineTo(x, z) : sh.moveTo(x, z); }
-  for (let k = 1; k < K; k++) { const a = Math.PI * k / K; sh.lineTo(-.02 * Rt - .68 * Rt * Math.sin(a), Wc * Math.cos(a)); }
+  const Ww = Math.min(Wc, .5 * Rt), HAw = Math.asin(Ww / (Rc + tT));
+  for (let k = 0; k <= K; k++) { const a = -HAw + 2 * HAw * k / K, x = cx - (Rc + tT) * Math.cos(a), z = (Rc + tT) * Math.sin(a); k ? sh.lineTo(x, z) : sh.moveTo(x, z); }
+  for (let k = 1; k < K; k++) { const a = Math.PI * k / K; sh.lineTo(-.02 * Rt - .68 * Rt * Math.sin(a), Ww * Math.cos(a)); }
   const water = new THREE.Mesh(new THREE.ShapeGeometry(sh).rotateX(Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#2aa3e6', emissive: '#0d6fb5', emissiveIntensity: .55, roughness: .15, metalness: .3, side: THREE.DoubleSide }));
   water.position.y = Hd * .9; mesh.add(water);
   const river = new THREE.Mesh(new THREE.PlaneGeometry(Rt * .95, Rt * .07).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#58c4f5', emissive: '#1d8fd0', emissiveIntensity: .6, roughness: .2 }));
   river.position.set(Rt * .47, .02, 0); mesh.add(river);
   // face the downstream side towards where this item's camera orbit sits (see itemPose)
   const ca = it.camAngle != null ? it.camAngle : it.rank === 1 ? -2.48 : (-2.1 + idx * .47) + .16 * (idx % 2 ? -1 : 1);
-  const grp = new THREE.Group(); grp.add(mesh); grp.rotation.y = -(ca + (it.rot != null ? it.rot * Math.PI / 180 : .3)); grp.position.copy(P(it.lon, it.lat)).setY(GROUND - .001);
+  const grp = new THREE.Group(); grp.add(mesh); grp.rotation.y = -(ca + (it.rot != null ? it.rot * Math.PI / 180 : emb ? .5 : .3)); grp.position.copy(P(it.lon, it.lat)).setY(GROUND - .001);
   const pk = new THREE.Vector3(0, Hd * 1.2, 0);
   const dot = sprite(accent, 1); dot.position.copy(pk); dot.visible = false; grp.add(dot);
   const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.copy(pk); beam.visible = false; grp.add(beam);
@@ -280,7 +286,7 @@ function buildDam(it, idx) {   // concrete arch dam in a rock gorge with its res
   const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
   scene.add(grp);
-  return { it, grp, mesh, Hh: Hd * 1.2, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .36, lift: Rt * .58 };
+  return { it, grp, mesh, Hh: Hd * 1.2, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8 * Math.max(1, Hd / (.95 * Rt)), el: .36, lift: Rt * .58, solo: 2.2 };   // tall walls get a little more distance so the gorge stays below the rank number; close neighbours hide while one is on screen
 }
 function buildBridge(it, idx) {   // suspension bridge over its own strait: two towers, sagging main cables, hangers, deck; span length is proportional to the value
   const Rt = it.radius || .3, top = it.rank <= 3, seed = idx * 31 + 17, accent = top ? '#ffd24d' : '#7ff0ff';

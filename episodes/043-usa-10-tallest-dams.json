@@ -1,0 +1,171 @@
+{
+ "id": "043-usa-10-tallest-dams",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -117,
+   42
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 4,
+  "frame": [
+   -125.5,
+   31,
+   -108.5,
+   49.5
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S",
+  "10 TALLEST",
+  "DAMS"
+ ],
+ "series": "AMERICA'S 10 TALLEST DAMS",
+ "unit": "ft",
+ "barMin": 450,
+ "hook": {
+  "say": "America's ten tallest dams, ranked. And no, the Hoover Dam is not number one!"
+ },
+ "outro": {
+  "say": "Did you think Hoover was the tallest? Tell me in the comments!"
+ },
+ "outroLines": [
+  "DID YOU THINK HOOVER",
+  "WAS THE TALLEST?"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Hungry Horse Dam",
+   "sub": "S. FORK FLATHEAD · MONTANA",
+   "value": 564,
+   "lat": 48.341,
+   "lon": -114.014,
+   "style": "dam",
+   "fact": "A concrete arch near Glacier National Park",
+   "say": "Number ten: Hungry Horse Dam, a concrete arch in Montana. 564 feet.",
+   "cap": "Number ten: Hungry Horse Dam, a concrete arch in Montana. 564 feet."
+  },
+  {
+   "rank": 9,
+   "name": "Don Pedro Dam",
+   "sub": "TUOLUMNE RIVER · CALIFORNIA",
+   "value": 585,
+   "lat": 37.7015,
+   "lon": -120.4213,
+   "style": "dam",
+   "fact": "A mountain of earth and rock",
+   "say": "Nine: Don Pedro, a mountain of earth and rock in California. 585 feet.",
+   "cap": "Nine: Don Pedro, a mountain of earth and rock in California. 585 feet.",
+   "kind": "embankment"
+  },
+  {
+   "rank": 8,
+   "name": "Shasta Dam",
+   "sub": "SACRAMENTO RIVER · CALIFORNIA",
+   "value": 602,
+   "lat": 40.7186,
+   "lon": -122.4192,
+   "style": "dam",
+   "fact": "Holds California's largest reservoir",
+   "say": "Eight: Shasta, holding back California's largest reservoir. 602 feet.",
+   "cap": "Eight: Shasta, holding back California's largest reservoir. 602 feet.",
+   "kind": "gravity"
+  },
+  {
+   "rank": 7,
+   "name": "Mossyrock Dam",
+   "sub": "COWLITZ RIVER · WASHINGTON",
+   "value": 606,
+   "lat": 46.5344,
+   "lon": -122.4286,
+   "style": "dam",
+   "fact": "Washington's tallest, above Grand Coulee",
+   "say": "Seven: Mossy-rock, the tallest in Washington, taller than Grand Coulee. 606 feet.",
+   "cap": "Seven: Mossyrock, the tallest in Washington, taller than Grand Coulee. 606 feet."
+  },
+  {
+   "rank": 6,
+   "name": "New Melones Dam",
+   "sub": "STANISLAUS RIVER · CALIFORNIA",
+   "value": 625,
+   "lat": 37.948,
+   "lon": -120.527,
+   "style": "dam",
+   "fact": "Earth and rock in Gold Country",
+   "say": "Six: New Muh-loh-neez, another giant of earth and rock. 625 feet.",
+   "cap": "Six: New Melones, another giant of earth and rock. 625 feet.",
+   "kind": "embankment"
+  },
+  {
+   "rank": 5,
+   "name": "New Bullards Bar Dam",
+   "sub": "NORTH YUBA RIVER · CALIFORNIA",
+   "value": 645,
+   "lat": 39.3933,
+   "lon": -121.1431,
+   "style": "dam",
+   "fact": "A sweeping concrete arch",
+   "say": "Five: New Bullards Bar, a sweeping concrete arch on the Yuba. 645 feet.",
+   "cap": "Five: New Bullards Bar, a sweeping concrete arch on the Yuba. 645 feet."
+  },
+  {
+   "rank": 4,
+   "name": "Glen Canyon Dam",
+   "sub": "COLORADO RIVER · ARIZONA",
+   "value": 710,
+   "lat": 36.9375,
+   "lon": -111.4844,
+   "style": "dam",
+   "fact": "The wall behind Lake Powell",
+   "say": "Four: Glen Canyon, the wall that holds Lake Powell. 710 feet.",
+   "cap": "Four: Glen Canyon, the wall that holds Lake Powell. 710 feet."
+  },
+  {
+   "rank": 3,
+   "name": "Dworshak Dam",
+   "sub": "N. FORK CLEARWATER · IDAHO",
+   "value": 717,
+   "lat": 46.5153,
+   "lon": -116.2961,
+   "style": "dam",
+   "fact": "A dead-straight wall of concrete",
+   "say": "Three: Dwore-shack in Idaho, a dead-straight wall of concrete. 717 feet.",
+   "cap": "Three: Dworshak in Idaho, a dead-straight wall of concrete. 717 feet.",
+   "kind": "gravity"
+  },
+  {
+   "rank": 2,
+   "name": "Hoover Dam",
+   "sub": "COLORADO RIVER · NEVADA–ARIZONA",
+   "value": 726,
+   "lat": 36.0156,
+   "lon": -114.7378,
+   "style": "dam",
+   "fact": "America's most famous dam",
+   "say": "Two: the Hoover Dam! Yes, only second. 726 feet.",
+   "cap": "Two: the Hoover Dam! Yes, only second. 726 feet."
+  },
+  {
+   "rank": 1,
+   "name": "Oroville Dam",
+   "sub": "FEATHER RIVER · CALIFORNIA",
+   "value": 770,
+   "lat": 39.5389,
+   "lon": -121.4856,
+   "style": "dam",
+   "fact": "44 ft taller than the Hoover Dam",
+   "say": "And number one: Oroville Dam in California! 770 feet of earth and rock, 44 feet taller than Hoover.",
+   "cap": "And number one: Oroville Dam in California! 770 feet of earth and rock, 44 feet taller than Hoover.",
+   "kind": "embankment"
+  }
+ ]
+}

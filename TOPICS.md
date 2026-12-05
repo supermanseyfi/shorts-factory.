@@ -56,7 +56,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 longest tunnels in Türkiye (style: column)
 - [ ] The 10 tallest active volcanoes in the USA
 - [x] The 10 longest suspension bridge spans in the world — 037-world-10-longest-suspension-bridges (main span, bridges open to traffic on 2026-11-28; China's Yanji Yangtze River Bridge, 1,860 m, passed acceptance in Sept 2026 but no opening was confirmed, so it is left out — it will be #3 once open; new `bridge` marker style)
-- [ ] The 10 tallest dams in the USA (style: column)
+- [x] The 10 tallest dams in the USA — 043-usa-10-tallest-dams (height from foundation, as in Wikipedia's list of tallest dams in the United States and the owners' figures; Oroville rounded to 770 ft from 770.5; Glen Canyon at Reclamation's 710 ft structural height; Grand Coulee and Seven Oaks, both 550 ft, are tied for #11; dam marker gained `kind`: gravity / embankment)
 - [ ] The 10 highest cities in the USA by elevation (incorporated places over 100,000 people; style: city)
 - [ ] The 10 highest major cities in the world (metro areas over 1 million people; style: city)
 - [ ] The 10 largest lakes in Africa (style: column)
@@ -64,3 +64,6 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 largest islands in Greece (style: island)
 - [ ] The 10 largest islands in the Caribbean (style: island)
 - [ ] The 10 largest lakes in South America (style: column)
+- [ ] The 10 tallest lighthouses in the USA
+- [ ] The 10 longest bridges in the USA by main span (style: bridge)
+- [ ] The 10 deepest canyons in the USA

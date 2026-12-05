@@ -38,7 +38,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 - `items` (exactly the ranking, worst -> best): `rank, name, sub, value, lat, lon, style, fact, say, cap`.
   `style`: `volcano` | `jagged` | `massif` (3D mountains) or `column` (3D bar: cities, lakes, buildings, anything).
   `stadium` (bowl sized by capacity, see episode 027) and `dam` (arch dam in a gorge with its reservoir, wall height follows the
-  value; use `map.scale` ~4 when dams cluster, see episode 036) and `bridge` (suspension bridge over its own round strait: towers,
+  value; optional per-item `kind`: `gravity` for a thick, almost straight concrete wall or `embankment` for a broad, benched earth-and-rock fill in a wider valley, default is a thin concrete arch; close neighbours hide while one is on screen; use `map.scale` ~4 when dams cluster, see episodes 036 and 043) and `bridge` (suspension bridge over its own round strait: towers,
   main cables, hangers, deck; span length is proportional to the value, optional per-item `color` paints the towers, and a bridge
   hides while a close neighbour is on screen so clustered ones do not overlap; see episode 037) and `city` (a town of lit houses on a rock
   plateau; plateau height follows the value between `barMin` and the maximum, for rankings of cities by elevation; neighbours hide
