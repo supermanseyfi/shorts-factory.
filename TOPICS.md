@@ -51,7 +51,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [x] The 10 highest mountains in the Alps — 040-alps-10-highest-mountains (summits with 300 m+ prominence, as in episode 031, so Monte Rosa's side tops, Täschhorn 4,491 m and Mont Maudit do not count; current Swisstopo heights: Dom 4,546 m (UIAA 4,545), Lyskamm 4,532 m (UIAA 4,527), Grand Combin 4,309 m (older 4,314); Mont Blanc at the 2026 survey's 4,807 m; Grandes Jorasses, 4,208 m, is #11)
 - [x] The 10 largest islands in the Mediterranean — 041-mediterranean-10-largest-islands (areas as in Wikipedia's list of European islands by area: Sicily 25,662 km² for the main island, though other lists give 25,711-25,834 with its small islands; Sardinia 24,100 though the island alone is sometimes given as 23,949; Corsica 8,681 though some give 8,741; Kefalonia, 781 km², is #11; new `island` marker style)
 - [x] The 10 longest rivers in Europe — 042-europe-10-longest-rivers (rivers that reach a sea, so the Volga's tributaries Kama 1,805 km, Oka 1,500 km and Belaya 1,430 km are not listed separately, as in episode 039; the named river only, so the Northern Dvina counts as 744 km, not 1,302 km with the Sukhona; Ural counted as Europe's border river; lengths as in each river's English Wikipedia article, checked against Britannica: Volga 3,531 km though other lists give 3,645-3,692; Dnieper 2,201 though older lists give 2,285-2,290; Don 1,870 though some give 1,950; Dniester 1,352 though its Wikipedia article gives 1,362; Elbe 1,094 though figures run 1,091-1,165; Vistula 1,047 though some give 1,068; Daugava, 1,020 km, is #11; new `river` marker style: real courses from Natural Earth)
-- [ ] The 10 largest lakes in Europe (style: column)
+- [x] The 10 largest lakes in Europe — 044-europe-10-largest-lakes (natural lakes only, areas and order as in Wikipedia's list of largest lakes of Europe, same figures on WorldAtlas: reservoirs such as Kuybyshev 6,450 km² and Rybinsk 4,580 km² are not ranked, and the IJsselmeer, 1,100 km², is left out as a sea inlet closed by a dam in 1932, so Päijänne is #10; the Caspian Sea is not counted; Vygozero at today's 1,250 km² although a dam enlarged it from 766; Ladoga 17,700 though figures run 17,600-17,891; Onega 9,894 though some give 9,700; Vättern 1,893 though some give 1,912; Inari, 1,040 km², is #11; new `lake` marker style: real shorelines from Natural Earth)
 - [ ] The 10 highest US state high points (one per state)
 - [ ] The 10 longest tunnels in Türkiye (style: column)
 - [ ] The 10 tallest active volcanoes in the USA
@@ -59,11 +59,13 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [x] The 10 tallest dams in the USA — 043-usa-10-tallest-dams (height from foundation, as in Wikipedia's list of tallest dams in the United States and the owners' figures; Oroville rounded to 770 ft from 770.5; Glen Canyon at Reclamation's 710 ft structural height; Grand Coulee and Seven Oaks, both 550 ft, are tied for #11; dam marker gained `kind`: gravity / embankment)
 - [ ] The 10 highest cities in the USA by elevation (incorporated places over 100,000 people; style: city)
 - [ ] The 10 highest major cities in the world (metro areas over 1 million people; style: city)
-- [ ] The 10 largest lakes in Africa (style: column)
+- [ ] The 10 largest lakes in Africa (style: lake)
 - [ ] The 10 largest islands in Türkiye (style: island)
 - [ ] The 10 largest islands in Greece (style: island)
 - [ ] The 10 largest islands in the Caribbean (style: island)
-- [ ] The 10 largest lakes in South America (style: column)
+- [ ] The 10 largest lakes in South America (style: lake)
 - [ ] The 10 tallest lighthouses in the USA
 - [ ] The 10 longest bridges in the USA by main span (style: bridge)
 - [ ] The 10 deepest canyons in the USA
+- [ ] The 10 largest lakes in the Alps (style: lake)
+- [ ] The 10 largest lakes in Canada (style: lake)

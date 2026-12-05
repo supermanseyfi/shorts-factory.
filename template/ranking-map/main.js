@@ -95,10 +95,12 @@ const BB = ep.map.frame || trRing.reduce((b, [x, y]) => [Math.min(b[0], x), Math
 // relief hills (instanced), clustered with noise
 {
   const r = rng(7), g = new THREE.ConeGeometry(1, 1, 5, 1).translate(0, .5, 0), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), list = [];
+  const lakeBoxes = ep.items.filter(i => i.style === 'lake').map(i => i.shape.flat().reduce((b, [x, y]) => [Math.min(b[0], x - .35), Math.min(b[1], y - .18), Math.max(b[2], x + .35), Math.max(b[3], y + .18)], [999, 999, -999, -999]));
   const avoid = ep.items.map(i => P(i.lon, i.lat)), wet = [];   // wet: points along `river` courses, kept free of hills so the water is never hidden
   for (const i of ep.items) if (i.style === 'river') for (let k = 0; k + 1 < i.path.length; k++) { const a = P(...i.path[k]), b = P(...i.path[k + 1]), n = Math.max(1, Math.ceil(a.distanceTo(b) / .05)); for (let q = 0; q < n; q++) wet.push(a.clone().lerp(b, q / n)); }
   for (let k = 0; k < 9000 && list.length < 1100; k++) {
     const lon = BB[0] + r() * (BB[2] - BB[0]), lat = BB[1] + r() * (BB[3] - BB[1]); if (!inTR(lon, lat)) continue;
+    if (lakeBoxes.some(b => lon > b[0] && lon < b[2] && lat > b[1] && lat < b[3])) continue;   // no hills in or right beside a `lake` item: the water and its shore stay in view
     const east = fbm(lon * .35, lat * .35, 11), dens = .08 + 1.1 * fbm(lon * .9, lat * .9, 3) * east;
     if (r() > dens) continue;
     const p = P(lon, lat); if (avoid.some(a => a.distanceTo(p) < (wet.length ? .15 : .5)) || wet.some(a => Math.abs(a.x - p.x) < .13 && Math.abs(a.z - p.z) < .13)) continue;
@@ -124,6 +126,7 @@ function buildMountain(it, idx) {
   if (it.style === 'city') return buildCity(it, idx);
   if (it.style === 'island') return buildIsland(it, idx);
   if (it.style === 'river') return buildRiver(it, idx);
+  if (it.style === 'lake') return buildLake(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -478,6 +481,79 @@ function buildRiver(it, idx) {   // the river itself: its real course (`path` [[
   const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera looks at the middle of the course, not at the mouth
   return { it, grp, mesh, Hh, R: Math.max(r1 - r0, d1 - d0) * .22, pk: new THREE.Vector3(-cx, Hh, -cz), dot, beam, ring, halo, clouds: [], pts: ptsM, pv, base, stadium: (dist - .8) / 11, el, ang, lift: .052 * dist, solo: 1e9, reveal };   // solo: only the river being told is on screen; all ten return for the outro
 }
+function buildLake(it, idx) {   // the lake itself: its real shoreline (`shape` [[[lon, lat], ...], ...] and island `holes`, see tools/lake_shape.py) as water set into the map at true map scale: sand shore, shallow rim fading to deep blue, islands, forest around it, a few sailing boats
+  const top = it.rank <= 3, seed = idx * 31 + 37, accent = top ? '#ffd24d' : '#7ff0ff', c0 = P(it.lon, it.lat), r = rng(seed);
+  const sst = (x, a, b) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const loc = ring => ring.map(([lo, la]) => { const q = P(lo, la); return [q.x - c0.x, q.z - c0.z]; });
+  const rings = it.shape.map(loc), holes = (it.holes || []).map(loc), all = rings.flat();
+  const bx = all.reduce((b, [x, z]) => [Math.min(b[0], x), Math.min(b[1], z), Math.max(b[2], x), Math.max(b[3], z)], [9e9, 9e9, -9e9, -9e9]);
+  const cx = (bx[0] + bx[2]) / 2, cz = (bx[1] + bx[3]) / 2, half = Math.max(bx[2] - bx[0], bx[3] - bx[1]) / 2;
+  const inRing = (q, x, z) => { let c = false; for (let i = 0, j = q.length - 1; i < q.length; j = i++) { if ((q[i][1] > z) !== (q[j][1] > z) && x < (q[j][0] - q[i][0]) * (z - q[i][1]) / (q[j][1] - q[i][1]) + q[i][0]) c = !c; } return c; };
+  const inside = (x, z) => rings.some(q => inRing(q, x, z)) && !holes.some(q => inRing(q, x, z));
+  const shore = []; for (const q of [...rings, ...holes]) q.forEach((a, i) => shore.push([a, q[(i + 1) % q.length]]));
+  const dShore = (x, z) => { let d = 9e9; for (const [a, b] of shore) { const ux = b[0] - a[0], uz = b[1] - a[1], t = clamp(((x - a[0]) * ux + (z - a[1]) * uz) / (ux * ux + uz * uz || 1)); d = Math.min(d, Math.hypot(x - a[0] - ux * t, z - a[1] - uz * t)); } return d; };
+  const flat = q => { const s = new THREE.Shape(); q.forEach(([x, z], i) => i ? s.lineTo(x, -z) : s.moveTo(x, -z)); return s; };
+  const waterShape = q => { const s = flat(q); for (const h of holes) if (inRing(q, h[0][0], h[0][1])) { const pth = new THREE.Path(); h.forEach(([x, z], i) => i ? pth.lineTo(x, -z) : pth.moveTo(x, -z)); s.holes.push(pth); } return s; };
+  // the lake on the map before (and under) its marker: quiet dark water, so the overview already shows where the lakes are
+  for (const q of rings) { const m = new THREE.Mesh(new THREE.ShapeGeometry(waterShape(q)).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#0d4a8a', roughness: .25, metalness: .35 })); m.position.copy(c0).setY(GROUND + .0015); scene.add(m); }
+  const mesh = new THREE.Group(), SH = new THREE.Color('#45cdf2'), DP = new THREE.Color('#0e56b8');
+  // sand shore: a band along every shoreline (the water covers its inner half)
+  { const wb = clamp(half * .035, .006, .03), pos = []; for (const [a, b] of shore) { const ux = b[0] - a[0], uz = b[1] - a[1], l = Math.hypot(ux, uz) || 1, nx = -uz / l * wb, nz = ux / l * wb, ex = ux / l * wb * .5, ez = uz / l * wb * .5;
+      pos.push(a[0] - ex + nx, 0, a[1] - ez + nz, b[0] + ex + nx, 0, b[1] + ez + nz, b[0] + ex - nx, 0, b[1] + ez - nz, a[0] - ex + nx, 0, a[1] - ez + nz, b[0] + ex - nx, 0, b[1] + ez - nz, a[0] - ex - nx, 0, a[1] - ez - nz); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.computeVertexNormals();
+    const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#f0e2ae', emissive: '#8a7a45', emissiveIntensity: .45, roughness: .8, side: THREE.DoubleSide })); m.position.y = .001; mesh.add(m); }
+  // islands: green, with the sand band as their beach
+  for (const h of holes) { const m = new THREE.Mesh(new THREE.ShapeGeometry(flat(h)).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#3f9a5c', emissive: '#1d5a34', emissiveIntensity: .35, roughness: .85 })); m.position.y = .0005; mesh.add(m); }
+  // water with the exact shoreline (shallow colour) ...
+  const wmat = o => new THREE.MeshStandardMaterial(Object.assign({ roughness: .18, metalness: .3, emissive: '#0a4f9a', emissiveIntensity: .55 }, o));
+  for (const q of rings) { const m = new THREE.Mesh(new THREE.ShapeGeometry(waterShape(q)).rotateX(-Math.PI / 2), wmat({ color: SH })); m.position.y = .002; mesh.add(m); }
+  // ... and a grid on top that darkens with the distance from the shore, so the lake has depth
+  const w = bx[2] - bx[0], h = bx[3] - bx[1], N = 84, nx = Math.max(8, Math.round(N * w / Math.max(w, h))), nz = Math.max(8, Math.round(N * h / Math.max(w, h)));
+  const g = new THREE.PlaneGeometry(w, h, nx, nz).rotateX(-Math.PI / 2).translate(cx, .003, cz), pos = g.attributes.position, dd = new Float32Array(pos.count), col = []; let dmax = 1e-6; const deepPts = [];
+  for (let i = 0; i < pos.count; i++) { const x = pos.getX(i), z = pos.getZ(i); dd[i] = inside(x, z) ? dShore(x, z) : -1; dmax = Math.max(dmax, dd[i]); }
+  for (let i = 0; i < pos.count; i++) { const x = pos.getX(i), z = pos.getZ(i), q = Math.max(0, dd[i]) / dmax, n = fbm(x / half * 6 + 2, z / half * 6 + 2, seed), c = new THREE.Color().lerpColors(SH, DP, sst(q, .0, .55) * (.85 + .3 * (n - .5))); col.push(c.r, c.g, c.b); if (q > .22) deepPts.push([x, z, q]); }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  { const ng = g.toNonIndexed(), np = ng.attributes.position, nc = ng.attributes.color, kp = [], kc = [], cell = Math.max(w / nx, h / nz);
+    for (let i = 0; i < np.count; i += 3) { if (![0, 1, 2].every(k => inside(np.getX(i + k), np.getZ(i + k)) && dShore(np.getX(i + k), np.getZ(i + k)) > cell * .15)) continue; for (let k = 0; k < 3; k++) { kp.push(np.getX(i + k), np.getY(i + k), np.getZ(i + k)); kc.push(nc.getX(i + k), nc.getY(i + k), nc.getZ(i + k)); } }
+    const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(kp, 3)); tg.setAttribute('color', new THREE.Float32BufferAttribute(kc, 3)); tg.computeVertexNormals();
+    mesh.add(new THREE.Mesh(tg, wmat({ vertexColors: true }))); }
+  // optional stylised islets (`islets`: count) for island-filled lakes whose map outline is one sheet of water (Saimaa)
+  const isl = new THREE.MeshStandardMaterial({ color: '#3f9a5c', emissive: '#1d5a34', emissiveIntensity: .35, roughness: .85, flatShading: true });
+  for (let k = 0, n = 0; k < 4000 && n < (it.islets || 0); k++) { const x = bx[0] + r() * w, z = bx[1] + r() * h; if (!inside(x, z)) continue; const d = dShore(x, z), rad = half * (.012 + .022 * r()); if (d < rad * 1.3) continue;
+    const m = new THREE.Mesh(new THREE.ConeGeometry(rad, rad * .5, 7), isl); m.scale.set(1 + r() * .9, 1, 1); m.rotation.y = r() * 3.14; m.position.set(x, .003 + rad * .25, z); mesh.add(m); n++; }
+  // forest around the shore and on the islands
+  { const th = clamp(half * .05, .012, .034), band = Math.max(.03, half * .13), cum = []; let L = 0; for (const [a, b] of shore) { L += Math.hypot(b[0] - a[0], b[1] - a[1]); cum.push(L); }
+    const list = [], m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion();
+    for (let k = 0; k < 2600 && list.length < 520; k++) { const u = r() * L, e = shore[cum.findIndex(c => c >= u)], t = r(), ux = e[1][0] - e[0][0], uz = e[1][1] - e[0][1], l = Math.hypot(ux, uz) || 1, off = (.012 + band * r() * r()) * (r() > .5 ? 1 : -1);
+      const x = e[0][0] + ux * t - uz / l * off, z = e[0][1] + uz * t + ux / l * off; if (inside(x, z) || dShore(x, z) < .008) continue;
+      const hh = th * (.6 + .8 * r()); list.push(m4.clone().compose(new THREE.Vector3(x, 0, z), q4, new THREE.Vector3(hh * .42, hh, hh * .42))); }
+    const im = new THREE.InstancedMesh(new THREE.ConeGeometry(1, 1, 5).translate(0, .5, 0), new THREE.MeshStandardMaterial({ color: '#2c8a57', emissive: '#12402a', emissiveIntensity: .4, roughness: .9, flatShading: true }), list.length);
+    list.forEach((m, i) => im.setMatrixAt(i, m)); mesh.add(im); }
+  // sailing boats and glints on the deep water
+  const boats = [], glints = [], bs = clamp(half * .05, .014, .04), white = new THREE.MeshStandardMaterial({ color: '#ffffff', emissive: '#cfe9ff', emissiveIntensity: .6, roughness: .5, flatShading: true });
+  for (let k = 0; k < 6 && deepPts.length; k++) { const [x, z] = deepPts[Math.floor(r() * deepPts.length)], b = new THREE.Group();
+    const hull = new THREE.Mesh(new THREE.BoxGeometry(bs * 1.1, bs * .16, bs * .34), white); hull.position.y = bs * .08; b.add(hull);
+    const sail = new THREE.Mesh(new THREE.ConeGeometry(bs * .36, bs * 1.15, 3), white); sail.position.y = bs * .74; sail.scale.z = .25; b.add(sail);
+    b.position.set(x, .004, z); b.rotation.y = r() * 6.28; b.userData = { x, z, a: r() * 6.28, sp: (.25 + r() * .3) * (r() > .5 ? 1 : -1), rad: Math.min(dShore(x, z) * .5, bs * 1.6) }; mesh.add(b); boats.push(b); }
+  for (let k = 0; k < 14 && deepPts.length; k++) { const [x, z] = deepPts[Math.floor(r() * deepPts.length)], s = sprite('#ffffff', 0); s.position.set(x, .012, z); s.scale.setScalar(clamp(half * .09, .03, .1)); s.userData = r() * 6.28; mesh.add(s); glints.push(s); }
+  const tick = t => { boats.forEach(b => { const d = b.userData, a = d.a + t * d.sp; b.position.set(d.x + Math.cos(a) * d.rad, .004, d.z + Math.sin(a) * d.rad); b.rotation.y = -a - Math.PI / 2 * Math.sign(d.sp); }); glints.forEach(s => { s.material.opacity = .75 * Math.pow(Math.max(0, Math.sin(t * 2.3 + s.userData)), 6); }); };
+  // glowing shoreline, coloured by rank
+  const lp = []; for (const q of rings) q.forEach((a, i) => { const b = q[(i + 1) % q.length]; lp.push(new THREE.Vector3(a[0], .005, a[1]), new THREE.Vector3(b[0], .005, b[1])); });
+  mesh.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(lp), new THREE.LineBasicMaterial({ color: accent, transparent: true, opacity: .95 })));
+  const grp = new THREE.Group(); grp.add(mesh); grp.position.copy(c0).setY(GROUND + .003);
+  const Hh = .03;
+  const dot = sprite(accent, 1); dot.position.set(cx, Hh, cz); dot.visible = false; grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.set(cx, Hh, cz); beam.visible = false; grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.set(cx, .03, cz); grp.add(ring);
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(cx, .05, cz); halo.material.depthTest = false; grp.add(halo);
+  const r2 = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r2() * 6.28, sp = .25 + r2() * .9; pv.push([Math.cos(a) * sp, .5 + r2() * 1.6, Math.sin(a) * sp, r2()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); pts.position.set(cx, 0, cz); grp.add(pts);
+  scene.add(grp);
+  const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera looks at the middle of the lake, not at the lookup point
+  const dist = Math.max(6.8 * h, 5 * w, 2.4) * (it.fit || 1);   // camera distance that fits the lake into the free window between the rank number and the name card (`fit` > 1 = further away)
+  return { it, grp, mesh, Hh, R: half * .8, pk: new THREE.Vector3(0, Hh, 0), dot, beam, ring, halo, clouds: [], pts, pv, base, stadium: (dist - .8) / 11, el: .8, ang: Math.PI / 2, lift: .058 * dist, solo: 2.4, tick, flat: true };   // seen from the south, north up, like the rivers; bright neighbours hide while one is on screen (their quiet map outline stays)
+}
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)
 const teasers = ep.items.map(it => { const s = sprite('#7ff0ff', 0); s.position.copy(P(it.lon, it.lat)).setY(GROUND + .1); scene.add(s); return s; });
@@ -565,6 +641,8 @@ function frame(t) {
     const sg = segs[k + 1], lu = t - sg.start, a = prog(lu, .28, .8), up = lu < 0 ? 0 : eback(a);
     m.grp.visible = lu > .2 && !(m.solo && s.kind === 'item' && k !== s.item && m.base.distanceTo(mts[s.item].base) < m.solo);   // solo: wide markers (bridges) hide while a close neighbour is on screen
     m.mesh.scale.set(lerp(.55, 1, eout(a)), Math.max(.001, up), lerp(.55, 1, eout(a)));
+    if (m.flat) { const e = eout(prog(lu, .28, .9)); m.mesh.scale.set(1, Math.max(.001, e), 1); m.mesh.position.y = (1 - e) * -.02; }   // lakes are not scaled sideways: the shoreline stays on the map and the scene rises into it
+    if (m.tick) m.tick(t);
     if (m.reveal) { m.mesh.scale.set(1, 1, 1); m.reveal(lu < 0 ? 0 : eio(prog(lu, .3, 1.7)), t); }   // rivers are not scaled up: they run from source to mouth
     const cur = k === s.item && s.kind === 'item';
     const g = eout(prog(lu, .75, .5)), pulse = .75 + .25 * Math.sin(t * 5 + k);

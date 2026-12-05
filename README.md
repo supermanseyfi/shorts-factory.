@@ -50,7 +50,11 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   ribbon on the map at true map scale, drawn from source to mouth with light running downstream; needs a per-item `path` [[lon, lat], ...]
   from source to mouth, made with `tools/river_path.py` from Natural Earth's river centrelines; `lat`/`lon` are the mouth, where the outro pin
   lands; viewed north-up unless `camAngle` is set, optional `fit` (>1 = camera further away); only the river being told is on screen and all
-  ten return for the outro; use `map.highlight: "all"`, `map.frame` and `map.outro: "overview"`; see episode 042) are purpose-built markers: prefer a marker that looks like the
+  ten return for the outro; use `map.highlight: "all"`, `map.frame` and `map.outro: "overview"`; see episode 042) and `lake` (the lake's real shoreline as water set into the map at true map scale: sand shore, shallow rim fading to deep blue, real islands, forest around it and a few sailing boats;
+  needs a per-item `shape` [[[lon, lat], ...], ...] and optional `holes` (islands), made with `tools/lake_shape.py` from Natural Earth's lake polygons, which can also clip a
+  lake system down to the lake being ranked; `lat`/`lon` are the centre of the outline; optional `islets` (count) scatters stylised islets over island-filled lakes that the map
+  data draws as one sheet of water (Saimaa), optional `fit` (>1 = camera further away); viewed north-up; every lake is on the map as quiet dark water from the start and
+  bright neighbours hide while one is on screen; highlight the lakes' countries, set `map.frame` and `map.outro: "overview"`; see episode 044) are purpose-built markers: prefer a marker that looks like the
   subject over a plain `column`, and add a new one to template/ranking-map/main.js when a topic needs it.
   Optional per-item `camAngle` (radians) overrides where the camera orbit starts, e.g. 2.5 to look inland (east)
   from an item on the west coast instead of out over the empty ocean (see episode 035, Columbia River).
