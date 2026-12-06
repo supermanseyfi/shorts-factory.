@@ -1,0 +1,178 @@
+{
+ "id": "045-usa-10-highest-state-high-points",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -128,
+   42
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 1.5,
+  "frame": [
+   -180,
+   12,
+   -92,
+   68
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S 10",
+  "HIGHEST",
+  "STATE PEAKS"
+ ],
+ "series": "10 HIGHEST STATE HIGH POINTS",
+ "unit": "ft",
+ "metersPerUnit": 0.3048,
+ "barMin": 12000,
+ "hook": {
+  "say": "The ten highest state high points in America, ranked. One is a tropical island!"
+ },
+ "outro": {
+  "say": "How high is your state? Comment below!"
+ },
+ "outroLines": [
+  "HOW HIGH IS YOUR STATE?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Granite Peak",
+   "sub": "MONTANA · BEARTOOTH MOUNTAINS",
+   "value": 12807,
+   "lat": 45.1634,
+   "lon": -109.808,
+   "style": "jagged",
+   "radius": 0.68,
+   "fact": "A brutally hard climb",
+   "say": "Number ten: Montana's Granite Peak, a brutal climb. 12807 feet.",
+   "cap": "Number ten: Montana's Granite Peak, a brutal climb. 12,807 feet."
+  },
+  {
+   "rank": 9,
+   "name": "Boundary Peak",
+   "sub": "NEVADA · WHITE MOUNTAINS",
+   "value": 13147,
+   "lat": 37.8462,
+   "lon": -118.3513,
+   "style": "jagged",
+   "radius": 0.68,
+   "fact": "Under a mile from California",
+   "say": "Nine: Nevada's Boundary Peak, right on the state line. 13147 feet.",
+   "cap": "Nine: Nevada's Boundary Peak, right on the state line. 13,147 feet."
+  },
+  {
+   "rank": 8,
+   "name": "Wheeler Peak",
+   "sub": "NEW MEXICO · SANGRE DE CRISTO",
+   "value": 13167,
+   "lat": 36.5569,
+   "lon": -105.4169,
+   "style": "massif",
+   "radius": 0.68,
+   "fact": "High above Taos",
+   "say": "Eight: New Mexico's Wheeler Peak, above Touss. 13167 feet.",
+   "cap": "Eight: New Mexico's Wheeler Peak, above Taos. 13,167 feet."
+  },
+  {
+   "rank": 7,
+   "name": "Kings Peak",
+   "sub": "UTAH · UINTA MOUNTAINS",
+   "value": 13534,
+   "lat": 40.7764,
+   "lon": -110.3729,
+   "style": "jagged",
+   "radius": 0.68,
+   "fact": "Deep in the Uinta wilderness",
+   "say": "Seven: Utah's Kings Peak, in the Uinta wilderness. 13534 feet.",
+   "cap": "Seven: Utah's Kings Peak, in the Uinta wilderness. 13,534 feet."
+  },
+  {
+   "rank": 6,
+   "name": "Mauna Kea",
+   "sub": "HAWAII · BIG ISLAND",
+   "value": 13803,
+   "lat": 19.8207,
+   "lon": -155.4681,
+   "style": "volcano",
+   "radius": 0.52,
+   "fact": "A volcano with tropical snow",
+   "say": "Six: Hawaii's Mao-nah Kay-ah, with tropical snow. 13803 feet.",
+   "cap": "Six: Hawaii's Mauna Kea, with tropical snow. 13,803 feet.",
+   "camAngle": 1.3
+  },
+  {
+   "rank": 5,
+   "name": "Gannett Peak",
+   "sub": "WYOMING · WIND RIVER RANGE",
+   "value": 13809,
+   "lat": 43.1842,
+   "lon": -109.6542,
+   "style": "jagged",
+   "radius": 0.68,
+   "fact": "Just six feet higher",
+   "say": "Five: Wyoming's Gannett Peak, six feet higher. 13809 feet.",
+   "cap": "Five: Wyoming's Gannett Peak, six feet higher. 13,809 feet."
+  },
+  {
+   "rank": 4,
+   "name": "Mount Rainier",
+   "sub": "WASHINGTON · CASCADE RANGE",
+   "value": 14410,
+   "lat": 46.8528,
+   "lon": -121.7603,
+   "style": "volcano",
+   "radius": 0.68,
+   "fact": "A volcano wrapped in glaciers",
+   "say": "Four: Washington's Mount Ray-neer, wrapped in glaciers. 14410 feet.",
+   "cap": "Four: Washington's Mount Rainier, wrapped in glaciers. 14,410 feet."
+  },
+  {
+   "rank": 3,
+   "name": "Mount Elbert",
+   "sub": "COLORADO · SAWATCH RANGE",
+   "value": 14440,
+   "lat": 39.1178,
+   "lon": -106.4453,
+   "style": "massif",
+   "radius": 0.68,
+   "fact": "The top of the Rockies",
+   "say": "Three: Colorado's Mount Elbert, top of the Rockies. 14440 feet.",
+   "cap": "Three: Colorado's Mount Elbert, top of the Rockies. 14,440 feet."
+  },
+  {
+   "rank": 2,
+   "name": "Mount Whitney",
+   "sub": "CALIFORNIA · SIERRA NEVADA",
+   "value": 14505,
+   "lat": 36.5786,
+   "lon": -118.292,
+   "style": "jagged",
+   "radius": 0.68,
+   "fact": "Tallest in the lower 48",
+   "say": "Two: California's Mount Whitney, tallest in the lower forty-eight. 14505 feet.",
+   "cap": "Two: California's Mount Whitney, tallest in the lower forty-eight. 14,505 feet."
+  },
+  {
+   "rank": 1,
+   "name": "Denali",
+   "sub": "ALASKA · ALASKA RANGE",
+   "value": 20310,
+   "lat": 63.069,
+   "lon": -151.0063,
+   "style": "massif",
+   "radius": 0.8,
+   "fact": "5,805 ft above the rest",
+   "say": "And number one: Alaska's Denali! 20310 feet, almost six thousand above the rest.",
+   "cap": "And number one: Alaska's Denali! 20,310 feet, almost six thousand above the rest."
+  }
+ ]
+}

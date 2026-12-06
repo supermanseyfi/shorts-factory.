@@ -1,0 +1,169 @@
+{
+ "id": "046-usa-10-longest-suspension-bridges",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -134,
+   23,
+   -58,
+   50
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "USA: 10 LONGEST",
+  "SUSPENSION",
+  "BRIDGES"
+ ],
+ "series": "AMERICA'S 10 LONGEST SUSPENSION BRIDGES",
+ "unit": "ft",
+ "barMin": 1500,
+ "spanPow": 0.6,
+ "hook": {
+  "say": "America's ten longest suspension bridges, ranked. And no, the Golden Gate is not number one!"
+ },
+ "outro": {
+  "say": "Which ones have you crossed? Comment below!"
+ },
+ "outroLines": [
+  "WHICH HAVE YOU CROSSED?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Walt Whitman Bridge",
+   "sub": "DELAWARE RIVER · PHILADELPHIA",
+   "value": 2000,
+   "lat": 39.905,
+   "lon": -75.13,
+   "style": "bridge",
+   "fact": "Named for the poet",
+   "say": "Number ten: Philadelphia's Walt Whitman Bridge, named for the poet. Two-thousand feet.",
+   "cap": "Number ten: Philadelphia's Walt Whitman Bridge, named for the poet. 2,000 feet."
+  },
+  {
+   "rank": 9,
+   "name": "Delaware Memorial Bridge",
+   "sub": "DELAWARE · NEW JERSEY",
+   "value": 2150,
+   "lat": 39.689,
+   "lon": -75.518,
+   "style": "bridge",
+   "fact": "Twin bridges, side by side",
+   "say": "Nine: the Delaware Memorial Bridge, twin bridges side by side. Twenty-one-fifty feet.",
+   "cap": "Nine: the Delaware Memorial Bridge, twin bridges side by side. 2,150 feet."
+  },
+  {
+   "rank": 8,
+   "name": "Bronx-Whitestone Bridge",
+   "sub": "EAST RIVER · NEW YORK CITY",
+   "value": 2300,
+   "lat": 40.801,
+   "lon": -73.829,
+   "style": "bridge",
+   "fact": "Queens to the Bronx",
+   "say": "Eight: the Bronx-Whitestone Bridge, from Queens to the Bronx. Twenty-three-hundred feet.",
+   "cap": "Eight: the Bronx-Whitestone Bridge, from Queens to the Bronx. 2,300 feet."
+  },
+  {
+   "rank": 7,
+   "name": "Bay Bridge",
+   "sub": "SAN FRANCISCO–OAKLAND · CALIFORNIA",
+   "value": 2310,
+   "lat": 37.798,
+   "lon": -122.378,
+   "style": "bridge",
+   "fact": "San Francisco's other giant",
+   "say": "Seven: the Bay Bridge, San Francisco's other giant. Twenty-three-ten feet.",
+   "cap": "Seven: the Bay Bridge, San Francisco's other giant. 2,310 feet."
+  },
+  {
+   "rank": 6,
+   "name": "Alfred Zampa Bridge",
+   "sub": "CARQUINEZ STRAIT · CALIFORNIA",
+   "value": 2388,
+   "lat": 38.061,
+   "lon": -122.226,
+   "style": "bridge",
+   "fact": "Named for an ironworker",
+   "say": "Six: the Alfred Zampa Bridge, named for an ironworker. Twenty-three-eighty-eight feet.",
+   "cap": "Six: the Alfred Zampa Bridge, named for an ironworker. 2,388 feet."
+  },
+  {
+   "rank": 5,
+   "name": "Tacoma Narrows Bridge",
+   "sub": "PUGET SOUND · WASHINGTON",
+   "value": 2800,
+   "lat": 47.268,
+   "lon": -122.551,
+   "style": "bridge",
+   "fact": "Where Galloping Gertie fell",
+   "say": "Five: the Tacoma Narrows, where Galloping Gertie once collapsed. Twenty-eight-hundred feet.",
+   "cap": "Five: the Tacoma Narrows, where Galloping Gertie once collapsed. 2,800 feet."
+  },
+  {
+   "rank": 4,
+   "name": "George Washington Bridge",
+   "sub": "HUDSON RIVER · NEW YORK–NEW JERSEY",
+   "value": 3500,
+   "lat": 40.8517,
+   "lon": -73.9527,
+   "style": "bridge",
+   "fact": "The world's busiest bridge",
+   "say": "Four: the George Washington Bridge, the busiest bridge in the world. Thirty-five-hundred feet.",
+   "cap": "Four: the George Washington Bridge, the busiest bridge in the world. 3,500 feet."
+  },
+  {
+   "rank": 3,
+   "name": "Mackinac Bridge",
+   "sub": "STRAITS OF MACKINAC · MICHIGAN",
+   "value": 3800,
+   "lat": 45.817,
+   "lon": -84.728,
+   "style": "bridge",
+   "fact": "Joins Michigan's two peninsulas",
+   "say": "Three: the Mack-in-aw Bridge, joining Michigan's two peninsulas. Thirty-eight-hundred feet.",
+   "cap": "Three: the Mackinac Bridge, joining Michigan's two peninsulas. 3,800 feet.",
+   "color": "#f1ead6"
+  },
+  {
+   "rank": 2,
+   "name": "Golden Gate Bridge",
+   "sub": "SAN FRANCISCO · CALIFORNIA",
+   "value": 4200,
+   "lat": 37.8199,
+   "lon": -122.4783,
+   "style": "bridge",
+   "fact": "Only second since 1964",
+   "say": "Two: the Golden Gate! Yes, only second. Forty-two-hundred feet.",
+   "cap": "Two: the Golden Gate! Yes, only second. 4,200 feet.",
+   "color": "#c8402e"
+  },
+  {
+   "rank": 1,
+   "name": "Verrazzano-Narrows",
+   "sub": "STATEN ISLAND–BROOKLYN · NEW YORK",
+   "value": 4260,
+   "lat": 40.6066,
+   "lon": -74.0447,
+   "style": "bridge",
+   "fact": "Just 60 ft longer",
+   "say": "And number one: New York's Vair-uh-zah-no-Narrows Bridge! 4260 feet, just sixty feet longer.",
+   "cap": "And number one: New York's Verrazzano-Narrows Bridge! 4,260 feet, just sixty feet longer."
+  }
+ ]
+}

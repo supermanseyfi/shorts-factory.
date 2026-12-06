@@ -293,7 +293,7 @@ function buildDam(it, idx) {   // concrete arch dam in a rock gorge with its res
 }
 function buildBridge(it, idx) {   // suspension bridge over its own strait: two towers, sagging main cables, hangers, deck; span length is proportional to the value
   const Rt = it.radius || .3, top = it.rank <= 3, seed = idx * 31 + 17, accent = top ? '#ffd24d' : '#7ff0ff';
-  const L = 1.9 * Rt * it.value / MAXV, S = .27 * L, Ht = .2 * L, yd = .06 * L, wd = .05 * L, Rd = L / 2 + S + .05;
+  const L = 1.9 * Rt * Math.pow(it.value / MAXV, ep.spanPow || 1),   /* spanPow < 1 keeps short spans readable when the longest is over twice the shortest */ S = .27 * L, Ht = .2 * L, yd = .06 * L, wd = .05 * L, Rd = L / 2 + S + .05;
   const sst = (x, a, b) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
   const mesh = new THREE.Group();
   // round diorama: water channel under the main span, a bank at each end (plane corners are pulled onto the circle)
