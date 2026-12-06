@@ -57,9 +57,9 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 tallest active volcanoes in the USA — not built on 2026-12-05: the order depends on definitions that need the owner's call (Bona vs Churchill as the vent of the White River Ash; Shasta 14,179 ft vs Wrangell 14,163 ft swap places with the datum; whether Mammoth Mountain and the San Francisco volcanic field count)
 - [x] The 10 longest suspension bridge spans in the world — 037-world-10-longest-suspension-bridges (main span, bridges open to traffic on 2026-11-28; China's Yanji Yangtze River Bridge, 1,860 m, passed acceptance in Sept 2026 but no opening was confirmed, so it is left out — it will be #3 once open; new `bridge` marker style)
 - [x] The 10 tallest dams in the USA — 043-usa-10-tallest-dams (height from foundation, as in Wikipedia's list of tallest dams in the United States and the owners' figures; Oroville rounded to 770 ft from 770.5; Glen Canyon at Reclamation's 710 ft structural height; Grand Coulee and Seven Oaks, both 550 ft, are tied for #11; dam marker gained `kind`: gravity / embankment)
-- [ ] The 10 highest cities in the USA by elevation (incorporated places over 100,000 people; style: city)
+- [ ] The 10 highest cities in the USA by elevation (incorporated places over 100,000 people; style: city) — passed over on 2026-12-06: at this threshold about eight of the ten are Colorado Front Range cities around Denver (plus Albuquerque and Rio Rancho), so it makes a weak map; consider one city per state, or a higher population cut-off
 - [ ] The 10 highest major cities in the world (metro areas over 1 million people; style: city)
-- [ ] The 10 largest lakes in Africa (style: lake)
+- [x] The 10 largest lakes in Africa — 047-africa-10-largest-lakes (natural lakes only, so the reservoirs Volta 8,502 km², Kariba 5,580 and Nasser 5,250 are not ranked; typical open-water areas, not flood maxima: Victoria at 68,800 km² (ILEC, FAO; Britannica 69,484; Natural Earth's outline measures 67,300) although Wikipedia now gives 59,947; Rukwa at Britannica's "about 2,600" although Wikipedia's lists give 5,615-5,760, its highest recorded stand, which would make it #5; Bangweulu at its 3,000 km² of permanent open water, not the 15,000 km² with swamps; Albert 5,590 though some give 5,300; Mweru 5,120 though Britannica gives 4,920; Tana 3,200 though Britannica gives 3,673; Lake Edward, 2,325 km², is #11 and Lake Chad, about 1,350 today, no longer makes the list)
 - [ ] The 10 largest islands in Türkiye (style: island)
 - [ ] The 10 largest islands in Greece (style: island)
 - [ ] The 10 largest islands in the Caribbean (style: island)
@@ -69,3 +69,6 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 deepest canyons in the USA
 - [ ] The 10 largest lakes in the Alps (style: lake)
 - [ ] The 10 largest lakes in Canada (style: lake)
+- [ ] The 10 largest lakes in Asia (style: lake)
+- [ ] The 10 largest islands in Japan (style: island)
+- [ ] The 10 largest islands in the USA (style: island)
