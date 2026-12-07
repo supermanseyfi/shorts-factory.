@@ -1,0 +1,173 @@
+{
+ "id": "048-world-10-highest-big-cities",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   0,
+   10
+  ],
+  "highlight": [
+   "484",
+   "887",
+   "156",
+   "604",
+   "231",
+   "068",
+   "170",
+   "218"
+  ],
+  "scale": 0.12,
+  "frame": [
+   -128,
+   -32,
+   112,
+   50
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "THE WORLD'S",
+  "10 HIGHEST",
+  "BIG CITIES"
+ ],
+ "series": "THE WORLD'S 10 HIGHEST BIG CITIES",
+ "unit": "m",
+ "barMin": 2000,
+ "hook": {
+  "say": "The ten highest big cities on Earth, each over a million people. Number one is 3.6 kilometers up!"
+ },
+ "outro": {
+  "say": "Could you live this high? Comment below!"
+ },
+ "outroLines": [
+  "COULD YOU LIVE THIS HIGH?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Mexico City",
+   "sub": "MEXICO",
+   "value": 2240,
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "style": "city",
+   "fact": "Over 21 million people",
+   "say": "Number ten: Mexico City, home to over 21 million people. 2240 meters.",
+   "cap": "Number ten: Mexico City, home to over 21 million people. 2,240 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Sanaa",
+   "sub": "YEMEN",
+   "value": 2250,
+   "lat": 15.3694,
+   "lon": 44.191,
+   "style": "city",
+   "fact": "Ancient tower houses",
+   "say": "Nine: Sah-nah, city of ancient tower houses. 2250 meters.",
+   "cap": "Nine: Sanaa, city of ancient tower houses. 2,250 meters."
+  },
+  {
+   "rank": 8,
+   "name": "Xining",
+   "sub": "CHINA",
+   "value": 2275,
+   "lat": 36.6171,
+   "lon": 101.7782,
+   "style": "city",
+   "fact": "Gateway to the Tibetan Plateau",
+   "say": "Eight: Shee-ning, gateway to the Tibetan Plateau. 2275 meters.",
+   "cap": "Eight: Xining, gateway to the Tibetan Plateau. 2,275 meters."
+  },
+  {
+   "rank": 7,
+   "name": "Arequipa",
+   "sub": "PERU",
+   "value": 2335,
+   "lat": -16.409,
+   "lon": -71.5375,
+   "style": "city",
+   "fact": "White city under a volcano",
+   "say": "Seven: Ah-reh-kee-pah, a white city under a volcano. 2335 meters.",
+   "cap": "Seven: Arequipa, a white city under a volcano. 2,335 meters."
+  },
+  {
+   "rank": 6,
+   "name": "Addis Ababa",
+   "sub": "ETHIOPIA",
+   "value": 2355,
+   "lat": 9.03,
+   "lon": 38.74,
+   "style": "city",
+   "fact": "Its name means New Flower",
+   "say": "Six: Addis Ababa, meaning New Flower. 2355 meters.",
+   "cap": "Six: Addis Ababa, meaning New Flower. 2,355 meters."
+  },
+  {
+   "rank": 5,
+   "name": "Cochabamba",
+   "sub": "BOLIVIA",
+   "value": 2570,
+   "lat": -17.3895,
+   "lon": -66.1568,
+   "style": "city",
+   "fact": "City of Eternal Spring",
+   "say": "Five: Coh-chah-bahm-bah, City of Eternal Spring. 2570 meters.",
+   "cap": "Five: Cochabamba, City of Eternal Spring. 2,570 meters."
+  },
+  {
+   "rank": 4,
+   "name": "Bogotá",
+   "sub": "COLOMBIA",
+   "value": 2640,
+   "lat": 4.711,
+   "lon": -74.0721,
+   "style": "city",
+   "fact": "Nearly 8 million people",
+   "say": "Four: Bogota, home to nearly 8 million. 2640 meters.",
+   "cap": "Four: Bogotá, home to nearly 8 million. 2,640 meters."
+  },
+  {
+   "rank": 3,
+   "name": "Toluca",
+   "sub": "MEXICO",
+   "value": 2660,
+   "lat": 19.2826,
+   "lon": -99.6557,
+   "style": "city",
+   "fact": "North America's highest big city",
+   "say": "Three: Toluca, North America's highest big city. 2660 meters.",
+   "cap": "Three: Toluca, North America's highest big city. 2,660 meters."
+  },
+  {
+   "rank": 2,
+   "name": "Quito",
+   "sub": "ECUADOR",
+   "value": 2850,
+   "lat": -0.1807,
+   "lon": -78.4678,
+   "style": "city",
+   "fact": "25 km from the Equator",
+   "say": "Two: Kee-toe, 25 kilometers from the Equator. 2850 meters.",
+   "cap": "Two: Quito, 25 kilometers from the Equator. 2,850 meters."
+  },
+  {
+   "rank": 1,
+   "name": "La Paz",
+   "sub": "BOLIVIA",
+   "value": 3640,
+   "lat": -16.4897,
+   "lon": -68.1193,
+   "style": "city",
+   "fact": "Cable cars climb even higher",
+   "say": "And number one: Lah Pahz, Bolivia! 3640 meters, and its cable cars climb even higher.",
+   "cap": "And number one: La Paz, Bolivia! 3,640 meters, and its cable cars climb even higher."
+  }
+ ]
+}
