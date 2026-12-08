@@ -33,6 +33,9 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   Optional `map.frame` [lonMin, latMin, lonMax, latMax] frames the hook overview on a region instead of the whole
   highlighted country, and `map.outroZoom` (>1) pulls the outro camera back; use both with `map.scale` 2-3 when the
   items are clustered in a small part of a big country (see episode 002, Alaska).
+  Optional `map.detail` (e.g. "data/coast-792.json", made with `tools/coast_detail.py` from a geoBoundaries ADM0 file) swaps a country's
+  Natural Earth polygons for a detailed coastline, so islands too small for the 50m map data exist and can be `island` markers; use it
+  with `map.scale` ~12 when the islands are only a few kilometres across (see episode 049, Türkiye's islands).
   `map.outro: "overview"` ends on the top-down hook view instead of the low fly-out: use it when the items span a
   wide map (see episode 004, USA cities at `map.scale` 0.5).
 - `items` (exactly the ranking, worst -> best): `rank, name, sub, value, lat, lon, style, fact, say, cap`.
@@ -62,6 +65,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   (`python3 engine/tts.py --phonemes "Soop-hahn"` prints how it will be pronounced). Write numbers as digits.
 - `metersPerUnit`: set 0.3048 when `unit` is "ft" so 3D mountain shapes and snow lines still use metres.
 - `heightPow` (columns only, e.g. 0.5): compresses column heights when the biggest value dwarfs the rest.
+- `decimals` (e.g. 1): values under 100 are shown with that many decimals (6.7 km²); larger values stay whole numbers.
 - `barMin`: left end of the value bar. `voice.speed`: raise (max ~1.25) until the video is 55-62 s.
 
 ## Rules for every episode

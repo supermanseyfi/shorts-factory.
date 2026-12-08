@@ -439,7 +439,7 @@ function buildIsland(it, idx) {   // the island itself: its real coastline from 
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); pts.position.set(cx, 0, cz); grp.add(pts);
   scene.add(grp);
   const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera orbits the middle of the island, not the lookup point
-  return { it, grp, mesh, Hh, R: half * .8, pk: new THREE.Vector3(pk.x - cx, pk.y, pk.z - cz), dot, beam, ring, halo, clouds: [], pts, pv, base, stadium: Math.max(.16, Math.max((bx[2] - bx[0]) / 2, (bx[3] - bx[1]) / 2 * 1.3) * (it.fit || .8)), el: .72, lift: half * .4, solo: 2.6 };   // tall north-south islands need more distance than wide ones in a vertical frame
+  return { it, grp, mesh, Hh, R: half * .8, pk: new THREE.Vector3(pk.x - cx, pk.y, pk.z - cz), dot, beam, ring, halo, clouds: [], pts, pv, base, stadium: Math.max(.16, Math.max((bx[2] - bx[0]) / 2, (bx[3] - bx[1]) / 2 * 1.3) * (it.fit || .8)), el: .72, lift: Math.max(half * .4, (bx[3] - bx[1]) / 2 * .75), solo: 2.6 };   // tall north-south islands need more distance than wide ones in a vertical frame
 }
 function buildRiver(it, idx) {   // the river itself: its real course (`path` [[lon, lat], ...] source -> mouth, see tools/river_path.py) as a glowing ribbon on the map at true map scale, widening towards the mouth, drawn from source to mouth with light running downstream
   const top = it.rank <= 3, accent = top ? '#ffd24d' : '#7ff0ff', c0 = P(it.lon, it.lat);   // lat/lon = the mouth (the outro pin lands there)
@@ -606,9 +606,9 @@ $('title').innerHTML = ep.title.map((l, k) => `<div style="font-size:${Math.min(
 $('outro').innerHTML = ep.outroLines.map((l, k) => `<div style="font-size:${Math.min(k ? 70 : 100, (k ? 1000 : 1200) / l.length)}px">${l}</div>`).join('');
 $('pins').innerHTML = ep.items.map(i => `<div class="pin ${i.rank <= 3 ? 'g' : ''}">${i.rank}</div>`).join('');
 const pinEls = [...document.querySelectorAll('.pin')];
-const BMIN = ep.barMin || 0, fmt = n => Math.round(n).toLocaleString(LOC);
+const BMIN = ep.barMin || 0, DEC = ep.decimals || 0, fmt = n => DEC && n < 100 ? n.toLocaleString(LOC, { minimumFractionDigits: DEC, maximumFractionDigits: DEC }) : Math.round(n).toLocaleString(LOC);   // `decimals`: 1 shows values under 100 as 6.7 (small islands)
 { let step = Math.pow(10, Math.floor(Math.log10(MAXV - BMIN))); if ((MAXV - BMIN) / step < 3) step /= 2; const tk = []; for (let v = Math.ceil((BMIN + step * .2) / step) * step; v <= MAXV; v += step) tk.push(v);
-  $('bar').insertAdjacentHTML('beforeend', tk.map(v => `<span style="left:${(v - BMIN) / (MAXV - BMIN) * 100}%">${v >= 1e6 ? v / 1e6 + 'M' : v >= 1e5 ? v / 1e3 + 'K' : fmt(v)}</span>`).join('')); }
+  $('bar').insertAdjacentHTML('beforeend', tk.map(v => `<span style="left:${(v - BMIN) / (MAXV - BMIN) * 100}%">${v >= 1e6 ? v / 1e6 + 'M' : v >= 1e5 ? v / 1e3 + 'K' : Number.isInteger(v) ? v.toLocaleString(LOC) : fmt(v)}</span>`).join('')); }
 const set = (el, o, tf) => { el.style.opacity = o; if (tf !== undefined) el.style.transform = tf; };
 // caption chunks
 const chunks = [];

@@ -15,6 +15,14 @@ for (const f of fc.features) {
     out.push({ id: f.id, name: f.properties.name, ring: ring.map(([x, y]) => [+x.toFixed(3), +y.toFixed(3)]) });
   }
 }
+if (ep.map.detail) {   // detailed coastline for one or more countries (tools/coast_detail.py): replaces their Natural Earth polygons, so small islands missing from the 50m data exist and can be `island` markers
+  const det = JSON.parse(fs.readFileSync(ep.map.detail));
+  for (const [id, rings] of Object.entries(det)) {
+    const name = (out.find(o => o.id === id) || {}).name || id;
+    for (let i = out.length - 1; i >= 0; i--) if (out[i].id === id) out.splice(i, 1);
+    for (const ring of rings) out.push({ id, name, ring });
+  }
+}
 fs.mkdirSync('build', { recursive: true });
 fs.writeFileSync('build/map.json', JSON.stringify(out));
 console.log(out.length, 'map polygons');
