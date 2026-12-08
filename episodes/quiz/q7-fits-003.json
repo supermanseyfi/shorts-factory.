@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-003",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "A US state is hiding inside each of these countries. Can you name all five?"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Ukraine?",
+   "say": "Which US state is hiding inside Ukraine?",
+   "options": [
+    "Wyoming",
+    "New Mexico",
+    "Michigan",
+    "Utah"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:804",
+     "s:56"
+    ],
+    "d": [
+     114,
+     -38
+    ]
+   },
+   "areas": {
+    "state": 253335,
+    "country": 603550
+   },
+   "fact": "Ukraine is more than twice the size of Wyoming.",
+   "sayAnswer": "Wyoming! Ukraine is more than twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Switzerland?",
+   "say": "Which US state is hiding inside Switzerland?",
+   "options": [
+    "South Carolina",
+    "Delaware",
+    "Rhode Island",
+    "Massachusetts"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:756",
+     "s:25"
+    ],
+    "d": [
+     80,
+     1
+    ]
+   },
+   "areas": {
+    "state": 27336,
+    "country": 41291
+   },
+   "fact": "Massachusetts would fill about two thirds of Switzerland.",
+   "sayAnswer": "Massachusetts! It would fill about two thirds of Switzerland.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Thailand?",
+   "say": "Which US state is hiding inside Thailand?",
+   "options": [
+    "Colorado",
+    "Oregon",
+    "Michigan",
+    "Nevada"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:764",
+     "s:41"
+    ],
+    "d": [
+     33,
+     -333
+    ]
+   },
+   "areas": {
+    "state": 254799,
+    "country": 513120
+   },
+   "fact": "Thailand is about twice the size of Oregon.",
+   "sayAnswer": "Oregon! Thailand is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside the Netherlands?",
+   "say": "Which US state is hiding inside the Netherlands?",
+   "options": [
+    "New Jersey",
+    "Rhode Island",
+    "Vermont",
+    "Maine"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:528",
+     "s:50"
+    ],
+    "d": [
+     24,
+     -58
+    ]
+   },
+   "areas": {
+    "state": 24906,
+    "country": 41865
+   },
+   "fact": "Vermont would fill about two thirds of the Netherlands.",
+   "sayAnswer": "Vermont! It would fill about two thirds of the Netherlands.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Namibia?",
+   "say": "Which US state is hiding inside Namibia?",
+   "options": [
+    "Oregon",
+    "Montana",
+    "California",
+    "Alaska"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:516",
+     "s:6"
+    ],
+    "d": [
+     -243,
+     99
+    ]
+   },
+   "areas": {
+    "state": 423967,
+    "country": 824292
+   },
+   "fact": "Namibia is about twice the size of California.",
+   "sayAnswer": "California! Namibia is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

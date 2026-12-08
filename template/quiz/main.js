@@ -1,4 +1,4 @@
-// Multiple-choice quiz Shorts. Question kinds: "choice" (2-4 options, optional outline/emoji visual), "tf" (true/false), "duel" (pick between outlines drawn to the same scale).
+// Multiple-choice quiz Shorts. Question kinds: "choice" (2-4 options, optional outline/emoji visual), "tf" (true/false), "duel" (pick between outlines drawn to the same scale), "fit" (name the state drawn inside a country at true scale; needs ep.proj "laea").
 const [ep, shapes] = await Promise.all([fetch('/build/episode.json').then(r => r.json()), fetch('/build/shapes.json').then(r => r.json()).catch(() => ({}))]);
 const $ = id => document.getElementById(id);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, t) => a + (b - a) * t, prog = (t, t0, d) => clamp((t - t0) / d);
@@ -15,18 +15,25 @@ function shapeSvg(ids, boxW, boxH, same) {   // outlines side by side; same=true
   const n = ids.length, cw = boxW / n, sc = ids.map(id => Math.min((cw - 40) / shapes[id].w, boxH / shapes[id].h)), k = Math.min(...sc);
   return `<svg width="${boxW}" height="${boxH}" viewBox="0 0 ${boxW} ${boxH}">` + ids.map((id, i) => { const s = same ? k : sc[i]; return `<g class="sh" data-i="${i}" transform="translate(${cw * (i + .5)},${boxH / 2}) scale(${s})">` + shapes[id].paths.map(p => `<path d="M${p.map(q => q.join(',')).join('L')}Z" fill="#59d7a8" stroke="#eafff6" stroke-width="${3 / s}" stroke-linejoin="round"/>`).join('') + '</g>'; }).join('') + '</svg>';
 }
+function fitSvg(vis, boxW, boxH) {   // kind "fit": a state drawn inside a country at one px-per-km scale; vis.ids = [country, state], vis.d = [dx, dy] km offset of the state (tools/fit_pairs.py)
+  const C = shapes[vis.ids[0]], S = shapes[vis.ids[1]], s = Math.min((boxW - 60) / C.w, (boxH - 20) / C.h), tx = S.o[0] + vis.d[0] - C.o[0], ty = S.o[1] + vis.d[1] - C.o[1];
+  const P = (sh, fill, stroke, sw) => sh.paths.map(p => `<path d="M${p.map(q => q.join(',')).join('L')}Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw / s}" stroke-linejoin="round"/>`).join('');
+  return `<svg width="${boxW}" height="${boxH}" viewBox="0 0 ${boxW} ${boxH}" style="overflow:visible"><g transform="translate(${boxW / 2},${boxH / 2}) scale(${s})">${P(C, '#2f7fd6', '#dff1ff', 4)}<g class="st" data-tx="${tx}" data-ty="${ty}">${P(S, '#ff5c8a', '#fff', 4)}</g></g>` +
+    `<text class="stq" x="${boxW / 2 + tx * s}" y="${boxH / 2 + ty * s + 26}" text-anchor="middle" font-size="76" font-weight="900" fill="#fff" stroke="#7a1238" stroke-width="10" paint-order="stroke fill">?</text></svg>`;
+}
 // build one DOM block per question (shown/hidden per frame)
 const blocks = Q.map((q, k) => { const kind = q.kind || 'choice', vis = q.visual, b = { kind, els: [], y: {} };
-  const hasVis = kind !== 'duel' && vis; b.vTop = 660; b.vH = hasVis ? 330 : 0;
+  const fit = kind === 'fit', hasVis = kind !== 'duel' && vis; b.vTop = 660; b.vH = fit ? 420 : hasVis ? 330 : 0;
   if (kind === 'duel') { const n = vis.ids.length, bw = 1000, bh = 620; b.svg = shapeSvg(vis.ids, bw, bh, true); b.vTop = 640; b.vH = bh;
     q.options.forEach((o, i) => { const d = document.createElement('div'); d.className = 'duel'; d.style.cssText = `left:${40 + bw / n * i}px;width:${bw / n}px;top:${b.vTop + bh + 16}px`; d.innerHTML = `<u>${L[i]}</u><div>${o}</div><small>${q.values ? fmt(q.values[i]) + ' ' + (q.unit || '') : ''}</small>`; $('opts').appendChild(d); b.els.push(d); });
     b.factTop = b.vTop + bh + 250;
   } else if (kind === 'tf') { ['TRUE', 'FALSE'].forEach((o, i) => { const d = document.createElement('div'); d.className = 'big'; d.textContent = o; d.style.cssText = `left:${90 + i * 470}px;top:${hasVis ? 1060 : 900}px;color:${i ? '#ff8f8f' : '#8dffbf'};border-color:${i ? '#ff6b6b' : '#59e38f'};background:rgba(14,26,58,.85)`; $('opts').appendChild(d); b.els.push(d); });
     b.factTop = (hasVis ? 1060 : 900) + 290;
-  } else { const n = q.options.length, top = hasVis ? 1030 : 760, h = hasVis ? 116 : 136, gap = hasVis ? 18 : 26;
+  } else { const n = q.options.length, top = fit ? 1104 : hasVis ? 1030 : 760, h = fit ? 108 : hasVis ? 116 : 136, gap = fit ? 14 : hasVis ? 18 : 26;
     q.options.forEach((o, i) => { const d = document.createElement('div'); d.className = 'opt'; d.style.cssText = `top:${top + i * (h + gap)}px;height:${h}px`; d.innerHTML = `<u>${L[i]}</u><span style="font-size:${o.length > 22 ? 42 : o.length > 16 ? 48 : 54}px">${o}</span><em></em>`; $('opts').appendChild(d); b.els.push(d); });
     b.factTop = top + n * (h + gap) + 14; }
   if (hasVis && vis.type === 'shapes') b.svg = shapeSvg(vis.ids, 1000, b.vH, false);
+  if (fit) { b.svg = fitSvg(vis, 1000, b.vH); b.kind = 'choice'; b.fit = true; }
   return b; });
 const chunks = []; segs.forEach((s, i) => { if (s.kind === 'item') return; let cur = []; for (const w of s.words) { cur.push(w); if (cur.length >= 3 || /[.!?,:;]$/.test(w.w)) { chunks.push(cur); cur = []; } } if (cur.length) chunks.push(cur); });
 let shownQ = -2, lastChunk = null;
@@ -57,6 +64,9 @@ function frame(t) {
     const ticking = !rev && t >= tm[0]; $('tnum').style.opacity = ticking ? 1 : 0; $('tnum').textContent = Math.max(1, left); const fr = (tm[1] - t) % 1; $('tnum').style.transform = `scale(${1 + .25 * Math.pow(fr, 6)})`; $('tnum').style.top = (b.factTop + 6) + 'px';
     const vy = Math.max(b.vTop, barY + 40); $('visual').style.top = vy + 'px'; $('visual').style.left = '40px'; $('emoji').style.top = (vy + 30) + 'px';
     $('visual').style.transform = $('emoji').style.transform = `scale(${lerp(.7, 1, eback(prog(qt, .2, .45)))})`; if (!rev) { $('visual').style.opacity = $('emoji').style.opacity = prog(qt, .2, .2); }
+    if (b.fit) { const g = document.querySelector('#visual .st'), qm = document.querySelector('#visual .stq'), dp = eback(prog(qt, .55, .5)), sc = lerp(2.2, 1, clamp(dp, 0, 1.08));   // the hidden state drops into the country; gold on the reveal
+      g.setAttribute('transform', `translate(${g.dataset.tx},${g.dataset.ty}) scale(${sc})`); g.style.opacity = rev ? 1 : prog(qt, .55, .2);
+      g.querySelectorAll('path').forEach(p => p.setAttribute('fill', rev ? '#ffd24d' : '#ff5c8a')); qm.style.opacity = rev ? 0 : prog(qt, .9, .2) * (.75 + .25 * Math.sin(t * 6)); }
     const ans = q.answer;
     b.els.forEach((e, i) => { const inn = prog(qt, .35 + i * .12, .35), ok = i === ans; let tr = b.kind === 'choice' ? `translateX(${(1 - eback(inn)) * (i % 2 ? 300 : -300)}px)` : `scale(${lerp(.6, 1, eback(inn))})`, op = inn > 0 ? Math.min(1, inn * 3) : 0;
       if (!rev && ticking && b.kind !== 'duel') tr += ` translateX(${Math.sin(t * 9 + i * 1.7) * 2.5 * tp}px)`;

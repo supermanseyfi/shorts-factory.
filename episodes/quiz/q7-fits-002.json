@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-002",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Spain?",
+   "say": "Which US state is hiding inside Spain?",
+   "options": [
+    "Wyoming",
+    "New Mexico",
+    "Oregon",
+    "Nevada"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:724",
+     "s:35"
+    ],
+    "d": [
+     44,
+     79
+    ]
+   },
+   "areas": {
+    "state": 314917,
+    "country": 505370
+   },
+   "fact": "New Mexico would fill about two thirds of Spain.",
+   "sayAnswer": "New Mexico! It would fill about two thirds of Spain.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Poland?",
+   "say": "Which US state is hiding inside Poland?",
+   "options": [
+    "Kansas",
+    "Arizona",
+    "Colorado",
+    "California"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:616",
+     "s:8"
+    ],
+    "d": [
+     -4,
+     -87
+    ]
+   },
+   "areas": {
+    "state": 269601,
+    "country": 312685
+   },
+   "fact": "Colorado would cover about 85% of Poland.",
+   "sayAnswer": "Colorado! It would cover about 85 percent of Poland.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside South Korea?",
+   "say": "Which US state is hiding inside South Korea?",
+   "options": [
+    "Indiana",
+    "West Virginia",
+    "Maine",
+    "Mississippi"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:410",
+     "s:18"
+    ],
+    "d": [
+     3,
+     86
+    ]
+   },
+   "areas": {
+    "state": 94326,
+    "country": 100432
+   },
+   "fact": "South Korea is only about 6% bigger than Indiana.",
+   "sayAnswer": "Indiana! South Korea is only about 6 percent bigger.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Finland?",
+   "say": "Which US state is hiding inside Finland?",
+   "options": [
+    "Florida",
+    "Alabama",
+    "Georgia",
+    "Illinois"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:246",
+     "s:17"
+    ],
+    "d": [
+     58,
+     239
+    ]
+   },
+   "areas": {
+    "state": 149995,
+    "country": 338145
+   },
+   "fact": "Finland is more than twice the size of Illinois.",
+   "sayAnswer": "Illinois! Finland is more than twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Algeria?",
+   "say": "Which US state is hiding inside Algeria?",
+   "options": [
+    "Colorado",
+    "Montana",
+    "Alaska",
+    "California"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:12",
+     "s:2"
+    ],
+    "d": [
+     172,
+     514
+    ]
+   },
+   "areas": {
+    "state": 1723337,
+    "country": 2381741
+   },
+   "fact": "Alaska would cover about 70% of Algeria.",
+   "sayAnswer": "Alaska! It would cover about 70 percent of Algeria.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

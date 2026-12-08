@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-008",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Ecuador?",
+   "say": "Which US state is hiding inside Ecuador?",
+   "options": [
+    "Oklahoma",
+    "Nebraska",
+    "South Dakota",
+    "Idaho"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:218",
+     "s:46"
+    ],
+    "d": [
+     221,
+     -13
+    ]
+   },
+   "areas": {
+    "state": 199729,
+    "country": 283561
+   },
+   "fact": "South Dakota would cover about 70% of Ecuador.",
+   "sayAnswer": "South Dakota! It would cover about 70 percent of Ecuador.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Qatar?",
+   "say": "Which US state is hiding inside Qatar?",
+   "options": [
+    "Delaware",
+    "Massachusetts",
+    "Rhode Island",
+    "Vermont"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:634",
+     "s:10"
+    ],
+    "d": [
+     0,
+     -32
+    ]
+   },
+   "areas": {
+    "state": 6446,
+    "country": 11586
+   },
+   "fact": "Qatar is about twice the size of Delaware.",
+   "sayAnswer": "Delaware! Qatar is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Tunisia?",
+   "say": "Which US state is hiding inside Tunisia?",
+   "options": [
+    "Ohio",
+    "Mississippi",
+    "Virginia",
+    "Kentucky"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:788",
+     "s:28"
+    ],
+    "d": [
+     -115,
+     -34
+    ]
+   },
+   "areas": {
+    "state": 125438,
+    "country": 163610
+   },
+   "fact": "Mississippi would cover about 75% of Tunisia.",
+   "sayAnswer": "Mississippi! It would cover about 75 percent of Tunisia.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Senegal?",
+   "say": "Which US state is hiding inside Senegal?",
+   "options": [
+    "Wisconsin",
+    "Florida",
+    "South Dakota",
+    "Missouri"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:686",
+     "s:29"
+    ],
+    "d": [
+     72,
+     -49
+    ]
+   },
+   "areas": {
+    "state": 180540,
+    "country": 196712
+   },
+   "fact": "Senegal is only about 9% bigger than Missouri.",
+   "sayAnswer": "Missouri! Senegal is only about 9 percent bigger.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Papua New Guinea?",
+   "say": "Which US state is hiding inside Papua New Guinea?",
+   "options": [
+    "Michigan",
+    "Oregon",
+    "Utah",
+    "Washington"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:598",
+     "s:49"
+    ],
+    "d": [
+     -265,
+     -230
+    ]
+   },
+   "areas": {
+    "state": 219882,
+    "country": 462840
+   },
+   "fact": "Papua New Guinea is about twice the size of Utah.",
+   "sayAnswer": "Utah! Papua New Guinea is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

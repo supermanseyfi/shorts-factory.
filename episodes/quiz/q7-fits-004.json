@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-004",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Colombia?",
+   "say": "Which US state is hiding inside Colombia?",
+   "options": [
+    "Texas",
+    "Colorado",
+    "California",
+    "Nevada"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:170",
+     "s:48"
+    ],
+    "d": [
+     103,
+     119
+    ]
+   },
+   "areas": {
+    "state": 695662,
+    "country": 1138910
+   },
+   "fact": "Texas would fill about two thirds of Colombia.",
+   "sayAnswer": "Texas! It would fill about two thirds of Colombia.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Iceland?",
+   "say": "Which US state is hiding inside Iceland?",
+   "options": [
+    "Virginia",
+    "West Virginia",
+    "Connecticut",
+    "Maryland"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:352",
+     "s:54"
+    ],
+    "d": [
+     105,
+     32
+    ]
+   },
+   "areas": {
+    "state": 62756,
+    "country": 103000
+   },
+   "fact": "West Virginia would fill about two thirds of Iceland.",
+   "sayAnswer": "West Virginia! It would fill about two thirds of Iceland.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Iraq?",
+   "say": "Which US state is hiding inside Iraq?",
+   "options": [
+    "Minnesota",
+    "Nebraska",
+    "Arizona",
+    "Michigan"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:368",
+     "s:26"
+    ],
+    "d": [
+     87,
+     242
+    ]
+   },
+   "areas": {
+    "state": 250487,
+    "country": 438317
+   },
+   "fact": "Iraq is about twice the size of Michigan.",
+   "sayAnswer": "Michigan! Iraq is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Denmark?",
+   "say": "Which US state is hiding inside Denmark?",
+   "options": [
+    "Massachusetts",
+    "New Jersey",
+    "New Hampshire",
+    "South Carolina"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:208",
+     "s:33"
+    ],
+    "d": [
+     -3,
+     -3
+    ]
+   },
+   "areas": {
+    "state": 24214,
+    "country": 42947
+   },
+   "fact": "Denmark is about twice the size of New Hampshire.",
+   "sayAnswer": "New Hampshire! Denmark is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Uruguay?",
+   "say": "Which US state is hiding inside Uruguay?",
+   "options": [
+    "Alabama",
+    "Georgia",
+    "Oklahoma",
+    "Wisconsin"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:858",
+     "s:13"
+    ],
+    "d": [
+     71,
+     78
+    ]
+   },
+   "areas": {
+    "state": 153910,
+    "country": 176215
+   },
+   "fact": "Georgia would cover about 85% of Uruguay.",
+   "sayAnswer": "Georgia! It would cover about 85 percent of Uruguay.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

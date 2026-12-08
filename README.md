@@ -104,3 +104,17 @@ Each site has cue lists `A` (arrival) and `B` (detail), timed to a caption word 
 Other site keys: `zoom`, `skyline` (town | plain | oldtown), `find` {kind, x, at}, `litA`, `litB`, `label` (hook-map label offset). Episode keys: `ug.ring`, `ug.dotsAt`.
 Keep the last title line to one word, put stat cards at y 1300 (below the cut-away) or y 400 (in the sky), and check with `tools/ug_sheet.sh t1,t2,...` before a full render.
 See `episodes/ug-002-istanbul-cisterns.json` and `episodes/ug-003-cappadocia-lesser-known.json`.
+
+## "Which state fits inside this country?" quizzes (quiz kind `fit`, series q7-fits)
+
+    python3 episodes/quiz/_make_fits.py            # writes episodes/quiz/q7-fits-001..010.json from the SETS list
+    python3 build_quiz.py episodes/quiz/q7-fits-001.json [--stills t1,t2]
+
+Each question draws a US state inside a country at one px-per-km scale and asks which state it is (`kind: "fit"`,
+`visual: {type: "fit", ids: [country, state], d: [dx, dy]}`; the episode needs `"proj": "laea"` so outlines are equal-area).
+`tools/fit_shapes.mjs` dumps every outline, `tools/fit_pairs.py` finds the position where most of the state lies inside the
+country (no rotation). Rules used for the pairs: total areas from Wikipedia's two area lists, the state at least 3% smaller
+than the country, at least 86% of the state's outline inside the country, no country used twice, look-alike states
+(Colorado/Wyoming, the Dakotas, Vermont/New Hampshire, Alabama/Mississippi) never offered together. Hawaii is not used:
+its islands do not sit inside any country of similar size. Avoid countries whose map outline differs from their official
+area (Morocco, Somalia, Serbia, Cyprus, Norway with Svalbard, France with its overseas regions).

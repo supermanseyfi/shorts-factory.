@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-009",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "A US state is hiding inside each of these countries. Can you name all five?"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Ivory Coast?",
+   "say": "Which US state is hiding inside Ivory Coast?",
+   "options": [
+    "South Dakota",
+    "Idaho",
+    "Wyoming",
+    "Michigan"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:384",
+     "s:16"
+    ],
+    "d": [
+     3,
+     -65
+    ]
+   },
+   "areas": {
+    "state": 216443,
+    "country": 322462
+   },
+   "fact": "Idaho would fill about two thirds of Ivory Coast.",
+   "sayAnswer": "Idaho! It would fill about two thirds of Ivory Coast.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Uganda?",
+   "say": "Which US state is hiding inside Uganda?",
+   "options": [
+    "Arkansas",
+    "Louisiana",
+    "New York",
+    "Illinois"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:800",
+     "s:5"
+    ],
+    "d": [
+     181,
+     47
+    ]
+   },
+   "areas": {
+    "state": 137732,
+    "country": 241550
+   },
+   "fact": "Uganda is about twice the size of Arkansas.",
+   "sayAnswer": "Arkansas! Uganda is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Lebanon?",
+   "say": "Which US state is hiding inside Lebanon?",
+   "options": [
+    "Connecticut",
+    "Vermont",
+    "Rhode Island",
+    "Delaware"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:422",
+     "s:44"
+    ],
+    "d": [
+     -3,
+     -14
+    ]
+   },
+   "areas": {
+    "state": 4001,
+    "country": 10452
+   },
+   "fact": "Lebanon is about two and a half times the size of Rhode Island.",
+   "sayAnswer": "Rhode Island! Lebanon is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Kyrgyzstan?",
+   "say": "Which US state is hiding inside Kyrgyzstan?",
+   "options": [
+    "Pennsylvania",
+    "Alabama",
+    "Louisiana",
+    "Tennessee"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:417",
+     "s:47"
+    ],
+    "d": [
+     137,
+     -105
+    ]
+   },
+   "areas": {
+    "state": 109153,
+    "country": 199949
+   },
+   "fact": "Kyrgyzstan is about twice the size of Tennessee.",
+   "sayAnswer": "Tennessee! Kyrgyzstan is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Yemen?",
+   "say": "Which US state is hiding inside Yemen?",
+   "options": [
+    "Florida",
+    "Idaho",
+    "Nebraska",
+    "Missouri"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:887",
+     "s:31"
+    ],
+    "d": [
+     137,
+     29
+    ]
+   },
+   "areas": {
+    "state": 200330,
+    "country": 455503
+   },
+   "fact": "Yemen is more than twice the size of Nebraska.",
+   "sayAnswer": "Nebraska! Yemen is more than twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

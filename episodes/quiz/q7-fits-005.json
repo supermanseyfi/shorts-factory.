@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-005",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Romania?",
+   "say": "Which US state is hiding inside Romania?",
+   "options": [
+    "Missouri",
+    "Wisconsin",
+    "South Dakota",
+    "Arkansas"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:642",
+     "s:55"
+    ],
+    "d": [
+     22,
+     -46
+    ]
+   },
+   "areas": {
+    "state": 169635,
+    "country": 238398
+   },
+   "fact": "Wisconsin would cover about 70% of Romania.",
+   "sayAnswer": "Wisconsin! It would cover about 70 percent of Romania.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Paraguay?",
+   "say": "Which US state is hiding inside Paraguay?",
+   "options": [
+    "Arkansas",
+    "Iowa",
+    "Florida",
+    "Nebraska"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:600",
+     "s:12"
+    ],
+    "d": [
+     -41,
+     71
+    ]
+   },
+   "areas": {
+    "state": 170312,
+    "country": 406752
+   },
+   "fact": "Paraguay is more than twice the size of Florida.",
+   "sayAnswer": "Florida! Paraguay is more than twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Slovenia?",
+   "say": "Which US state is hiding inside Slovenia?",
+   "options": [
+    "Delaware",
+    "New Jersey",
+    "West Virginia",
+    "Connecticut"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:705",
+     "s:9"
+    ],
+    "d": [
+     -20,
+     31
+    ]
+   },
+   "areas": {
+    "state": 14357,
+    "country": 20273
+   },
+   "fact": "Connecticut would cover about 70% of Slovenia.",
+   "sayAnswer": "Connecticut! It would cover about 70 percent of Slovenia.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Gabon?",
+   "say": "Which US state is hiding inside Gabon?",
+   "options": [
+    "Washington",
+    "Missouri",
+    "North Dakota",
+    "Florida"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:266",
+     "s:53"
+    ],
+    "d": [
+     -127,
+     -18
+    ]
+   },
+   "areas": {
+    "state": 184661,
+    "country": 267668
+   },
+   "fact": "Washington would fill about two thirds of Gabon.",
+   "sayAnswer": "Washington! It would fill about two thirds of Gabon.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Uzbekistan?",
+   "say": "Which US state is hiding inside Uzbekistan?",
+   "options": [
+    "Florida",
+    "Illinois",
+    "Oklahoma",
+    "Kansas"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:860",
+     "s:40"
+    ],
+    "d": [
+     -238,
+     22
+    ]
+   },
+   "areas": {
+    "state": 181037,
+    "country": 447400
+   },
+   "fact": "Uzbekistan is about two and a half times the size of Oklahoma.",
+   "sayAnswer": "Oklahoma! Uzbekistan is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

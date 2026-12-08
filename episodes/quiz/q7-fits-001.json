@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-001",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Türkiye?",
+   "say": "Which US state is hiding inside Turkey?",
+   "options": [
+    "Wyoming",
+    "Texas",
+    "Montana",
+    "Nevada"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:792",
+     "s:30"
+    ],
+    "d": [
+     -287,
+     95
+    ]
+   },
+   "areas": {
+    "state": 380831,
+    "country": 783562
+   },
+   "fact": "Türkiye is about twice the size of Montana.",
+   "sayAnswer": "Montana! Turkey is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Italy?",
+   "say": "Which US state is hiding inside Italy?",
+   "options": [
+    "New York",
+    "Iowa",
+    "Missouri",
+    "Wisconsin"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:380",
+     "s:36"
+    ],
+    "d": [
+     -87,
+     -85
+    ]
+   },
+   "areas": {
+    "state": 141297,
+    "country": 302068
+   },
+   "fact": "Italy is about twice the size of New York.",
+   "sayAnswer": "New York! Italy is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Germany?",
+   "say": "Which US state is hiding inside Germany?",
+   "options": [
+    "Alaska",
+    "Arizona",
+    "Montana",
+    "Utah"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:276",
+     "s:4"
+    ],
+    "d": [
+     -182,
+     -73
+    ]
+   },
+   "areas": {
+    "state": 295234,
+    "country": 357581
+   },
+   "fact": "Arizona would cover about 85% of Germany.",
+   "sayAnswer": "Arizona! It would cover about 85 percent of Germany.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside the United Kingdom?",
+   "say": "Which US state is hiding inside the United Kingdom?",
+   "options": [
+    "Pennsylvania",
+    "Maryland",
+    "Vermont",
+    "Maine"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:826",
+     "s:23"
+    ],
+    "d": [
+     105,
+     249
+    ]
+   },
+   "areas": {
+    "state": 91633,
+    "country": 244376
+   },
+   "fact": "The United Kingdom is about two and a half times the size of Maine.",
+   "sayAnswer": "Maine! The United Kingdom is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Mexico?",
+   "say": "Which US state is hiding inside Mexico?",
+   "options": [
+    "Texas",
+    "Colorado",
+    "Oregon",
+    "Montana"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:484",
+     "s:48"
+    ],
+    "d": [
+     -76,
+     -98
+    ]
+   },
+   "areas": {
+    "state": 695662,
+    "country": 1964375
+   },
+   "fact": "Mexico is almost three times the size of Texas.",
+   "sayAnswer": "Texas! Mexico is almost three times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-006",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "A US state is hiding inside each of these countries. Can you name all five?"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Bulgaria?",
+   "say": "Which US state is hiding inside Bulgaria?",
+   "options": [
+    "Vermont",
+    "Massachusetts",
+    "Maryland",
+    "South Carolina"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:100",
+     "s:45"
+    ],
+    "d": [
+     -15,
+     33
+    ]
+   },
+   "areas": {
+    "state": 82933,
+    "country": 110879
+   },
+   "fact": "South Carolina would cover about 75% of Bulgaria.",
+   "sayAnswer": "South Carolina! It would cover about 75 percent of Bulgaria.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside the Republic of the Congo?",
+   "say": "Which US state is hiding inside the Republic of the Congo?",
+   "options": [
+    "Alabama",
+    "Kentucky",
+    "Illinois",
+    "Tennessee"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:178",
+     "s:1"
+    ],
+    "d": [
+     167,
+     6
+    ]
+   },
+   "areas": {
+    "state": 135767,
+    "country": 342000
+   },
+   "fact": "The Republic of the Congo is about two and a half times the size of Alabama.",
+   "sayAnswer": "Alabama! The Republic of the Congo is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Latvia?",
+   "say": "Which US state is hiding inside Latvia?",
+   "options": [
+    "Indiana",
+    "Maine",
+    "Maryland",
+    "Virginia"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:428",
+     "s:24"
+    ],
+    "d": [
+     22,
+     16
+    ]
+   },
+   "areas": {
+    "state": 32131,
+    "country": 64594
+   },
+   "fact": "Latvia is about twice the size of Maryland.",
+   "sayAnswer": "Maryland! Latvia is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Nicaragua?",
+   "say": "Which US state is hiding inside Nicaragua?",
+   "options": [
+    "Virginia",
+    "Ohio",
+    "Tennessee",
+    "South Carolina"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:558",
+     "s:39"
+    ],
+    "d": [
+     -4,
+     78
+    ]
+   },
+   "areas": {
+    "state": 116098,
+    "country": 130373
+   },
+   "fact": "Ohio would cover about 90% of Nicaragua.",
+   "sayAnswer": "Ohio! It would cover about 90 percent of Nicaragua.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Zimbabwe?",
+   "say": "Which US state is hiding inside Zimbabwe?",
+   "options": [
+    "Oregon",
+    "Arizona",
+    "Texas",
+    "Nevada"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:716",
+     "s:32"
+    ],
+    "d": [
+     121,
+     144
+    ]
+   },
+   "areas": {
+    "state": 286380,
+    "country": 390757
+   },
+   "fact": "Nevada would cover about 75% of Zimbabwe.",
+   "sayAnswer": "Nevada! It would cover about 75 percent of Zimbabwe.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

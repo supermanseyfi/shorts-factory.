@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-007",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Ghana?",
+   "say": "Which US state is hiding inside Ghana?",
+   "options": [
+    "Alabama",
+    "Iowa",
+    "Louisiana",
+    "Virginia"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:288",
+     "s:22"
+    ],
+    "d": [
+     83,
+     143
+    ]
+   },
+   "areas": {
+    "state": 135659,
+    "country": 238537
+   },
+   "fact": "Ghana is about twice the size of Louisiana.",
+   "sayAnswer": "Louisiana! Ghana is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Cambodia?",
+   "say": "Which US state is hiding inside Cambodia?",
+   "options": [
+    "Iowa",
+    "Oklahoma",
+    "Louisiana",
+    "Georgia"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:116",
+     "s:19"
+    ],
+    "d": [
+     -59,
+     22
+    ]
+   },
+   "areas": {
+    "state": 145746,
+    "country": 181035
+   },
+   "fact": "Iowa would cover about 80% of Cambodia.",
+   "sayAnswer": "Iowa! It would cover about 80 percent of Cambodia.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Albania?",
+   "say": "Which US state is hiding inside Albania?",
+   "options": [
+    "West Virginia",
+    "New Jersey",
+    "Massachusetts",
+    "South Carolina"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:8",
+     "s:34"
+    ],
+    "d": [
+     -18,
+     6
+    ]
+   },
+   "areas": {
+    "state": 22591,
+    "country": 28748
+   },
+   "fact": "New Jersey would cover about 80% of Albania.",
+   "sayAnswer": "New Jersey! It would cover about 80 percent of Albania.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Syria?",
+   "say": "Which US state is hiding inside Syria?",
+   "options": [
+    "Maine",
+    "North Carolina",
+    "Mississippi",
+    "Pennsylvania"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:760",
+     "s:42"
+    ],
+    "d": [
+     189,
+     -48
+    ]
+   },
+   "areas": {
+    "state": 119280,
+    "country": 185180
+   },
+   "fact": "Pennsylvania would fill about two thirds of Syria.",
+   "sayAnswer": "Pennsylvania! It would fill about two thirds of Syria.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Turkmenistan?",
+   "say": "Which US state is hiding inside Turkmenistan?",
+   "options": [
+    "Kansas",
+    "Minnesota",
+    "Colorado",
+    "Oklahoma"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:795",
+     "s:20"
+    ],
+    "d": [
+     161,
+     -80
+    ]
+   },
+   "areas": {
+    "state": 213100,
+    "country": 488100
+   },
+   "fact": "Turkmenistan is more than twice the size of Kansas.",
+   "sayAnswer": "Kansas! Turkmenistan is more than twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

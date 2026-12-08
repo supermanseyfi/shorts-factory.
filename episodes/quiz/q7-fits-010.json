@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-010",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Guinea?",
+   "say": "Which US state is hiding inside Guinea?",
+   "options": [
+    "Mississippi",
+    "North Carolina",
+    "Iowa",
+    "Florida"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:324",
+     "s:37"
+    ],
+    "d": [
+     43,
+     -103
+    ]
+   },
+   "areas": {
+    "state": 139391,
+    "country": 245857
+   },
+   "fact": "Guinea is about twice the size of North Carolina.",
+   "sayAnswer": "North Carolina! Guinea is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Belarus?",
+   "say": "Which US state is hiding inside Belarus?",
+   "options": [
+    "Kentucky",
+    "Indiana",
+    "Louisiana",
+    "Maine"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:112",
+     "s:21"
+    ],
+    "d": [
+     -35,
+     8
+    ]
+   },
+   "areas": {
+    "state": 104656,
+    "country": 207600
+   },
+   "fact": "Belarus is about twice the size of Kentucky.",
+   "sayAnswer": "Kentucky! Belarus is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Madagascar?",
+   "say": "Which US state is hiding inside Madagascar?",
+   "options": [
+    "South Dakota",
+    "Washington",
+    "Minnesota",
+    "Colorado"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:450",
+     "s:27"
+    ],
+    "d": [
+     15,
+     51
+    ]
+   },
+   "areas": {
+    "state": 225163,
+    "country": 587041
+   },
+   "fact": "Madagascar is about two and a half times the size of Minnesota.",
+   "sayAnswer": "Minnesota! Madagascar is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Oman?",
+   "say": "Which US state is hiding inside Oman?",
+   "options": [
+    "Indiana",
+    "Alabama",
+    "Pennsylvania",
+    "Virginia"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:512",
+     "s:51"
+    ],
+    "d": [
+     2,
+     158
+    ]
+   },
+   "areas": {
+    "state": 110787,
+    "country": 309500
+   },
+   "fact": "Oman is almost three times the size of Virginia.",
+   "sayAnswer": "Virginia! Oman is almost three times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Burkina Faso?",
+   "say": "Which US state is hiding inside Burkina Faso?",
+   "options": [
+    "Georgia",
+    "North Dakota",
+    "Missouri",
+    "Nebraska"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:854",
+     "s:38"
+    ],
+    "d": [
+     175,
+     -69
+    ]
+   },
+   "areas": {
+    "state": 183108,
+    "country": 274200
+   },
+   "fact": "North Dakota would fill about two thirds of Burkina Faso.",
+   "sayAnswer": "North Dakota! It would fill about two thirds of Burkina Faso.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}
