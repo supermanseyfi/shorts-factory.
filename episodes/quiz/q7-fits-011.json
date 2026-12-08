@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-011",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Ireland?",
+   "say": "Which US state is hiding inside Ireland?",
+   "options": [
+    "Vermont",
+    "Maryland",
+    "New Jersey",
+    "West Virginia"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:372",
+     "s:50"
+    ],
+    "d": [
+     28,
+     37
+    ]
+   },
+   "areas": {
+    "state": 24906,
+    "country": 70273
+   },
+   "fact": "Ireland is almost three times the size of Vermont.",
+   "sayAnswer": "Vermont! Ireland is almost three times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Tanzania?",
+   "say": "Which US state is hiding inside Tanzania?",
+   "options": [
+    "Wyoming",
+    "Kansas",
+    "Washington",
+    "North Dakota"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:834",
+     "s:20"
+    ],
+    "d": [
+     135,
+     -215
+    ]
+   },
+   "areas": {
+    "state": 213100,
+    "country": 947303
+   },
+   "fact": "Tanzania is about four and a half times the size of Kansas.",
+   "sayAnswer": "Kansas! Tanzania is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Suriname?",
+   "say": "Which US state is hiding inside Suriname?",
+   "options": [
+    "Alabama",
+    "Pennsylvania",
+    "Arkansas",
+    "Tennessee"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:740",
+     "s:5"
+    ],
+    "d": [
+     131,
+     -31
+    ]
+   },
+   "areas": {
+    "state": 137732,
+    "country": 163820
+   },
+   "fact": "Arkansas would cover about 85% of Suriname.",
+   "sayAnswer": "Arkansas! It would cover about 85 percent of Suriname.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Rwanda?",
+   "say": "Which US state is hiding inside Rwanda?",
+   "options": [
+    "Rhode Island",
+    "Vermont",
+    "Maryland",
+    "Delaware"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:646",
+     "s:10"
+    ],
+    "d": [
+     -38,
+     -6
+    ]
+   },
+   "areas": {
+    "state": 6446,
+    "country": 26338
+   },
+   "fact": "Rwanda is about four times the size of Delaware.",
+   "sayAnswer": "Delaware! Rwanda is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Argentina?",
+   "say": "Which US state is hiding inside Argentina?",
+   "options": [
+    "Montana",
+    "Colorado",
+    "Texas",
+    "Alaska"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:32",
+     "s:2"
+    ],
+    "d": [
+     209,
+     199
+    ]
+   },
+   "areas": {
+    "state": 1723337,
+    "country": 2780400
+   },
+   "fact": "Alaska would fill about two thirds of Argentina.",
+   "sayAnswer": "Alaska! It would fill about two thirds of Argentina.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

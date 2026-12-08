@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-014",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Jordan?",
+   "say": "Which US state is hiding inside Jordan?",
+   "options": [
+    "Massachusetts",
+    "New Hampshire",
+    "Connecticut",
+    "New Jersey"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:400",
+     "s:33"
+    ],
+    "d": [
+     -83,
+     41
+    ]
+   },
+   "areas": {
+    "state": 24214,
+    "country": 89318
+   },
+   "fact": "Jordan is about three and a half times the size of New Hampshire.",
+   "sayAnswer": "New Hampshire! Jordan is about three and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Myanmar?",
+   "say": "Which US state is hiding inside Myanmar?",
+   "options": [
+    "Illinois",
+    "Florida",
+    "Missouri",
+    "North Carolina"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:104",
+     "s:17"
+    ],
+    "d": [
+     -100,
+     -276
+    ]
+   },
+   "areas": {
+    "state": 149995,
+    "country": 676578
+   },
+   "fact": "Myanmar is about four and a half times the size of Illinois.",
+   "sayAnswer": "Illinois! Myanmar is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Botswana?",
+   "say": "Which US state is hiding inside Botswana?",
+   "options": [
+    "New Mexico",
+    "Michigan",
+    "Minnesota",
+    "South Dakota"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:72",
+     "s:27"
+    ],
+    "d": [
+     -36,
+     -141
+    ]
+   },
+   "areas": {
+    "state": 225163,
+    "country": 582000
+   },
+   "fact": "Botswana is about two and a half times the size of Minnesota.",
+   "sayAnswer": "Minnesota! Botswana is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Montenegro?",
+   "say": "Which US state is hiding inside Montenegro?",
+   "options": [
+    "New Hampshire",
+    "New Jersey",
+    "Massachusetts",
+    "Rhode Island"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:499",
+     "s:44"
+    ],
+    "d": [
+     3,
+     1
+    ]
+   },
+   "areas": {
+    "state": 4001,
+    "country": 13888
+   },
+   "fact": "Montenegro is about three and a half times the size of Rhode Island.",
+   "sayAnswer": "Rhode Island! Montenegro is about three and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside India?",
+   "say": "Which US state is hiding inside India?",
+   "options": [
+    "Montana",
+    "Alaska",
+    "Nevada",
+    "New Mexico"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:356",
+     "s:2"
+    ],
+    "d": [
+     -300,
+     764
+    ]
+   },
+   "areas": {
+    "state": 1723337,
+    "country": 3287263
+   },
+   "fact": "India is about twice the size of Alaska.",
+   "sayAnswer": "Alaska! India is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

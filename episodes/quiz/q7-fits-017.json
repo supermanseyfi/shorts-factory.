@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-017",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Egypt?",
+   "say": "Which US state is hiding inside Egypt?",
+   "options": [
+    "Arizona",
+    "Oregon",
+    "Texas",
+    "Alaska"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:818",
+     "s:48"
+    ],
+    "d": [
+     -78,
+     303
+    ]
+   },
+   "areas": {
+    "state": 695662,
+    "country": 1001450
+   },
+   "fact": "Texas would fill about two thirds of Egypt.",
+   "sayAnswer": "Texas! It would fill about two thirds of Egypt.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Hungary?",
+   "say": "Which US state is hiding inside Hungary?",
+   "options": [
+    "West Virginia",
+    "Tennessee",
+    "Kentucky",
+    "Connecticut"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:348",
+     "s:54"
+    ],
+    "d": [
+     10,
+     -4
+    ]
+   },
+   "areas": {
+    "state": 62756,
+    "country": 93025
+   },
+   "fact": "West Virginia would fill about two thirds of Hungary.",
+   "sayAnswer": "West Virginia! It would fill about two thirds of Hungary.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Japan?",
+   "say": "Which US state is hiding inside Japan?",
+   "options": [
+    "Virginia",
+    "Kentucky",
+    "Ohio",
+    "Maryland"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:392",
+     "s:21"
+    ],
+    "d": [
+     -38,
+     73
+    ]
+   },
+   "areas": {
+    "state": 104656,
+    "country": 377915
+   },
+   "fact": "Japan is about three and a half times the size of Kentucky.",
+   "sayAnswer": "Kentucky! Japan is about three and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Lithuania?",
+   "say": "Which US state is hiding inside Lithuania?",
+   "options": [
+    "Tennessee",
+    "West Virginia",
+    "Maine",
+    "Maryland"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:440",
+     "s:24"
+    ],
+    "d": [
+     -46,
+     -24
+    ]
+   },
+   "areas": {
+    "state": 32131,
+    "country": 65286
+   },
+   "fact": "Lithuania is about twice the size of Maryland.",
+   "sayAnswer": "Maryland! Lithuania is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside South Africa?",
+   "say": "Which US state is hiding inside South Africa?",
+   "options": [
+    "Colorado",
+    "Montana",
+    "Oregon",
+    "Arizona"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:710",
+     "s:8"
+    ],
+    "d": [
+     151,
+     -22
+    ]
+   },
+   "areas": {
+    "state": 269601,
+    "country": 1219090
+   },
+   "fact": "South Africa is about four and a half times the size of Colorado.",
+   "sayAnswer": "Colorado! South Africa is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

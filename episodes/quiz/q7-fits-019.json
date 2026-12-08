@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-019",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Kenya?",
+   "say": "Which US state is hiding inside Kenya?",
+   "options": [
+    "North Dakota",
+    "Georgia",
+    "Utah",
+    "Washington"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:404",
+     "s:53"
+    ],
+    "d": [
+     -56,
+     -117
+    ]
+   },
+   "areas": {
+    "state": 184661,
+    "country": 580367
+   },
+   "fact": "Kenya is about three times the size of Washington.",
+   "sayAnswer": "Washington! Kenya is about three times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Venezuela?",
+   "say": "Which US state is hiding inside Venezuela?",
+   "options": [
+    "Nebraska",
+    "Idaho",
+    "Utah",
+    "Michigan"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:862",
+     "s:31"
+    ],
+    "d": [
+     325,
+     -99
+    ]
+   },
+   "areas": {
+    "state": 200330,
+    "country": 912050
+   },
+   "fact": "Venezuela is about four and a half times the size of Nebraska.",
+   "sayAnswer": "Nebraska! Venezuela is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Eritrea?",
+   "say": "Which US state is hiding inside Eritrea?",
+   "options": [
+    "Kentucky",
+    "Mississippi",
+    "Maine",
+    "Maryland"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:232",
+     "s:23"
+    ],
+    "d": [
+     -117,
+     -25
+    ]
+   },
+   "areas": {
+    "state": 91633,
+    "country": 117600
+   },
+   "fact": "Maine would cover about 80% of Eritrea.",
+   "sayAnswer": "Maine! It would cover about 80 percent of Eritrea.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Armenia?",
+   "say": "Which US state is hiding inside Armenia?",
+   "options": [
+    "Massachusetts",
+    "Connecticut",
+    "New Hampshire",
+    "Maryland"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:51",
+     "s:9"
+    ],
+    "d": [
+     -63,
+     -32
+    ]
+   },
+   "areas": {
+    "state": 14357,
+    "country": 29743
+   },
+   "fact": "Armenia is about twice the size of Connecticut.",
+   "sayAnswer": "Connecticut! Armenia is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Ethiopia?",
+   "say": "Which US state is hiding inside Ethiopia?",
+   "options": [
+    "Nevada",
+    "California",
+    "Oregon",
+    "Montana"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:231",
+     "s:41"
+    ],
+    "d": [
+     16,
+     19
+    ]
+   },
+   "areas": {
+    "state": 254799,
+    "country": 1104300
+   },
+   "fact": "Ethiopia is about four and a half times the size of Oregon.",
+   "sayAnswer": "Oregon! Ethiopia is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

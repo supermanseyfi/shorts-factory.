@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-013",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Belgium?",
+   "say": "Which US state is hiding inside Belgium?",
+   "options": [
+    "Maryland",
+    "Connecticut",
+    "Massachusetts",
+    "Rhode Island"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:56",
+     "s:9"
+    ],
+    "d": [
+     -15,
+     -5
+    ]
+   },
+   "areas": {
+    "state": 14357,
+    "country": 30528
+   },
+   "fact": "Belgium is about twice the size of Connecticut.",
+   "sayAnswer": "Connecticut! Belgium is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Mozambique?",
+   "say": "Which US state is hiding inside Mozambique?",
+   "options": [
+    "Missouri",
+    "Iowa",
+    "Oklahoma",
+    "New York"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:508",
+     "s:29"
+    ],
+    "d": [
+     309,
+     -382
+    ]
+   },
+   "areas": {
+    "state": 180540,
+    "country": 799380
+   },
+   "fact": "Mozambique is about four and a half times the size of Missouri.",
+   "sayAnswer": "Missouri! Mozambique is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Honduras?",
+   "say": "Which US state is hiding inside Honduras?",
+   "options": [
+    "New Hampshire",
+    "Massachusetts",
+    "West Virginia",
+    "New Jersey"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:340",
+     "s:54"
+    ],
+    "d": [
+     -24,
+     -31
+    ]
+   },
+   "areas": {
+    "state": 62756,
+    "country": 112492
+   },
+   "fact": "Honduras is about twice the size of West Virginia.",
+   "sayAnswer": "West Virginia! Honduras is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Guyana?",
+   "say": "Which US state is hiding inside Guyana?",
+   "options": [
+    "Washington",
+    "Nebraska",
+    "Florida",
+    "Wisconsin"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:328",
+     "s:55"
+    ],
+    "d": [
+     -16,
+     -160
+    ]
+   },
+   "areas": {
+    "state": 169635,
+    "country": 214969
+   },
+   "fact": "Wisconsin would cover about 80% of Guyana.",
+   "sayAnswer": "Wisconsin! It would cover about 80 percent of Guyana.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Mali?",
+   "say": "Which US state is hiding inside Mali?",
+   "options": [
+    "Montana",
+    "California",
+    "New Mexico",
+    "Michigan"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:466",
+     "s:35"
+    ],
+    "d": [
+     352,
+     -455
+    ]
+   },
+   "areas": {
+    "state": 314917,
+    "country": 1240192
+   },
+   "fact": "Mali is about four times the size of New Mexico.",
+   "sayAnswer": "New Mexico! Mali is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

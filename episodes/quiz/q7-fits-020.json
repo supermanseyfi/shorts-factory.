@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-020",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Can you name the US state hiding inside each country? Five rounds, three seconds each!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Portugal?",
+   "say": "Which US state is hiding inside Portugal?",
+   "options": [
+    "New Jersey",
+    "Delaware",
+    "Massachusetts",
+    "New Hampshire"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:620",
+     "s:33"
+    ],
+    "d": [
+     -33,
+     -30
+    ]
+   },
+   "areas": {
+    "state": 24214,
+    "country": 92090
+   },
+   "fact": "Portugal is about four times the size of New Hampshire.",
+   "sayAnswer": "New Hampshire! Portugal is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Zambia?",
+   "say": "Which US state is hiding inside Zambia?",
+   "options": [
+    "Kansas",
+    "North Dakota",
+    "Missouri",
+    "Wisconsin"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:894",
+     "s:38"
+    ],
+    "d": [
+     -262,
+     264
+    ]
+   },
+   "areas": {
+    "state": 183108,
+    "country": 752612
+   },
+   "fact": "Zambia is about four times the size of North Dakota.",
+   "sayAnswer": "North Dakota! Zambia is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Cameroon?",
+   "say": "Which US state is hiding inside Cameroon?",
+   "options": [
+    "Utah",
+    "Nevada",
+    "North Dakota",
+    "Idaho"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:120",
+     "s:49"
+    ],
+    "d": [
+     -44,
+     163
+    ]
+   },
+   "areas": {
+    "state": 219882,
+    "country": 475650
+   },
+   "fact": "Cameroon is about twice the size of Utah.",
+   "sayAnswer": "Utah! Cameroon is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside the Dominican Republic?",
+   "say": "Which US state is hiding inside the Dominican Republic?",
+   "options": [
+    "Rhode Island",
+    "Connecticut",
+    "New Jersey",
+    "New Hampshire"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:214",
+     "s:34"
+    ],
+    "d": [
+     -89,
+     3
+    ]
+   },
+   "areas": {
+    "state": 22591,
+    "country": 48670
+   },
+   "fact": "The Dominican Republic is about twice the size of New Jersey.",
+   "sayAnswer": "New Jersey! The Dominican Republic is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Mongolia?",
+   "say": "Which US state is hiding inside Mongolia?",
+   "options": [
+    "California",
+    "Oregon",
+    "Arizona",
+    "Montana"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:496",
+     "s:30"
+    ],
+    "d": [
+     -657,
+     124
+    ]
+   },
+   "areas": {
+    "state": 380831,
+    "country": 1564116
+   },
+   "fact": "Mongolia is about four times the size of Montana.",
+   "sayAnswer": "Montana! Mongolia is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

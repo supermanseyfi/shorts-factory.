@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-018",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "A US state is hiding inside each of these countries. Can you name all five?"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Nigeria?",
+   "say": "Which US state is hiding inside Nigeria?",
+   "options": [
+    "Washington",
+    "South Dakota",
+    "Oklahoma",
+    "Idaho"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:566",
+     "s:16"
+    ],
+    "d": [
+     -138,
+     -166
+    ]
+   },
+   "areas": {
+    "state": 216443,
+    "country": 923768
+   },
+   "fact": "Nigeria is about four and a half times the size of Idaho.",
+   "sayAnswer": "Idaho! Nigeria is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Sri Lanka?",
+   "say": "Which US state is hiding inside Sri Lanka?",
+   "options": [
+    "Rhode Island",
+    "West Virginia",
+    "Vermont",
+    "Indiana"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:144",
+     "s:50"
+    ],
+    "d": [
+     -6,
+     93
+    ]
+   },
+   "areas": {
+    "state": 24906,
+    "country": 67240
+   },
+   "fact": "Sri Lanka is about two and a half times the size of Vermont.",
+   "sayAnswer": "Vermont! Sri Lanka is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Bangladesh?",
+   "say": "Which US state is hiding inside Bangladesh?",
+   "options": [
+    "Tennessee",
+    "South Carolina",
+    "Pennsylvania",
+    "West Virginia"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:50",
+     "s:45"
+    ],
+    "d": [
+     -72,
+     -9
+    ]
+   },
+   "areas": {
+    "state": 82933,
+    "country": 148460
+   },
+   "fact": "Bangladesh is about twice the size of South Carolina.",
+   "sayAnswer": "South Carolina! Bangladesh is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Costa Rica?",
+   "say": "Which US state is hiding inside Costa Rica?",
+   "options": [
+    "Massachusetts",
+    "Vermont",
+    "West Virginia",
+    "Rhode Island"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:188",
+     "s:25"
+    ],
+    "d": [
+     37,
+     -25
+    ]
+   },
+   "areas": {
+    "state": 27336,
+    "country": 51180
+   },
+   "fact": "Costa Rica is about twice the size of Massachusetts.",
+   "sayAnswer": "Massachusetts! Costa Rica is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Libya?",
+   "say": "Which US state is hiding inside Libya?",
+   "options": [
+    "California",
+    "Nevada",
+    "New Mexico",
+    "Oregon"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:434",
+     "s:6"
+    ],
+    "d": [
+     -248,
+     142
+    ]
+   },
+   "areas": {
+    "state": 423967,
+    "country": 1759540
+   },
+   "fact": "Libya is about four times the size of California.",
+   "sayAnswer": "California! Libya is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

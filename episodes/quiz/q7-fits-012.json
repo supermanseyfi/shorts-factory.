@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-012",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "A US state is hiding inside each of these countries. Can you name all five?"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Sweden?",
+   "say": "Which US state is hiding inside Sweden?",
+   "options": [
+    "Illinois",
+    "Kentucky",
+    "Arkansas",
+    "Mississippi"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:752",
+     "s:28"
+    ],
+    "d": [
+     -217,
+     174
+    ]
+   },
+   "areas": {
+    "state": 125438,
+    "country": 450295
+   },
+   "fact": "Sweden is about three and a half times the size of Mississippi.",
+   "sayAnswer": "Mississippi! Sweden is about three and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Guatemala?",
+   "say": "Which US state is hiding inside Guatemala?",
+   "options": [
+    "Vermont",
+    "Indiana",
+    "Maryland",
+    "Kentucky"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:320",
+     "s:18"
+    ],
+    "d": [
+     -51,
+     82
+    ]
+   },
+   "areas": {
+    "state": 94326,
+    "country": 108889
+   },
+   "fact": "Indiana would cover about 85% of Guatemala.",
+   "sayAnswer": "Indiana! It would cover about 85 percent of Guatemala.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Mauritania?",
+   "say": "Which US state is hiding inside Mauritania?",
+   "options": [
+    "Wyoming",
+    "Minnesota",
+    "California",
+    "Utah"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:478",
+     "s:56"
+    ],
+    "d": [
+     166,
+     -318
+    ]
+   },
+   "areas": {
+    "state": 253335,
+    "country": 1030700
+   },
+   "fact": "Mauritania is about four times the size of Wyoming.",
+   "sayAnswer": "Wyoming! Mauritania is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Jamaica?",
+   "say": "Which US state is hiding inside Jamaica?",
+   "options": [
+    "Delaware",
+    "Vermont",
+    "Rhode Island",
+    "Connecticut"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:388",
+     "s:44"
+    ],
+    "d": [
+     8,
+     7
+    ]
+   },
+   "areas": {
+    "state": 4001,
+    "country": 10991
+   },
+   "fact": "Jamaica is almost three times the size of Rhode Island.",
+   "sayAnswer": "Rhode Island! Jamaica is almost three times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Chad?",
+   "say": "Which US state is hiding inside Chad?",
+   "options": [
+    "Nevada",
+    "California",
+    "Minnesota",
+    "Idaho"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:148",
+     "s:32"
+    ],
+    "d": [
+     55,
+     -458
+    ]
+   },
+   "areas": {
+    "state": 286380,
+    "country": 1284000
+   },
+   "fact": "Chad is about four and a half times the size of Nevada.",
+   "sayAnswer": "Nevada! Chad is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

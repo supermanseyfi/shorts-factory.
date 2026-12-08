@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-015",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "A US state is hiding inside each of these countries. Can you name all five?"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Austria?",
+   "say": "Which US state is hiding inside Austria?",
+   "options": [
+    "Massachusetts",
+    "New Jersey",
+    "Delaware",
+    "West Virginia"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:40",
+     "s:34"
+    ],
+    "d": [
+     116,
+     -15
+    ]
+   },
+   "areas": {
+    "state": 22591,
+    "country": 83878
+   },
+   "fact": "Austria is about three and a half times the size of New Jersey.",
+   "sayAnswer": "New Jersey! Austria is about three and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Afghanistan?",
+   "say": "Which US state is hiding inside Afghanistan?",
+   "options": [
+    "Nebraska",
+    "Missouri",
+    "North Dakota",
+    "Oklahoma"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:4",
+     "s:40"
+    ],
+    "d": [
+     -113,
+     275
+    ]
+   },
+   "areas": {
+    "state": 181037,
+    "country": 652864
+   },
+   "fact": "Afghanistan is about three and a half times the size of Oklahoma.",
+   "sayAnswer": "Oklahoma! Afghanistan is about three and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Laos?",
+   "say": "Which US state is hiding inside Laos?",
+   "options": [
+    "Ohio",
+    "Arkansas",
+    "Pennsylvania",
+    "Virginia"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:418",
+     "s:39"
+    ],
+    "d": [
+     -86,
+     -90
+    ]
+   },
+   "areas": {
+    "state": 116098,
+    "country": 236800
+   },
+   "fact": "Laos is about twice the size of Ohio.",
+   "sayAnswer": "Ohio! Laos is about twice its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Estonia?",
+   "say": "Which US state is hiding inside Estonia?",
+   "options": [
+    "Maryland",
+    "Rhode Island",
+    "Massachusetts",
+    "New Hampshire"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:233",
+     "s:25"
+    ],
+    "d": [
+     64,
+     -1
+    ]
+   },
+   "areas": {
+    "state": 27336,
+    "country": 45339
+   },
+   "fact": "Massachusetts would fill about two thirds of Estonia.",
+   "sayAnswer": "Massachusetts! It would fill about two thirds of Estonia.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Bolivia?",
+   "say": "Which US state is hiding inside Bolivia?",
+   "options": [
+    "Utah",
+    "Michigan",
+    "South Dakota",
+    "Nevada"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:68",
+     "s:26"
+    ],
+    "d": [
+     40,
+     -203
+    ]
+   },
+   "areas": {
+    "state": 250487,
+    "country": 1098581
+   },
+   "fact": "Bolivia is about four and a half times the size of Michigan.",
+   "sayAnswer": "Michigan! Bolivia is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

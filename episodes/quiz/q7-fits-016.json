@@ -1,0 +1,208 @@
+{
+ "id": "q7-fits-016",
+ "template": "quiz",
+ "lang": "en-US",
+ "proj": "laea",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.15
+ },
+ "series": "WHICH STATE FITS INSIDE?",
+ "title": [
+  "WHICH STATE",
+  "FITS",
+  "INSIDE?"
+ ],
+ "sub": "5 COUNTRIES · 3 SECONDS EACH",
+ "hook": {
+  "say": "Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!"
+ },
+ "outro": {
+  "say": "How many did you get? Comment your score!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU GET?",
+  "COMMENT YOUR SCORE"
+ ],
+ "ranks": [
+  [
+   "5/5",
+   "GEOGRAPHY GENIUS"
+  ],
+  [
+   "3-4",
+   "WORLD EXPLORER"
+  ],
+  [
+   "0-2",
+   "TIME TO TRAVEL"
+  ]
+ ],
+ "questions": [
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Peru?",
+   "say": "Which US state is hiding inside Peru?",
+   "options": [
+    "Montana",
+    "Minnesota",
+    "Arizona",
+    "Colorado"
+   ],
+   "answer": 2,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:604",
+     "s:4"
+    ],
+    "d": [
+     -440,
+     -126
+    ]
+   },
+   "areas": {
+    "state": 295234,
+    "country": 1285216
+   },
+   "fact": "Peru is about four and a half times the size of Arizona.",
+   "sayAnswer": "Arizona! Peru is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Czechia?",
+   "say": "Which US state is hiding inside Czechia?",
+   "options": [
+    "New Hampshire",
+    "Maryland",
+    "South Carolina",
+    "Connecticut"
+   ],
+   "answer": 1,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:203",
+     "s:24"
+    ],
+    "d": [
+     14,
+     36
+    ]
+   },
+   "areas": {
+    "state": 32131,
+    "country": 78871
+   },
+   "fact": "Czechia is about two and a half times the size of Maryland.",
+   "sayAnswer": "Maryland! Czechia is about two and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Pakistan?",
+   "say": "Which US state is hiding inside Pakistan?",
+   "options": [
+    "Wyoming",
+    "Utah",
+    "Michigan",
+    "South Dakota"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:586",
+     "s:46"
+    ],
+    "d": [
+     -173,
+     405
+    ]
+   },
+   "areas": {
+    "state": 199729,
+    "country": 882363
+   },
+   "fact": "Pakistan is about four and a half times the size of South Dakota.",
+   "sayAnswer": "South Dakota! Pakistan is about four and a half times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside Kuwait?",
+   "say": "Which US state is hiding inside Kuwait?",
+   "options": [
+    "Delaware",
+    "Maryland",
+    "Connecticut",
+    "Vermont"
+   ],
+   "answer": 0,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:414",
+     "s:10"
+    ],
+    "d": [
+     5,
+     -23
+    ]
+   },
+   "areas": {
+    "state": 6446,
+    "country": 17818
+   },
+   "fact": "Kuwait is almost three times the size of Delaware.",
+   "sayAnswer": "Delaware! Kuwait is almost three times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  {
+   "kind": "fit",
+   "q": "Which US state is hiding inside the Central African Republic?",
+   "say": "Which US state is hiding inside the Central African Republic?",
+   "options": [
+    "Louisiana",
+    "Florida",
+    "Illinois",
+    "Georgia"
+   ],
+   "answer": 3,
+   "visual": {
+    "type": "fit",
+    "ids": [
+     "c:140",
+     "s:13"
+    ],
+    "d": [
+     353,
+     -55
+    ]
+   },
+   "areas": {
+    "state": 153910,
+    "country": 622984
+   },
+   "fact": "The Central African Republic is about four times the size of Georgia.",
+   "sayAnswer": "Georgia! The Central African Republic is about four times its size.",
+   "src": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  }
+ ]
+}

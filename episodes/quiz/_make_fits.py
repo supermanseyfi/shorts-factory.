@@ -1,4 +1,4 @@
-"""Writes the "Which state fits inside this country?" quizzes (q7-fits-001..010):  python3 episodes/quiz/_make_fits.py
+"""Writes the "Which state fits inside this country?" quizzes (q7-fits-001..020):  python3 episodes/quiz/_make_fits.py
 Each question shows a US state drawn inside a country at the same scale; the viewer names the state.
 Areas are total areas (km²) from Wikipedia's lists of US states by area and of countries by area; every state is at least 3% smaller than its country.
 Country outlines are Natural Earth 50m, state outlines us-atlas 10m (land only, so Michigan is drawn without its lake waters)."""
@@ -28,7 +28,58 @@ CO = {k: v for k, v in [
  ("South Korea", ("South Korea", "South Korea", "South Korea", 100432)), ("Congo", ("Congo", "the Republic of the Congo", "the Republic of the Congo", 342000)), ("Bulgaria", ("Bulgaria", "Bulgaria", "Bulgaria", 110879)),
  ("Iceland", ("Iceland", "Iceland", "Iceland", 103000)), ("Latvia", ("Latvia", "Latvia", "Latvia", 64594)), ("Switzerland", ("Switzerland", "Switzerland", "Switzerland", 41291)),
  ("Netherlands", ("Netherlands", "the Netherlands", "the Netherlands", 41865)), ("Denmark", ("Denmark", "Denmark", "Denmark", 42947)), ("Albania", ("Albania", "Albania", "Albania", 28748)),
- ("Slovenia", ("Slovenia", "Slovenia", "Slovenia", 20273)), ("Qatar", ("Qatar", "Qatar", "Qatar", 11586)), ("Lebanon", ("Lebanon", "Lebanon", "Lebanon", 10452))]}
+ ("Slovenia", ("Slovenia", "Slovenia", "Slovenia", 20273)), ("Qatar", ("Qatar", "Qatar", "Qatar", 11586)), ("Lebanon", ("Lebanon", "Lebanon", "Lebanon", 10452)),
+ # second batch (011-020)
+ ("Tanzania", ("Tanzania", "Tanzania", "Tanzania", 947303)),
+ ("Ireland", ("Ireland", "Ireland", "Ireland", 70273)),
+ ("Suriname", ("Suriname", "Suriname", "Suriname", 163820)),
+ ("Rwanda", ("Rwanda", "Rwanda", "Rwanda", 26338)),
+ ("Argentina", ("Argentina", "Argentina", "Argentina", 2780400)),
+ ("Mauritania", ("Mauritania", "Mauritania", "Mauritania", 1030700)),
+ ("Guatemala", ("Guatemala", "Guatemala", "Guatemala", 108889)),
+ ("Sweden", ("Sweden", "Sweden", "Sweden", 450295)),
+ ("Jamaica", ("Jamaica", "Jamaica", "Jamaica", 10991)),
+ ("Chad", ("Chad", "Chad", "Chad", 1284000)),
+ ("Mozambique", ("Mozambique", "Mozambique", "Mozambique", 799380)),
+ ("Honduras", ("Honduras", "Honduras", "Honduras", 112492)),
+ ("Guyana", ("Guyana", "Guyana", "Guyana", 214969)),
+ ("Belgium", ("Belgium", "Belgium", "Belgium", 30528)),
+ ("Mali", ("Mali", "Mali", "Mali", 1240192)),
+ ("Myanmar", ("Myanmar", "Myanmar", "Myanmar", 676578)),
+ ("Jordan", ("Jordan", "Jordan", "Jordan", 89318)),
+ ("Botswana", ("Botswana", "Botswana", "Botswana", 582000)),
+ ("Montenegro", ("Montenegro", "Montenegro", "Montenegro", 13888)),
+ ("India", ("India", "India", "India", 3287263)),
+ ("Afghanistan", ("Afghanistan", "Afghanistan", "Afghanistan", 652864)),
+ ("Austria", ("Austria", "Austria", "Austria", 83878)),
+ ("Laos", ("Laos", "Laos", "Laos", 236800)),
+ ("Estonia", ("Estonia", "Estonia", "Estonia", 45339)),
+ ("Bolivia", ("Bolivia", "Bolivia", "Bolivia", 1098581)),
+ ("Pakistan", ("Pakistan", "Pakistan", "Pakistan", 882363)),
+ ("Czechia", ("Czechia", "Czechia", "Czechia", 78871)),
+ ("Central African Republic", ("Central African Rep.", "the Central African Republic", "the Central African Republic", 622984)),
+ ("Kuwait", ("Kuwait", "Kuwait", "Kuwait", 17818)),
+ ("Peru", ("Peru", "Peru", "Peru", 1285216)),
+ ("Egypt", ("Egypt", "Egypt", "Egypt", 1001450)),
+ ("Hungary", ("Hungary", "Hungary", "Hungary", 93025)),
+ ("Japan", ("Japan", "Japan", "Japan", 377915)),
+ ("Lithuania", ("Lithuania", "Lithuania", "Lithuania", 65286)),
+ ("South Africa", ("South Africa", "South Africa", "South Africa", 1219090)),
+ ("Nigeria", ("Nigeria", "Nigeria", "Nigeria", 923768)),
+ ("Sri Lanka", ("Sri Lanka", "Sri Lanka", "Sri Lanka", 67240)),
+ ("Bangladesh", ("Bangladesh", "Bangladesh", "Bangladesh", 148460)),
+ ("Costa Rica", ("Costa Rica", "Costa Rica", "Costa Rica", 51180)),
+ ("Libya", ("Libya", "Libya", "Libya", 1759540)),
+ ("Venezuela", ("Venezuela", "Venezuela", "Venezuela", 912050)),
+ ("Eritrea", ("Eritrea", "Eritrea", "Eritrea", 117600)),
+ ("Kenya", ("Kenya", "Kenya", "Kenya", 580367)),
+ ("Armenia", ("Armenia", "Armenia", "Armenia", 29743)),
+ ("Ethiopia", ("Ethiopia", "Ethiopia", "Ethiopia", 1104300)),
+ ("Zambia", ("Zambia", "Zambia", "Zambia", 752612)),
+ ("Portugal", ("Portugal", "Portugal", "Portugal", 92090)),
+ ("Cameroon", ("Cameroon", "Cameroon", "Cameroon", 475650)),
+ ("Dominican Republic", ("Dominican Rep.", "the Dominican Republic", "the Dominican Republic", 48670)),
+ ("Mongolia", ("Mongolia", "Mongolia", "Mongolia", 1564116))]}
 # ten videos, five (state, country) pairs each, easy -> hard
 SETS = [
  [("Montana", "Türkiye"), ("New York", "Italy"), ("Arizona", "Germany"), ("Maine", "United Kingdom"), ("Texas", "Mexico")],
@@ -40,7 +91,18 @@ SETS = [
  [("Louisiana", "Ghana"), ("Iowa", "Cambodia"), ("New Jersey", "Albania"), ("Pennsylvania", "Syria"), ("Kansas", "Turkmenistan")],
  [("South Dakota", "Ecuador"), ("Delaware", "Qatar"), ("Mississippi", "Tunisia"), ("Missouri", "Senegal"), ("Utah", "Papua New Guinea")],
  [("Idaho", "Ivory Coast"), ("Arkansas", "Uganda"), ("Rhode Island", "Lebanon"), ("Tennessee", "Kyrgyzstan"), ("Nebraska", "Yemen")],
- [("North Carolina", "Guinea"), ("Kentucky", "Belarus"), ("Minnesota", "Madagascar"), ("Virginia", "Oman"), ("North Dakota", "Burkina Faso")]]
+ [("North Carolina", "Guinea"), ("Kentucky", "Belarus"), ("Minnesota", "Madagascar"), ("Virginia", "Oman"), ("North Dakota", "Burkina Faso")],
+ # second batch (011-020): countries not used above; states repeat, ratios go down to about a quarter
+ [("Vermont", "Ireland"), ("Kansas", "Tanzania"), ("Arkansas", "Suriname"), ("Delaware", "Rwanda"), ("Alaska", "Argentina")],
+ [("Mississippi", "Sweden"), ("Indiana", "Guatemala"), ("Wyoming", "Mauritania"), ("Rhode Island", "Jamaica"), ("Nevada", "Chad")],
+ [("Connecticut", "Belgium"), ("Missouri", "Mozambique"), ("West Virginia", "Honduras"), ("Wisconsin", "Guyana"), ("New Mexico", "Mali")],
+ [("New Hampshire", "Jordan"), ("Illinois", "Myanmar"), ("Minnesota", "Botswana"), ("Rhode Island", "Montenegro"), ("Alaska", "India")],
+ [("New Jersey", "Austria"), ("Oklahoma", "Afghanistan"), ("Ohio", "Laos"), ("Massachusetts", "Estonia"), ("Michigan", "Bolivia")],
+ [("Arizona", "Peru"), ("Maryland", "Czechia"), ("South Dakota", "Pakistan"), ("Delaware", "Kuwait"), ("Georgia", "Central African Republic")],
+ [("Texas", "Egypt"), ("West Virginia", "Hungary"), ("Kentucky", "Japan"), ("Maryland", "Lithuania"), ("Colorado", "South Africa")],
+ [("Idaho", "Nigeria"), ("Vermont", "Sri Lanka"), ("South Carolina", "Bangladesh"), ("Massachusetts", "Costa Rica"), ("California", "Libya")],
+ [("Washington", "Kenya"), ("Nebraska", "Venezuela"), ("Maine", "Eritrea"), ("Connecticut", "Armenia"), ("Oregon", "Ethiopia")],
+ [("New Hampshire", "Portugal"), ("North Dakota", "Zambia"), ("Utah", "Cameroon"), ("New Jersey", "Dominican Republic"), ("Montana", "Mongolia")]]
 LOOKALIKE = [{"Colorado", "Wyoming"}, {"North Dakota", "South Dakota"}, {"Vermont", "New Hampshire"}, {"Alabama", "Mississippi"}]   # never offered together: too close to call from a small outline
 HOOKS = ["Which US state fits inside this country? Five countries, five hidden states. The last one is tricky!",
          "Can you name the US state hiding inside each country? Five rounds, three seconds each!",
@@ -51,7 +113,7 @@ def fact(s, c, shown, spoken):
     if r >= .7: p = round(r * 20) * 5; return f"{s} would cover about {p}% of {shown}.", f"It would cover about {p} percent of {spoken}."
     if r >= .58: return f"{s} would fill about two thirds of {shown}.", f"It would fill about two thirds of {spoken}."
     if r >= .45: return f"{C} is about twice the size of {s}.", f"{K} is about twice its size."
-    k = 1 / r; t = "more than twice" if k < 2.4 else "about two and a half times" if k < 2.7 else "almost three times" if k < 3 else "about three times"
+    k = 1 / r; t = "more than twice" if k < 2.4 else "about two and a half times" if k < 2.7 else "almost three times" if k < 3 else "about three times" if k < 3.3 else "about three and a half times" if k < 3.75 else "about four times" if k < 4.25 else "about four and a half times"
     return f"{C} is {t} the size of {s}.", f"{K} is {t} its size."
 def main():
     os.makedirs("build", exist_ok=True); subprocess.check_call(["node", "tools/fit_shapes.mjs", "build/fit_shapes.json"])
