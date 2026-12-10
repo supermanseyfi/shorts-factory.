@@ -16,7 +16,7 @@ for (const f of fc.features) {
   }
 }
 if (ep.map.detail) {   // detailed coastline for one or more countries (tools/coast_detail.py): replaces their Natural Earth polygons, so small islands missing from the 50m data exist and can be `island` markers
-  const det = JSON.parse(fs.readFileSync(ep.map.detail));
+  const det = Object.assign({}, ...[].concat(ep.map.detail).map(f => JSON.parse(fs.readFileSync(f))));   // one file or a list of files
   for (const [id, rings] of Object.entries(det)) {
     const name = (out.find(o => o.id === id) || {}).name || id;
     for (let i = out.length - 1; i >= 0; i--) if (out[i].id === id) out.splice(i, 1);
