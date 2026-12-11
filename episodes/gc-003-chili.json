@@ -33,7 +33,7 @@
    "clock": "FIRST BITE",
    "focus": "mouth",
    "label": "MOUTH",
-   "labelY": 560,
+   "labelY": 410,
    "level": {
     "label": "HEAT ALARM",
     "value": 0.5
@@ -182,7 +182,7 @@
    "clock": "THE FIX",
    "focus": "mouth",
    "label": "MOUTH",
-   "labelY": 560,
+   "labelY": 410,
    "tail": 0.5,
    "level": {
     "label": "HEAT ALARM",

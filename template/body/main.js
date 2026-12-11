@@ -30,51 +30,105 @@ const sx = x => (x - C[0]) * C[2] + 540, sy = y => (y - C[1]) * C[2] + 770;
 const along = (pts, u) => { const n = pts.length - 1, f = clamp(u) * n, i = Math.min(n - 1, Math.floor(f)), k = f - i; return [lerp(pts[i][0], pts[i + 1][0], k), lerp(pts[i][1], pts[i + 1][1], k)]; };
 
 // ------------------------------------------------------------ drawing: silhouette and organs (all in body space, under the camera transform)
+const hexv = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+const mix = (c, k, a = 1) => { const v = hexv(c).map(x => Math.round(k > 0 ? x + (255 - x) * k : x * (1 + k))); return `rgba(${v[0]},${v[1]},${v[2]},${a})`; };
+function shaded(pathFn, col, cx, cy, r, on, t) {            // a solid organ: lit from the upper left, dark rim, soft highlight
+  g.save(); pathFn(); const gr = g.createRadialGradient(cx - r * .32, cy - r * .36, r * .08, cx, cy, r * 1.2); gr.addColorStop(0, mix(col, .5)); gr.addColorStop(.45, col); gr.addColorStop(1, mix(col, -.55));
+  g.fillStyle = gr; if (on) { g.shadowColor = mix(col, .3); g.shadowBlur = 30 + 14 * Math.sin(t * 4); } g.fill(); g.shadowBlur = 0; g.clip();
+  g.strokeStyle = 'rgba(20,0,10,.4)'; g.lineWidth = Math.max(5, r * .14); pathFn(); g.stroke();
+  g.fillStyle = 'rgba(255,255,255,.2)'; g.beginPath(); g.ellipse(cx - r * .3, cy - r * .42, r * .36, r * .16, -.5, 0, TAU); g.fill(); g.restore(); }
+function tube(pathFn, w, col, on, t) {                      // a tubular organ or vessel: dark edge, body colour, highlight line
+  g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; pathFn(); if (on) { g.shadowColor = mix(col, .3); g.shadowBlur = 26 + 12 * Math.sin(t * 4); } g.strokeStyle = mix(col, -.5); g.lineWidth = w; g.stroke(); g.shadowBlur = 0;
+  g.strokeStyle = col; g.lineWidth = w * .74; g.stroke(); g.translate(-w * .13, -w * .13); pathFn(); g.strokeStyle = mix(col, .55, .55); g.lineWidth = w * .2; g.stroke(); g.restore(); }
+const bodyHalf = () => { g.moveTo(-1, 214); g.lineTo(30, 206); g.lineTo(33, 244); g.bezierCurveTo(42, 262, 92, 270, 130, 282); g.bezierCurveTo(172, 292, 194, 322, 196, 362);
+  g.bezierCurveTo(206, 440, 206, 520, 212, 600); g.bezierCurveTo(222, 680, 236, 780, 240, 880); g.bezierCurveTo(246, 930, 240, 985, 222, 990); g.bezierCurveTo(205, 992, 196, 950, 196, 900);
+  g.bezierCurveTo(190, 800, 180, 700, 171, 612); g.bezierCurveTo(165, 520, 160, 450, 151, 398); g.bezierCurveTo(147, 480, 139, 560, 133, 640); g.bezierCurveTo(128, 700, 150, 760, 158, 822);
+  g.bezierCurveTo(166, 900, 160, 1000, 150, 1100); g.lineTo(14, 1100); g.bezierCurveTo(16, 1020, 10, 962, -1, 936); };
+const headPath = () => { g.beginPath(); g.moveTo(300, 12); g.bezierCurveTo(348, 12, 375, 50, 375, 100); g.bezierCurveTo(375, 130, 371, 150, 364, 166); g.bezierCurveTo(356, 192, 336, 216, 300, 218);
+  g.bezierCurveTo(264, 216, 244, 192, 236, 166); g.bezierCurveTo(229, 150, 225, 130, 225, 100); g.bezierCurveTo(225, 50, 252, 12, 300, 12); g.closePath(); };
 function silhouette(a) {
-  g.save(); g.globalAlpha = a; const gr = g.createLinearGradient(0, 0, 0, 1100); gr.addColorStop(0, '#1d4576'); gr.addColorStop(.6, '#153258'); gr.addColorStop(1, 'rgba(14,34,64,0)');
-  g.fillStyle = gr; g.strokeStyle = 'rgba(140,225,255,.55)'; g.lineWidth = 3; g.shadowColor = 'rgba(100,210,255,.45)'; g.shadowBlur = 26; g.lineJoin = 'round';
-  g.beginPath();                                                                   // arms
-  for (const s of [-1, 1]) { g.moveTo(300 + s * 178, 290); g.bezierCurveTo(300 + s * 250, 300, 300 + s * 262, 420, 300 + s * 258, 560); g.lineTo(300 + s * 262, 1100); g.lineTo(300 + s * 196, 1100); g.lineTo(300 + s * 188, 420); g.closePath(); }
-  g.fill(); g.stroke();
-  g.beginPath(); g.moveTo(268, 195); g.lineTo(268, 238); g.bezierCurveTo(230, 262, 150, 262, 112, 300); g.bezierCurveTo(118, 420, 150, 560, 158, 700); g.bezierCurveTo(150, 800, 128, 900, 126, 1100);     // torso
-  g.lineTo(474, 1100); g.bezierCurveTo(472, 900, 450, 800, 442, 700); g.bezierCurveTo(450, 560, 482, 420, 488, 300); g.bezierCurveTo(450, 262, 370, 262, 332, 238); g.lineTo(332, 195); g.closePath(); g.fill(); g.stroke();
-  g.beginPath(); g.ellipse(300, 110, 80, 98, 0, 0, TAU); g.fill(); g.stroke();      // head
+  g.save(); g.globalAlpha = a; g.lineJoin = 'round'; g.lineCap = 'round';
+  const skin = g.createLinearGradient(0, 0, 0, 1100); skin.addColorStop(0, 'rgba(46,104,170,.62)'); skin.addColorStop(.55, 'rgba(30,74,130,.58)'); skin.addColorStop(.86, 'rgba(22,54,100,.4)'); skin.addColorStop(1, 'rgba(14,34,64,0)');
+  for (const s of [-1, 1]) { g.save(); g.translate(300, 0); g.scale(s, 1); g.beginPath(); bodyHalf(); g.closePath(); g.fillStyle = skin; g.fill();
+    g.clip(); g.beginPath(); bodyHalf(); g.strokeStyle = 'rgba(150,225,255,.2)'; g.lineWidth = 46; g.shadowColor = 'rgba(150,225,255,.5)'; g.shadowBlur = 30; g.stroke(); g.restore();           // rim light gives the body volume
+    g.save(); g.translate(300, 0); g.scale(s, 1); g.beginPath(); bodyHalf(); g.strokeStyle = 'rgba(160,230,255,.7)'; g.lineWidth = 2.5; g.shadowColor = 'rgba(100,210,255,.6)'; g.shadowBlur = 18; g.stroke(); g.restore(); }
+  for (const s of [-1, 1]) { g.beginPath(); g.ellipse(300 + s * 77, 116, 8, 20, s * .12, 0, TAU); g.fillStyle = skin; g.fill(); g.strokeStyle = 'rgba(160,230,255,.55)'; g.lineWidth = 2; g.stroke(); }                // ears
+  headPath(); g.fillStyle = skin; g.fill(); g.save(); g.clip(); headPath(); g.strokeStyle = 'rgba(150,225,255,.22)'; g.lineWidth = 40; g.shadowColor = 'rgba(150,225,255,.5)'; g.shadowBlur = 26; g.stroke(); g.restore();
+  headPath(); g.strokeStyle = 'rgba(160,230,255,.7)'; g.lineWidth = 2.5; g.shadowColor = 'rgba(100,210,255,.6)'; g.shadowBlur = 18; g.stroke(); g.shadowBlur = 0;
+  // skeleton, faint, like an X-ray under the skin
+  g.strokeStyle = g.fillStyle = 'rgba(214,236,255,.17)'; g.lineWidth = 7;
+  for (let y = 228, k = 0; y < 905; y += 23, k++) { g.beginPath(); g.roundRect(300 - 12 - k * .22, y, 24 + k * .44, 17, 5); g.fill(); }                                                   // spine
+  g.beginPath(); g.roundRect(291, 300, 18, 150, 8); g.fill();                                                                                                                             // sternum
+  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(300 + s * 14, 292); g.quadraticCurveTo(300 + s * 80, 262, 300 + s * 158, 280); g.stroke();                                           // clavicle
+    for (let i = 0; i < 10; i++) { const y = 300 + i * 23, wd = Math.min(150, 96 + i * 9) - (i > 7 ? (i - 7) * 14 : 0); g.beginPath(); g.moveTo(300 + s * 13, y); g.bezierCurveTo(300 + s * wd * .7, y - 14, 300 + s * wd, y + 4, 300 + s * wd, y + 28);
+      if (i < 7) g.bezierCurveTo(300 + s * wd, y + 52, 300 + s * 60, y + 58, 300 + s * 12, y + 46 - i * 2.5); else g.bezierCurveTo(300 + s * wd, y + 48, 300 + s * (wd - 30), y + 62, 300 + s * (wd - 62), y + 62); g.stroke(); }                         // ribs
+    g.beginPath(); g.moveTo(300 + s * 18, 838); g.bezierCurveTo(300 + s * 70, 800, 300 + s * 150, 800, 300 + s * 142, 868); g.bezierCurveTo(300 + s * 136, 915, 300 + s * 80, 930, 300 + s * 46, 965); g.bezierCurveTo(300 + s * 30, 985, 300 + s * 10, 975, 300 + s * 6, 950); g.stroke(); // pelvis
+    g.lineWidth = 15; g.beginPath(); g.moveTo(300 + s * 172, 318); g.lineTo(300 + s * 192, 600); g.stroke(); g.lineWidth = 9; g.beginPath(); g.moveTo(300 + s * 188, 622); g.lineTo(300 + s * 210, 880); g.moveTo(300 + s * 200, 620); g.lineTo(300 + s * 226, 878); g.stroke();   // arm bones
+    g.lineWidth = 20; g.beginPath(); g.moveTo(300 + s * 118, 900); g.lineTo(300 + s * 86, 1100); g.stroke(); g.lineWidth = 7; }                                                           // femur
+  g.lineWidth = 4; g.beginPath(); for (const s of [-1, 1]) { g.ellipse(300 + s * 27, 108, 15, 12, 0, 0, TAU); g.moveTo(300 + s * 62, 150); g.quadraticCurveTo(300 + s * 52, 196, 300, 206); } g.moveTo(300, 128); g.lineTo(292, 150); g.lineTo(308, 150); g.closePath(); g.stroke();   // eye sockets, jaw, nose
   g.restore();
 }
-function organStyle(name, focus, t) { const on = focus === name || (focus === 'gut' && (name === 'intestine' || name === 'stomach')) || (focus === 'head' && (name === 'brain' || name === 'mouth')), all = focus === 'body' || focus === 'skin' || focus === 'muscles';
-  g.globalAlpha = on ? 1 : all ? .78 : .3; g.fillStyle = g.strokeStyle = COL[name]; g.shadowColor = COL[name]; g.shadowBlur = on ? 30 + 14 * Math.sin(t * 4) : 0; return on; }
+const lungPath = s => () => { g.beginPath(); g.moveTo(300 + s * 22, 302); g.bezierCurveTo(300 + s * 70, 284, 300 + s * 124, 330, 300 + s * 137, 410); g.bezierCurveTo(300 + s * 145, 460, 300 + s * 140, 498, 300 + s * 132, 512);
+  g.bezierCurveTo(300 + s * 96, 520, 300 + s * 54, 502, 300 + s * (s > 0 ? 52 : 26), 472); g.bezierCurveTo(300 + s * (s > 0 ? 66 : 18), 420, 300 + s * 18, 350, 300 + s * 22, 302); g.closePath(); };
+const liverPath = () => { g.beginPath(); g.moveTo(148, 500); g.bezierCurveTo(165, 455, 250, 448, 300, 462); g.bezierCurveTo(330, 468, 345, 480, 342, 496); g.bezierCurveTo(325, 520, 285, 545, 240, 572); g.bezierCurveTo(205, 592, 165, 590, 152, 560); g.bezierCurveTo(144, 540, 144, 518, 148, 500); g.closePath(); };
+const stomachPath = () => { g.beginPath(); g.moveTo(345, 468); g.bezierCurveTo(350, 438, 396, 436, 419, 468); g.bezierCurveTo(446, 505, 441, 570, 410, 605); g.bezierCurveTo(385, 632, 340, 640, 312, 622); g.bezierCurveTo(299, 612, 304, 596, 318, 592); g.bezierCurveTo(350, 590, 362, 560, 352, 520); g.bezierCurveTo(348, 500, 344, 485, 345, 468); g.closePath(); };
+const brainPath = () => { g.beginPath(); for (let k = 0; k <= 72; k++) { const a = k / 72 * TAU, b = 1 + .045 * Math.sin(a * 11) + .03 * Math.sin(a * 17 + 1); const x = 300 + Math.cos(a) * 60 * b, y = 88 + Math.sin(a) * 47 * b; k ? g.lineTo(x, y) : g.moveTo(x, y); } g.closePath(); };
+const sip = (() => { const p = []; for (let k = 0; k <= 180; k++) { const s = k / 180; p.push([300 + 74 * Math.sin(s * 29) * (.75 + .25 * Math.sin(s * 7.3 + 1)) + 10 * Math.sin(s * 61), 716 + 138 * s + 15 * Math.sin(s * 47 + .6)]); } return p; })();
+const colonPts = (() => { const p = [], P = PATHS.colon; for (let k = 0; k <= 46; k++) p.push(along(P, k / 46)); return p; })();
 function organs(focus, t, beat) {
+  const all = focus === 'body' || focus === 'skin' || focus === 'muscles';
+  const isOn = n => focus === n || (focus === 'gut' && (n === 'intestine' || n === 'stomach')) || (focus === 'head' && (n === 'brain' || n === 'mouth'));
+  const al = n => isOn(n) ? 1 : all ? .9 : .34, ctx = k => all ? k : k * .45;
   g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
-  // vessels
-  g.globalAlpha = .35; g.strokeStyle = '#ff6b7a'; g.lineWidth = 5; for (const p of ['gut-liver', 'liver-heart', 'heart-brain', 'heart-kidneyL', 'heart-kidneyR']) { g.beginPath(); PATHS[p].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); }
-  // lungs (context only)
-  g.globalAlpha = focus === 'body' ? .4 : .2; g.fillStyle = COL.lungs; g.shadowBlur = 0; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(300 + s * 82, 390, 52, 92, s * .12, 0, TAU); g.fill(); }
-  // oesophagus
-  g.globalAlpha = .55; g.strokeStyle = '#e9a58f'; g.lineWidth = 11; g.beginPath(); g.moveTo(300, 185); g.lineTo(300, 300); g.bezierCurveTo(300, 400, 335, 420, 345, 475); g.stroke();
-  // kidneys
-  organStyle('kidneys', focus, t); for (const s of [-1, 1]) { g.beginPath(); g.ellipse(300 + s * 95, 660, 25, 42, s * -.18, 0, TAU); g.fill(); }
-  // colon
-  organStyle('colon', focus, t); g.lineWidth = 30; g.beginPath(); g.moveTo(205, 870); g.lineTo(197, 725); g.quadraticCurveTo(195, 690, 240, 690); g.lineTo(365, 690); g.quadraticCurveTo(405, 690, 403, 730); g.lineTo(403, 850); g.quadraticCurveTo(400, 900, 330, 905); g.quadraticCurveTo(300, 910, 300, 945); g.stroke();
-  // small intestine
-  organStyle('intestine', focus, t); g.lineWidth = 20; g.beginPath(); g.moveTo(330, 640); for (let r = 0; r < 5; r++) { const y = 728 + r * 30, d = r % 2 ? -1 : 1; g.bezierCurveTo(300 + d * 95, y - 30, 300 + d * 95, y, 300, y); g.bezierCurveTo(300 - d * 20, y, 300 - d * 70, y + 2, 300 - d * 60, y + 16); } g.stroke();
-  g.globalAlpha *= .5; g.strokeStyle = '#fff'; g.lineWidth = 3; g.shadowBlur = 0; g.beginPath(); for (let r = 0; r < 5; r++) { const y = 724 + r * 30; g.moveTo(262, y); g.lineTo(338, y); } g.stroke();
-  // pancreas
-  organStyle('pancreas', focus, t); g.beginPath(); g.ellipse(305, 615, 78, 15, -.14, 0, TAU); g.fill();
-  // liver
-  organStyle('liver', focus, t); g.beginPath(); g.moveTo(150, 492); g.bezierCurveTo(190, 452, 300, 458, 338, 492); g.bezierCurveTo(332, 532, 262, 562, 216, 582); g.bezierCurveTo(174, 592, 148, 552, 150, 492); g.closePath(); g.fill();
-  // stomach
-  organStyle('stomach', focus, t); g.beginPath(); g.moveTo(338, 470); g.bezierCurveTo(396, 464, 438, 510, 427, 566); g.bezierCurveTo(416, 616, 356, 636, 318, 609); g.bezierCurveTo(300, 594, 318, 576, 335, 570); g.bezierCurveTo(352, 558, 346, 510, 338, 470); g.closePath(); g.fill();
+  // trachea and lungs
+  g.globalAlpha = ctx(.7); for (const s of [-1, 1]) shaded(lungPath(s), '#c48a98', 300 + s * 84, 400, 110, false, t);
+  tube(() => { g.beginPath(); g.moveTo(300, 206); g.lineTo(300, 318); }, 17, '#d9c2c0', false, t);
+  g.strokeStyle = 'rgba(60,30,40,.35)'; g.lineWidth = 2; g.beginPath(); for (let y = 214; y < 316; y += 9) { g.moveTo(293, y); g.lineTo(307, y); } g.stroke();
+  g.strokeStyle = 'rgba(255,236,236,.55)'; g.lineWidth = 6; g.beginPath(); for (const s of [-1, 1]) { g.moveTo(300, 316); g.quadraticCurveTo(300 + s * 30, 338, 300 + s * 58, 372); g.moveTo(300 + s * 40, 350); g.lineTo(300 + s * 86, 352); g.moveTo(300 + s * 58, 372); g.lineTo(300 + s * 100, 420); g.moveTo(300 + s * 58, 372); g.lineTo(300 + s * 62, 440); } g.stroke();
+  // oesophagus (behind the windpipe, shows below it)
+  g.globalAlpha = ctx(.8); tube(() => { g.beginPath(); g.moveTo(304, 300); g.bezierCurveTo(306, 400, 338, 420, 347, 470); }, 13, '#dd9c88', false, t);
+  // great vessels: aorta (red) and vena cava (blue) with branches to the kidneys and legs
+  g.globalAlpha = ctx(.75); tube(() => { g.beginPath(); g.moveTo(292, 440); g.lineTo(290, 850); g.lineTo(256, 940); g.moveTo(290, 850); g.lineTo(326, 940); g.moveTo(291, 655); g.lineTo(222, 662); }, 9, '#4f73c9', false, t);
+  tube(() => { g.beginPath(); g.moveTo(308, 440); g.lineTo(306, 846); g.lineTo(272, 940); g.moveTo(306, 846); g.lineTo(342, 940); g.moveTo(307, 650); g.lineTo(378, 658); g.moveTo(307, 650); g.lineTo(240, 655); g.moveTo(296, 300); g.lineTo(286, 214); g.moveTo(316, 300); g.lineTo(316, 214); }, 9, '#d8423f', false, t);
+  // kidneys and ureters
+  g.globalAlpha = al('kidneys'); for (const s of [-1, 1]) { const cx = 300 + s * 98; tube(() => { g.beginPath(); g.moveTo(cx - s * 20, 672); g.bezierCurveTo(cx - s * 30, 780, 300 + s * 40, 880, 300 + s * 16, 968); }, 6, '#e6d6a2', false, t);
+    shaded(() => { g.beginPath(); g.ellipse(cx, 660, 26, 44, s * -.16, 0, TAU); }, '#a8452f', cx, 660, 44, isOn('kidneys'), t); g.fillStyle = 'rgba(60,10,10,.55)'; g.beginPath(); g.ellipse(cx - s * 20, 662, 8, 17, 0, 0, TAU); g.fill(); }
+  // spleen
+  g.globalAlpha = ctx(.85); shaded(() => { g.beginPath(); g.ellipse(446, 528, 15, 34, .38, 0, TAU); }, '#7c4170', 446, 528, 34, false, t);
+  // small intestine: one long coiled tube
+  g.globalAlpha = al('intestine'); for (let i = 0; i < sip.length - 1; i += 6) tube(() => { g.beginPath(); for (let k = i; k <= Math.min(sip.length - 1, i + 7); k++) k === i ? g.moveTo(sip[k][0], sip[k][1]) : g.lineTo(sip[k][0], sip[k][1]); }, 21, '#e39c8c', isOn('intestine') && i % 24 === 0, t);   // drawn in short pieces so each loop overlaps the one before it
+  // large intestine: pouched (haustra), framing the small intestine; caecum and appendix lower left, rectum at the bottom
+  g.globalAlpha = al('colon'); const con = isOn('colon'); tube(() => { g.beginPath(); g.moveTo(196, 892); g.quadraticCurveTo(186, 915, 200, 930); }, 7, '#c97f6b', false, t);
+  g.save(); if (con) { g.shadowColor = '#e2a08c'; g.shadowBlur = 28 + 12 * Math.sin(t * 4); } g.fillStyle = mix('#c97f6b', -.5); g.beginPath(); colonPts.forEach(([x, y], k) => { const r = (k < 3 ? 23 : 18) + (k % 2) * 2.5; g.moveTo(x + r, y); g.arc(x, y, r, 0, TAU); }); g.fill(); g.restore();
+  for (const [k, [x, y]] of colonPts.entries()) { const r = (k < 3 ? 20 : 15) + (k % 2) * 2.5, gr = g.createRadialGradient(x - r * .35, y - r * .4, 1, x, y, r); gr.addColorStop(0, mix('#c97f6b', .45)); gr.addColorStop(.6, '#c97f6b'); gr.addColorStop(1, mix('#c97f6b', -.3)); g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); }
+  // pancreas (lumpy, head on the left tucked into the duodenum)
+  g.globalAlpha = al('pancreas'); shaded(() => { g.beginPath(); for (let k = 0; k <= 9; k++) { const u = k / 9, x = lerp(258, 398, u), y = lerp(630, 588, u) + 5 * Math.sin(u * 9), r = lerp(21, 10, u) + 2 * Math.sin(k * 2.3); g.moveTo(x + r, y); g.arc(x, y, r, 0, TAU); } }, '#e7c264', 320, 612, 75, isOn('pancreas'), t);
+  // duodenum, then liver and gallbladder
+  g.globalAlpha = al('intestine'); tube(() => { g.beginPath(); g.moveTo(314, 607); g.bezierCurveTo(262, 612, 250, 668, 290, 700); }, 17, '#e39c8c', false, t);
+  g.globalAlpha = al('liver'); shaded(() => { g.beginPath(); g.ellipse(262, 570, 10, 21, .55, 0, TAU); }, '#5d9a48', 262, 570, 21, false, t);
+  shaded(liverPath, '#8f3b2c', 240, 515, 105, isOn('liver'), t); g.strokeStyle = 'rgba(40,5,5,.45)'; g.lineWidth = 3; g.beginPath(); g.moveTo(272, 456); g.bezierCurveTo(262, 490, 268, 530, 256, 562); g.stroke();
+  // stomach with folds
+  g.globalAlpha = al('stomach'); shaded(stomachPath, '#e3a183', 382, 535, 88, isOn('stomach'), t); g.strokeStyle = 'rgba(120,50,40,.4)'; g.lineWidth = 3; g.beginPath(); for (let k = 0; k < 3; k++) { g.moveTo(372 + k * 14, 480 + k * 6); g.bezierCurveTo(398 + k * 12, 520, 392 + k * 8, 580, 350 + k * 10, 612 - k * 4); } g.stroke();
   // bladder
-  organStyle('bladder', focus, t); g.beginPath(); g.ellipse(300, 985, 32, 27, 0, 0, TAU); g.fill();
-  // heart
-  const hon = organStyle('heart', focus, t), hs = 1 + (hon || focus === 'body' ? .09 : .04) * Math.pow(Math.max(0, Math.sin(t * Math.PI * beat)), 6);
-  g.save(); g.translate(312, 402); g.scale(hs, hs); g.beginPath(); g.moveTo(0, 38); g.bezierCurveTo(-62, -6, -40, -52, 0, -22); g.bezierCurveTo(40, -52, 62, -6, 0, 38); g.closePath(); g.fill(); g.restore();
-  // brain
-  organStyle('brain', focus, t); g.beginPath(); g.ellipse(300, 92, 60, 46, 0, 0, TAU); g.fill(); g.beginPath(); g.ellipse(318, 136, 22, 13, 0, 0, TAU); g.fill();
-  g.globalAlpha *= .55; g.strokeStyle = '#7a2f4a'; g.lineWidth = 3.5; g.shadowBlur = 0; g.beginPath(); g.moveTo(300, 48); g.bezierCurveTo(290, 70, 312, 90, 300, 136);
-  for (const s of [-1, 1]) for (let k = 0; k < 3; k++) { const y = 68 + k * 24; g.moveTo(300 + s * 12, y); g.bezierCurveTo(300 + s * 28, y - 14, 300 + s * 40, y + 10, 300 + s * 54, y - 4); } g.stroke();
-  // mouth
-  if (organStyle('mouth', focus, t)) { g.beginPath(); g.ellipse(300, 178, 24, 9, 0, 0, TAU); g.fill(); }
+  g.globalAlpha = al('bladder'); shaded(() => { g.beginPath(); g.ellipse(300, 985, 30, 26, 0, 0, TAU); }, '#e8c95e', 300, 985, 30, isOn('bladder'), t);
+  // heart with aorta, pulmonary artery and vena cava
+  const hon = isOn('heart'); g.globalAlpha = al('heart'); const hs = 1 + (hon || all ? .08 : .04) * Math.pow(Math.max(0, Math.sin(t * Math.PI * beat)), 6);
+  g.save(); g.translate(312, 404); g.scale(hs, hs); g.rotate(.12);
+  tube(() => { g.beginPath(); g.moveTo(-28, -22); g.lineTo(-30, -84); }, 13, '#4f73c9', false, t);
+  tube(() => { g.beginPath(); g.moveTo(6, -30); g.bezierCurveTo(2, -92, 54, -92, 50, -26); }, 17, '#d8423f', false, t);
+  tube(() => { g.beginPath(); g.moveTo(-8, -30); g.bezierCurveTo(-10, -66, -40, -64, -58, -58); }, 14, '#5d7fd0', false, t);
+  shaded(() => { g.beginPath(); g.moveTo(-34, -26); g.bezierCurveTo(-60, -4, -46, 40, 8, 64); g.bezierCurveTo(42, 44, 58, 6, 43, -24); g.bezierCurveTo(28, -46, -12, -48, -34, -26); g.closePath(); }, '#c9303f', 0, 8, 58, hon, t);
+  g.strokeStyle = 'rgba(90,5,20,.55)'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(2, -34); g.bezierCurveTo(-10, 0, 0, 30, 8, 58); g.moveTo(-2, -8); g.lineTo(-30, 14); g.moveTo(1, 8); g.lineTo(28, 22); g.stroke(); g.restore();
+  // brain: two hemispheres with folds, cerebellum and brain stem
+  const bon = isOn('brain'); g.globalAlpha = al('brain'); tube(() => { g.beginPath(); g.moveTo(300, 132); g.lineTo(300, 166); }, 15, '#e2b3a6', false, t);
+  shaded(() => { g.beginPath(); g.ellipse(300, 138, 36, 13, 0, 0, TAU); }, '#d98aa0', 300, 138, 30, false, t);
+  shaded(brainPath, '#f0a3b8', 300, 88, 60, bon, t);
+  g.save(); brainPath(); g.clip(); g.strokeStyle = 'rgba(120,40,70,.5)'; g.lineWidth = 2.6; g.beginPath(); g.moveTo(300, 38); g.bezierCurveTo(296, 70, 304, 100, 300, 138);
+  for (const s of [-1, 1]) for (let k = 0; k < 6; k++) { const y = 50 + k * 15; g.moveTo(300 + s * 8, y + 4); g.bezierCurveTo(300 + s * 20, y - 12, 300 + s * 30, y + 14, 300 + s * 42, y); g.bezierCurveTo(300 + s * 50, y - 8, 300 + s * 56, y + 6, 300 + s * 66, y + 2);
+    g.moveTo(300 + s * (16 + k * 7), 42 + (k % 3) * 30); g.quadraticCurveTo(300 + s * (24 + k * 7), 56 + (k % 3) * 30, 300 + s * (14 + k * 7), 66 + (k % 3) * 30); } g.stroke(); g.restore();
+  // mouth: teeth always, lips when in focus
+  g.globalAlpha = isOn('mouth') ? 1 : .4; g.fillStyle = '#f4f1e6'; for (let k = -4; k < 4; k++) { g.beginPath(); g.roundRect(300 + k * 6.6 + .6, 172, 5.4, 7, 1.5); g.roundRect(300 + k * 6.6 + .6, 180, 5.4, 6, 1.5); g.fill(); }
+  if (isOn('mouth')) { g.strokeStyle = '#ff8a6a'; g.shadowColor = '#ff8a6a'; g.shadowBlur = 18; g.lineWidth = 5; g.beginPath(); g.ellipse(300, 179, 32, 13, 0, 0, TAU); g.stroke(); }
   g.restore();
 }
 function flows(list, t, a) { if (!list || a <= 0) return; g.save();
@@ -115,7 +169,7 @@ function scene(si, lt, d, t) {
   const fade = hook ? .6 : outro ? .5 : 1, inA = prog(lt, .35, .5) * (1 - prog(lt, d - .2, .2));
   g.save(); g.translate(540 - C[0] * C[2], 770 - C[1] * C[2]); g.scale(C[2], C[2]);
   silhouette(fade); g.globalAlpha = fade; organs(hook ? 'body' : focus, t, it && it.bpm ? it.bpm / 60 : 1.1);
-  if (hook) { const y = lerp(0, 1100, (lt / 2.2) % 1); const gr = g.createLinearGradient(0, y - 60, 0, y + 6); gr.addColorStop(0, 'rgba(127,240,255,0)'); gr.addColorStop(1, 'rgba(127,240,255,.5)'); g.fillStyle = gr; g.fillRect(40, y - 60, 520, 66); }
+  if (hook) { const y = lerp(0, 1100, (lt / 2.4) % 1), gr = g.createLinearGradient(40, 0, 560, 0); gr.addColorStop(0, 'rgba(127,240,255,0)'); gr.addColorStop(.5, 'rgba(160,245,255,.8)'); gr.addColorStop(1, 'rgba(127,240,255,0)'); g.fillStyle = gr; g.fillRect(40, y, 520, 4); }
   if (it) { flows(it.flows, t, inA); effects(it.fx, focus, t, inA); }
   g.restore();
   // fade the lower part of the frame so cards and captions read
