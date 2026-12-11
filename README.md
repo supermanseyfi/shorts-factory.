@@ -110,6 +110,20 @@ Other site keys: `zoom`, `skyline` (town | plain | oldtown), `find` {kind, x, at
 Keep the last title line to one word, put stat cards at y 1300 (below the cut-away) or y 400 (in the sky), and check with `tools/ug_sheet.sh t1,t2,...` before a full render.
 See `episodes/ug-002-istanbul-cisterns.json` and `episodes/ug-003-cappadocia-lesser-known.json`.
 
+## "Your body on ..." explainers (template `body`, pilot for a second channel, working name Gut Clock)
+
+    python3 build_body.py episodes/gc-NNN-<slug>.json [--keep-voice] [--stills t1,t2]
+
+What happens inside the body after eating or drinking something, told as steps on a clock. Everything is drawn in code by
+template/body/main.js: a body silhouette with brain, heart, lungs, liver, stomach, pancreas, kidneys, intestines, colon and bladder.
+Episode keys: `tint` (accent colour), `note` (lines shown on the outro card: the "not medical advice" line), `"sound": "pulse"` (heartbeat bed in engine/story_sfx.py).
+Each item is one step: `clock` (gold chip), `focus` (body | brain | mouth | heart | stomach | liver | pancreas | intestine | gut | colon | kidneys | bladder | skin | muscles:
+the camera moves there and the organ lights up), `label` (+ `labelY`), `level` {label, value 0..1} (gauge under the clock, animates from the previous step),
+`flows` [{path, color, n, speed}] (particles along a named path in PATHS, e.g. swallow, stomach-gut, gut-heart, heart-brain, heart-kidneyL, pancreas-heart, colon),
+`fx` (sparks | beat | wave | sweat | flush | flame), `bpm`, and `cues` [{at, big, small, until, size}] (stat cards timed to a caption word, as in the underground template).
+Rules: describe normal physiology only, never advice, cures or weight-loss claims; two sources per claim (textbook, review or university/hospital page, not a viral infographic);
+say "some people" / "about" where effects vary; no exact minute unless a source gives it.
+
 ## "Which state fits inside this country?" quizzes (quiz kind `fit`, series q7-fits)
 
     python3 episodes/quiz/_make_fits.py            # writes episodes/quiz/q7-fits-001..020.json from the SETS list

@@ -1,0 +1,255 @@
+{
+ "id": "gc-001-coffee",
+ "template": "body",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.06
+ },
+ "sound": "pulse",
+ "tint": "#ffb347",
+ "title": [
+  "YOUR BODY",
+  "ON",
+  "COFFEE"
+ ],
+ "hook": {
+  "say": "Here is what one cup of coffee does inside your body, step by step."
+ },
+ "outro": {
+  "say": "So when is your last cup of the day? Comment below!"
+ },
+ "outroLines": [
+  "YOUR LAST CUP?",
+  "COMMENT BELOW"
+ ],
+ "note": [
+  "General information, not medical advice.",
+  "Effects vary from person to person."
+ ],
+ "items": [
+  {
+   "rank": 7,
+   "clock": "FIRST SIP",
+   "focus": "stomach",
+   "label": "STOMACH",
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 0.03
+   },
+   "flows": [
+    {
+     "path": "swallow",
+     "color": "#b9783a",
+     "n": 14
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "cues": [
+    {
+     "at": "acid",
+     "big": "MORE STOMACH ACID"
+    }
+   ],
+   "say": "First sip: coffee reaches your stomach, and your stomach starts making more acid."
+  },
+  {
+   "rank": 6,
+   "clock": "SOON AFTER",
+   "focus": "colon",
+   "label": "COLON",
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 0.1
+   },
+   "flows": [
+    {
+     "path": "stomach-gut",
+     "color": "#b9783a",
+     "n": 8
+    }
+   ],
+   "fx": [
+    "wave"
+   ],
+   "cues": [
+    {
+     "at": "three",
+     "big": "ABOUT 3 IN 10 PEOPLE",
+     "small": "FEEL THE URGE TO GO"
+    }
+   ],
+   "say": "In about three in ten people, it also wakes up the colon. That is the famous coffee run."
+  },
+  {
+   "rank": 5,
+   "clock": "45 MINUTES",
+   "focus": "gut",
+   "label": "GUT TO BLOOD",
+   "labelY": 430,
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 0.85
+   },
+   "flows": [
+    {
+     "path": "stomach-gut",
+     "color": "#b9783a",
+     "n": 10
+    },
+    {
+     "path": "gut-heart",
+     "color": "#ffd24d",
+     "n": 12
+    }
+   ],
+   "cues": [
+    {
+     "at": "45",
+     "big": "45 MINUTES",
+     "small": "CAFFEINE ABSORBED"
+    }
+   ],
+   "say": "Within about 45 minutes, the caffeine has passed through your gut wall and into your blood."
+  },
+  {
+   "rank": 4,
+   "clock": "UP TO 2 HOURS",
+   "focus": "brain",
+   "label": "BRAIN",
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 1.0
+   },
+   "flows": [
+    {
+     "path": "heart-brain",
+     "color": "#ffd24d",
+     "n": 12
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "cues": [
+    {
+     "at": "blocks",
+     "big": "ADENOSINE BLOCKED",
+     "small": "THE SLEEPY SIGNAL IS MUTED"
+    }
+   ],
+   "say": "In your brain, caffeine blocks uh-denna-seen, the signal that makes you feel sleepy. You are still tired. You just can't feel it.",
+   "cap": "In your brain, caffeine blocks adenosine, the signal that makes you feel sleepy. You are still tired. You just can't feel it."
+  },
+  {
+   "rank": 3,
+   "clock": "AT THE PEAK",
+   "focus": "heart",
+   "label": "HEART",
+   "bpm": 110,
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 1.0
+   },
+   "flows": [
+    {
+     "path": "heart-armL",
+     "color": "#ff6b7a",
+     "n": 9
+    },
+    {
+     "path": "heart-armR",
+     "color": "#ff6b7a",
+     "n": 9
+    }
+   ],
+   "fx": [
+    "beat"
+   ],
+   "cues": [
+    {
+     "at": "adrenaline",
+     "big": "ADRENALINE",
+     "until": "pressure"
+    },
+    {
+     "at": "pressure",
+     "big": "BLOOD PRESSURE UP",
+     "small": "A LITTLE, FOR A WHILE"
+    }
+   ],
+   "say": "Your body releases adrenaline. Your heart pumps harder, and your blood pressure rises a little."
+  },
+  {
+   "rank": 2,
+   "clock": "MEANWHILE",
+   "focus": "kidneys",
+   "label": "KIDNEYS",
+   "labelY": 450,
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 0.9
+   },
+   "flows": [
+    {
+     "path": "heart-kidneyL",
+     "color": "#ffd24d",
+     "n": 7
+    },
+    {
+     "path": "heart-kidneyR",
+     "color": "#ffd24d",
+     "n": 7
+    },
+    {
+     "path": "kidneyL-bladder",
+     "color": "#f3e36b",
+     "n": 6
+    },
+    {
+     "path": "kidneyR-bladder",
+     "color": "#f3e36b",
+     "n": 6
+    }
+   ],
+   "cues": [
+    {
+     "at": "faster",
+     "big": "KIDNEYS FILTER FASTER"
+    }
+   ],
+   "say": "Your kidneys filter faster, so the bathroom calls sooner."
+  },
+  {
+   "rank": 1,
+   "clock": "5 HOURS LATER",
+   "focus": "liver",
+   "label": "LIVER",
+   "tail": 0.5,
+   "level": {
+    "label": "CAFFEINE IN YOUR BLOOD",
+    "value": 0.5
+   },
+   "flows": [
+    {
+     "path": "heart-liver",
+     "color": "#ffd24d",
+     "n": 10
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "cues": [
+    {
+     "at": "half",
+     "big": "HALF IS STILL THERE",
+     "small": "AFTER ABOUT 5 HOURS"
+    }
+   ],
+   "say": "Your liver breaks the caffeine down slowly. After about 5 hours, half of it is still in your blood."
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """Sound for story videos, synthesized with numpy: narration + an ambience bed and a soft drone.
 Episode field "sound": "sea" (default: sea wash, gull cries, ferry horns - made for the Kız Kulesi story) or
-"water" (flowing stream: no birds, no horns - used by the landmark "places" videos).
+"water" (flowing stream: no birds, no horns - used by the landmark "places" videos) or
+"pulse" (slow heartbeat and step ticks - used by the body explainers, template "body").
 Reads build/episode.json and build/voice/NN.wav, writes build/audio.wav (48 kHz stereo)."""
 import json, numpy as np, wave, os
 from scipy.signal import butter, sosfilt, resample_poly
@@ -26,9 +27,14 @@ if MODE == "water":                                         # flowing stream: la
         d = .03 + rs.rand() * .06; x = np.arange(int(d * SR)) / SR; f0 = 500 + rs.rand() * 1300
         place(np.sin(2 * np.pi * f0 * (1 + .9 * x / d) * x) * np.exp(-x / (d * .35)), k, .012 + rs.rand() * .02, rs.rand() * 1.6 - .8); k += .04 + rs.rand() * .16
 for ch, seed in ((0, 1), (1, 2)):
-    if MODE == "water": break
+    if MODE != "sea": break
     n = np.random.RandomState(seed).randn(N); sea = filt(n, "bandpass", [180, 2400]); swell = .55 + .45 * np.sin(2 * np.pi * (.13 + .02 * ch) * t + ch) * np.sin(2 * np.pi * .047 * t + 1)
     mix[:, ch] += sea * swell * .035 + filt(n, "lowpass", 160) * .05
+if MODE == "pulse":                                         # body explainers: a slow heartbeat under the drone and a soft tick when each step starts
+    x = np.arange(int(.22 * SR)) / SR; thud = np.sin(2 * np.pi * 52 * x * (1 - .5 * x)) * np.exp(-x * 22); k = .5
+    while k < DUR - .5: place(thud, k, .16); place(thud, k + .26, .1); k += .92
+    x = np.arange(int(.09 * SR)) / SR; tick = np.sin(2 * np.pi * 1800 * x) * np.exp(-x * 60)
+    for s_ in ep["segments"][1:]: place(tick, s_["start"] + .05, .05); place(np.sin(2 * np.pi * 660 * x) * np.exp(-x * 30), s_["start"] + .12, .05)
 # soft drone (D minor), slow tremolo
 for f, g in ((73.42, .05), (146.83, .035), (220.0, .022), (293.66, .016), (349.23, .012)):
     for ch in (0, 1): mix[:, ch] += np.sin(2 * np.pi * f * (1 + .0015 * ch) * t + ch) * g * (.7 + .3 * np.sin(2 * np.pi * .09 * t + f))
@@ -40,13 +46,13 @@ def horn(d=2.6):
     env = np.minimum(1, x / .15) * np.minimum(1, (d - x) / .5); return filt(y * env, "lowpass", 900)
 segs = ep["segments"]; quiet = {3, 4}                      # no gulls at night / in the legend's dark scenes
 for i, s in enumerate(segs):
-    if i in quiet or MODE == "water": continue
+    if i in quiet or MODE != "sea": continue
     k = s["start"] + .4
     while k < s["end"] - .5:
         f0 = 1900 + rs.rand() * 900; pan = rs.rand() * 1.6 - .8; g = .02 + rs.rand() * .035
         for j in range(1 + rs.randint(3)): place(gull(.28 + rs.rand() * .2, f0 * (1 - .04 * j)), k + j * .42, g, pan)
         k += 1.6 + rs.rand() * 2.6
-if MODE != "water":
+if MODE == "sea":
     place(horn(), segs[1]["start"] + 1.2, .05, -.4); place(horn(2.2), segs[-2]["start"] + .8, .06, .4); place(horn(1.2), segs[-2]["start"] + 3.6, .04, .4)
     # low thud when the snake appears (Kız Kulesi story)
     x = np.arange(int(1.2 * SR)) / SR; place(np.sin(2 * np.pi * 55 * x) * np.exp(-x * 4) , segs[4]["end"] - 1.5, .5)

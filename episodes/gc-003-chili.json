@@ -1,0 +1,215 @@
+{
+ "id": "gc-003-chili",
+ "template": "body",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.06
+ },
+ "sound": "pulse",
+ "tint": "#ff5a36",
+ "title": [
+  "YOUR BODY",
+  "ON",
+  "CHILI"
+ ],
+ "hook": {
+  "say": "Chili doesn't burn you. It tricks you. Here is what happens inside your body."
+ },
+ "outro": {
+  "say": "How much heat can you handle? Comment below!"
+ },
+ "outroLines": [
+  "HOW SPICY CAN YOU GO?",
+  "COMMENT BELOW"
+ ],
+ "note": [
+  "General information, not medical advice.",
+  "Effects vary from person to person."
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "clock": "FIRST BITE",
+   "focus": "mouth",
+   "label": "MOUTH",
+   "labelY": 560,
+   "level": {
+    "label": "HEAT ALARM",
+    "value": 0.5
+   },
+   "fx": [
+    "flame"
+   ],
+   "cues": [
+    {
+     "at": "capsaicin",
+     "big": "CAPSAICIN",
+     "small": "LOCKS ONTO YOUR HEAT SENSORS"
+    }
+   ],
+   "say": "First bite: capsaicin, the chemical in chili, locks onto heat sensors in your mouth."
+  },
+  {
+   "rank": 5,
+   "clock": "SECONDS LATER",
+   "focus": "brain",
+   "label": "BRAIN",
+   "level": {
+    "label": "HEAT ALARM",
+    "value": 1.0
+   },
+   "flows": [
+    {
+     "path": "mouth-brain",
+     "color": "#ff5a36",
+     "n": 10,
+     "speed": 0.6
+    }
+   ],
+   "fx": [
+    "sparks",
+    "flame"
+   ],
+   "cues": [
+    {
+     "at": "42",
+     "big": "42°C · 107.6°F",
+     "small": "WHERE THE SENSORS NORMALLY FIRE",
+     "until": "brain"
+    },
+    {
+     "at": "brain",
+     "big": "A FALSE FIRE ALARM",
+     "small": "NOTHING IS ACTUALLY BURNING"
+    }
+   ],
+   "say": "Those sensors normally fire above 42 degrees Celsius. So your brain thinks your mouth is on fire."
+  },
+  {
+   "rank": 4,
+   "clock": "COOLING MODE",
+   "focus": "skin",
+   "level": {
+    "label": "HEAT ALARM",
+    "value": 1.0
+   },
+   "flows": [
+    {
+     "path": "brain-body",
+     "color": "#7ff0ff",
+     "n": 8
+    }
+   ],
+   "fx": [
+    "flush",
+    "sweat"
+   ],
+   "cues": [
+    {
+     "at": "flushes",
+     "big": "FLUSH · SWEAT · RUNNY NOSE",
+     "small": "YOUR BODY TRIES TO COOL DOWN",
+     "size": 64
+    }
+   ],
+   "say": "It switches on your cooling system: your face flushes, you sweat, and your nose runs."
+  },
+  {
+   "rank": 3,
+   "clock": "THE REWARD",
+   "focus": "brain",
+   "label": "BRAIN",
+   "level": {
+    "label": "HEAT ALARM",
+    "value": 0.7
+   },
+   "flows": [
+    {
+     "path": "brain-body",
+     "color": "#b8ff9a",
+     "n": 10
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "cues": [
+    {
+     "at": "endorphins",
+     "big": "ENDORPHINS",
+     "small": "YOUR BUILT-IN PAINKILLERS"
+    }
+   ],
+   "say": "To dull the pain, your brain releases endorphins. That is the rush chili lovers chase."
+  },
+  {
+   "rank": 2,
+   "clock": "HOURS LATER",
+   "focus": "colon",
+   "label": "GUT",
+   "level": {
+    "label": "HEAT ALARM",
+    "value": 0.45
+   },
+   "flows": [
+    {
+     "path": "stomach-gut",
+     "color": "#ff5a36",
+     "n": 8
+    },
+    {
+     "path": "colon",
+     "color": "#ff5a36",
+     "n": 10,
+     "speed": 0.2
+    }
+   ],
+   "fx": [
+    "wave"
+   ],
+   "cues": [
+    {
+     "at": "same",
+     "big": "SAME SENSORS",
+     "small": "ALL THE WAY DOWN"
+    }
+   ],
+   "say": "Your gut has the same sensors. So a very hot meal can cause cramps, and burn again on the way out."
+  },
+  {
+   "rank": 1,
+   "clock": "THE FIX",
+   "focus": "mouth",
+   "label": "MOUTH",
+   "labelY": 560,
+   "tail": 0.5,
+   "level": {
+    "label": "HEAT ALARM",
+    "value": 0.1
+   },
+   "flows": [
+    {
+     "path": "swallow",
+     "color": "#ffffff",
+     "n": 16
+    }
+   ],
+   "cues": [
+    {
+     "at": "water",
+     "big": "WATER? NO.",
+     "small": "CAPSAICIN DOESN'T DISSOLVE IN IT",
+     "until": "milk"
+    },
+    {
+     "at": "milk",
+     "big": "MILK? YES.",
+     "small": "CASEIN CARRIES IT AWAY"
+    }
+   ],
+   "say": "Water won't help, because capsaicin doesn't dissolve in it. Milk does: its protein, kayseen, carries the capsaicin away.",
+   "cap": "Water won't help, because capsaicin doesn't dissolve in it. Milk does: its protein, casein, carries the capsaicin away."
+  }
+ ]
+}

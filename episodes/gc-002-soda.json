@@ -1,0 +1,204 @@
+{
+ "id": "gc-002-soda",
+ "template": "body",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.06
+ },
+ "sound": "pulse",
+ "tint": "#ff7eb6",
+ "title": [
+  "YOUR BODY",
+  "ON",
+  "SODA"
+ ],
+ "hook": {
+  "say": "One can of soda holds about ten teaspoons of sugar. Here is where it goes."
+ },
+ "outro": {
+  "say": "How many sodas do you drink a week? Comment below!"
+ },
+ "outroLines": [
+  "SODAS PER WEEK?",
+  "COMMENT BELOW"
+ ],
+ "note": [
+  "General information, not medical advice.",
+  "Effects vary from person to person."
+ ],
+ "items": [
+  {
+   "rank": 6,
+   "clock": "FIRST SIP",
+   "focus": "mouth",
+   "label": "TEETH",
+   "labelY": 560,
+   "level": {
+    "label": "SUGAR IN YOUR BLOOD",
+    "value": 0.05
+   },
+   "flows": [
+    {
+     "path": "swallow",
+     "color": "#ffd9ec",
+     "n": 14
+    }
+   ],
+   "cues": [
+    {
+     "at": "enamel",
+     "big": "ACID VS ENAMEL"
+    }
+   ],
+   "say": "First sip: the acid in the drink starts working on your tooth enamel."
+  },
+  {
+   "rank": 5,
+   "clock": "10 MINUTES",
+   "focus": "gut",
+   "label": "GUT TO BLOOD",
+   "labelY": 430,
+   "level": {
+    "label": "SUGAR IN YOUR BLOOD",
+    "value": 0.6
+   },
+   "flows": [
+    {
+     "path": "stomach-gut",
+     "color": "#ffd9ec",
+     "n": 12
+    },
+    {
+     "path": "gut-heart",
+     "color": "#ff7eb6",
+     "n": 14
+    }
+   ],
+   "cues": [
+    {
+     "at": "10",
+     "big": "10 TO 15 MINUTES",
+     "small": "SUGAR REACHES YOUR BLOOD"
+    }
+   ],
+   "say": "Liquid sugar needs almost no digestion. Within 10 to 15 minutes, it is flooding from your gut into your blood."
+  },
+  {
+   "rank": 4,
+   "clock": "30 MINUTES",
+   "focus": "pancreas",
+   "label": "PANCREAS",
+   "level": {
+    "label": "SUGAR IN YOUR BLOOD",
+    "value": 1.0
+   },
+   "flows": [
+    {
+     "path": "pancreas-heart",
+     "color": "#7ff0ff",
+     "n": 12
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "cues": [
+    {
+     "at": "insulin",
+     "big": "INSULIN RELEASED",
+     "small": "IT MOVES SUGAR OUT OF THE BLOOD"
+    }
+   ],
+   "say": "Your blood sugar climbs, so your pancreas releases insulin, the hormone that moves sugar out of your blood."
+  },
+  {
+   "rank": 3,
+   "clock": "MEANWHILE",
+   "focus": "muscles",
+   "label": "MUSCLES",
+   "labelY": 430,
+   "level": {
+    "label": "SUGAR IN YOUR BLOOD",
+    "value": 0.75
+   },
+   "flows": [
+    {
+     "path": "heart-armL",
+     "color": "#ff7eb6",
+     "n": 10
+    },
+    {
+     "path": "heart-armR",
+     "color": "#ff7eb6",
+     "n": 10
+    },
+    {
+     "path": "heart-liver",
+     "color": "#ff7eb6",
+     "n": 8
+    }
+   ],
+   "cues": [
+    {
+     "at": "store",
+     "big": "STORED AS GLYCOGEN",
+     "small": "FUEL FOR LATER"
+    }
+   ],
+   "say": "Insulin pushes the sugar into your muscles and liver, which store it for later."
+  },
+  {
+   "rank": 2,
+   "clock": "IN THE LIVER",
+   "focus": "liver",
+   "label": "LIVER",
+   "level": {
+    "label": "SUGAR IN YOUR BLOOD",
+    "value": 0.5
+   },
+   "flows": [
+    {
+     "path": "gut-liver",
+     "color": "#ffd9ec",
+     "n": 12
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "cues": [
+    {
+     "at": "fructose",
+     "big": "FRUCTOSE",
+     "small": "HANDLED BY YOUR LIVER",
+     "until": "full"
+    },
+    {
+     "at": "full",
+     "big": "EXTRA BECOMES FAT",
+     "small": "ONLY ONCE THE STORES ARE FULL"
+    }
+   ],
+   "say": "About half of that sugar is fructose, which goes to your liver. Once its stores are full, the extra is turned into fat."
+  },
+  {
+   "rank": 1,
+   "clock": "1 HOUR LATER",
+   "focus": "body",
+   "tail": 0.5,
+   "level": {
+    "label": "SUGAR IN YOUR BLOOD",
+    "value": 0.12
+   },
+   "cues": [
+    {
+     "at": "tired",
+     "big": "THE SUGAR CRASH",
+     "small": "NOT EVERYONE FEELS IT"
+    }
+   ],
+   "say": "About an hour in, your blood sugar is back down. Some people now feel tired, and hungry again."
+  }
+ ]
+}
