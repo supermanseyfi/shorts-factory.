@@ -1,0 +1,217 @@
+{
+ "id": "053-usa-10-tallest-lighthouses",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -77,
+   35.5
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 2,
+  "frame": [
+   -83.5,
+   28.2,
+   -70.5,
+   42
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S",
+  "10 TALLEST",
+  "LIGHTHOUSES"
+ ],
+ "series": "AMERICA'S 10 TALLEST LIGHTHOUSES",
+ "unit": "ft",
+ "barMin": 150,
+ "hook": {
+  "say": "America's ten tallest lighthouses, ranked. Almost nobody has seen number two!"
+ },
+ "outro": {
+  "say": "Which one have you climbed? Comment below!"
+ },
+ "outroLines": [
+  "WHICH HAVE YOU CLIMBED?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Currituck Beach Light",
+   "sub": "COROLLA · NORTH CAROLINA",
+   "value": 162,
+   "lat": 36.3767,
+   "lon": -75.8308,
+   "style": "lighthouse",
+   "fact": "About a million bricks",
+   "say": "Number ten: Currituck Beach Light, North Carolina, about a million bare bricks. 162 feet.",
+   "cap": "Number ten: Currituck Beach Light, North Carolina, about a million bare bricks. 162 feet.",
+   "pattern": "solid",
+   "colors": [
+    "#9c4a35"
+   ]
+  },
+  {
+   "rank": 9,
+   "name": "Barnegat Lighthouse",
+   "sub": "LONG BEACH ISLAND · NEW JERSEY",
+   "value": 163,
+   "lat": 39.7643,
+   "lon": -74.1062,
+   "style": "lighthouse",
+   "fact": "Locals call it Old Barney",
+   "say": "Nine: New Jersey's Barnegat Lighthouse, Old Barney to locals. 163 feet.",
+   "cap": "Nine: New Jersey's Barnegat Lighthouse, Old Barney to locals. 163 feet.",
+   "pattern": "halves",
+   "colors": [
+    "#f4f4f0",
+    "#b3262b"
+   ],
+   "lantern": "#e9ecee"
+  },
+  {
+   "rank": 8,
+   "name": "Cape Lookout Lighthouse",
+   "sub": "OUTER BANKS · NORTH CAROLINA",
+   "value": 163,
+   "lat": 34.6227,
+   "lon": -76.5246,
+   "style": "lighthouse",
+   "fact": "Painted in diamonds",
+   "say": "Eight: Cape Lookout, North Carolina, painted in diamonds. Also 163 feet.",
+   "cap": "Eight: Cape Lookout, North Carolina, painted in diamonds. Also 163 feet.",
+   "pattern": "diamonds",
+   "colors": [
+    "#f4f4f0",
+    "#17181b"
+   ]
+  },
+  {
+   "rank": 7,
+   "name": "Cape Henry Lighthouse",
+   "sub": "VIRGINIA BEACH · VIRGINIA",
+   "value": 163,
+   "lat": 36.9264,
+   "lon": -76.0072,
+   "style": "lighthouse",
+   "fact": "A three-way tie",
+   "say": "Seven: Cape Henry, Virginia, a three-way tie at 163 feet.",
+   "cap": "Seven: Cape Henry, Virginia, a three-way tie at 163 feet.",
+   "pattern": "checker",
+   "colors": [
+    "#f4f4f0",
+    "#17181b"
+   ],
+   "sides": 8
+  },
+  {
+   "rank": 6,
+   "name": "St. Augustine Light",
+   "sub": "ANASTASIA ISLAND · FLORIDA",
+   "value": 165,
+   "lat": 29.8855,
+   "lon": -81.2886,
+   "style": "lighthouse",
+   "fact": "Barber pole with a red top",
+   "say": "Six: Saint Augustine, Florida, a barber pole with a red top. 165 feet.",
+   "cap": "Six: St. Augustine, Florida, a barber pole with a red top. 165 feet.",
+   "pattern": "spiral",
+   "colors": [
+    "#f4f4f0",
+    "#17181b"
+   ],
+   "lantern": "#b3262b"
+  },
+  {
+   "rank": 5,
+   "name": "Fire Island Lighthouse",
+   "sub": "LONG ISLAND · NEW YORK",
+   "value": 168,
+   "lat": 40.6324,
+   "lon": -73.2186,
+   "style": "lighthouse",
+   "fact": "First light of New York",
+   "say": "Five: Fire Island, New York, once the first light ships from Europe saw. 168 feet.",
+   "cap": "Five: Fire Island, New York, once the first light ships from Europe saw. 168 feet.",
+   "pattern": "bands",
+   "colors": [
+    "#f4f4f0",
+    "#17181b"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Absecon Lighthouse",
+   "sub": "ATLANTIC CITY · NEW JERSEY",
+   "value": 171,
+   "lat": 39.3662,
+   "lon": -74.4141,
+   "style": "lighthouse",
+   "fact": "Among the casinos",
+   "say": "Four: Abseekin Lighthouse, among Atlantic City's casinos. 171 feet.",
+   "cap": "Four: Absecon Lighthouse, among Atlantic City's casinos. 171 feet.",
+   "pattern": "midband",
+   "colors": [
+    "#e8d9a0",
+    "#17181b"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Ponce Inlet Lighthouse",
+   "sub": "PONCE DE LEON INLET · FLORIDA",
+   "value": 175,
+   "lat": 29.0807,
+   "lon": -80.9281,
+   "style": "lighthouse",
+   "fact": "Florida's tallest",
+   "say": "Three: Ponce Inlet, Florida's tallest. 175 feet.",
+   "cap": "Three: Ponce Inlet, Florida's tallest. 175 feet.",
+   "pattern": "solid",
+   "colors": [
+    "#a8402f"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Cape Charles Lighthouse",
+   "sub": "SMITH ISLAND · VIRGINIA",
+   "value": 191,
+   "lat": 37.1229,
+   "lon": -75.9064,
+   "style": "lighthouse",
+   "fact": "On an empty island",
+   "say": "Two: Cape Charles, Virginia, an iron skeleton on an empty island. 191 feet.",
+   "cap": "Two: Cape Charles, Virginia, an iron skeleton on an empty island. 191 feet.",
+   "kind": "skeletal",
+   "colors": [
+    "#eef1f3"
+   ]
+  },
+  {
+   "rank": 1,
+   "name": "Cape Hatteras Lighthouse",
+   "sub": "OUTER BANKS · NORTH CAROLINA",
+   "value": 198,
+   "lat": 35.2507,
+   "lon": -75.5288,
+   "style": "lighthouse",
+   "fact": "Moved 2,900 ft in 1999",
+   "say": "And number one: Cape Hatterus, North Carolina! The whole tower was moved over half a mile inland. 198 feet.",
+   "cap": "And number one: Cape Hatteras, North Carolina! The whole tower was moved over half a mile inland. 198 feet.",
+   "pattern": "spiral",
+   "colors": [
+    "#f4f4f0",
+    "#17181b"
+   ],
+   "base": "#a8402f"
+  }
+ ]
+}

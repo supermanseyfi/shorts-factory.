@@ -127,6 +127,7 @@ function buildMountain(it, idx) {
   if (it.style === 'island') return buildIsland(it, idx);
   if (it.style === 'river') return buildRiver(it, idx);
   if (it.style === 'lake') return buildLake(it, idx);
+  if (it.style === 'lighthouse') return buildLighthouse(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -553,6 +554,89 @@ function buildLake(it, idx) {   // the lake itself: its real shoreline (`shape` 
   const base = grp.position.clone(); base.x += cx; base.z += cz;   // the camera looks at the middle of the lake, not at the lookup point
   const dist = Math.max(6.8 * h, 5 * w, 2.4) * (it.fit || 1);   // camera distance that fits the lake into the free window between the rank number and the name card (`fit` > 1 = further away)
   return { it, grp, mesh, Hh, R: half * .8, pk: new THREE.Vector3(0, Hh, 0), dot, beam, ring, halo, clouds: [], pts, pv, base, stadium: (dist - .8) / 11, el: .8, ang: Math.PI / 2, lift: .058 * dist, solo: 2.4, tick, flat: true };   // seen from the south, north up, like the rivers; bright neighbours hide while one is on screen (their quiet map outline stays)
+}
+function lighthouseTex(pattern, c1, c2) {   // daymark painted on the tower: u runs around it, v from the ground (0) to the gallery (1)
+  const w = 256, h = 512, c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'), im = x.createImageData(w, h);
+  const A = new THREE.Color(c1), B = new THREE.Color(c2 || c1), fr = v => v - Math.floor(v);
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const u = i / w, v = 1 - j / h; let b = false;
+    if (pattern === 'spiral') b = fr(u * 2 + v * 3.2) < .5;                                   // barber-pole stripes (Cape Hatteras, St. Augustine)
+    else if (pattern === 'bands') b = Math.floor(v * 4) % 2 === 1;                            // four horizontal bands (Fire Island)
+    else if (pattern === 'halves') b = v > .5;                                                // two-tone (Barnegat)
+    else if (pattern === 'midband') b = v > .36 && v < .64;                                   // one band round the middle (Absecon)
+    else if (pattern === 'diamonds') b = (Math.floor(u * 2 + v * 2.5) + Math.floor(u * 2 - v * 2.5 + 8)) % 2 === 0;   // diagonal checkers (Cape Lookout)
+    else if (pattern === 'checker') b = (Math.floor(u * 8) + (v > .5 ? 1 : 0)) % 2 === 0;      // faces alternate, flipped half-way up (Cape Henry)
+    const q = b ? B : A, n = pattern === 'solid' ? .9 + .1 * hash(i >> 2, j >> 2, 3) : 1, k = (j * w + i) * 4;   // unpainted brick gets a little grain
+    im.data[k] = q.r * 255 * n; im.data[k + 1] = q.g * 255 * n; im.data[k + 2] = q.b * 255 * n; im.data[k + 3] = 255;
+  }
+  x.putImageData(im, 0, 0); const t = new THREE.CanvasTexture(c); t.anisotropy = 8; return t;   // colours are written as linear values, so no sRGB flag
+}
+function buildLighthouse(it, idx) {   // lighthouse on its own sandy point: tapered tower painted with the real daymark (`pattern` + `colors`), gallery, lit lantern room and two turning beams; tower height is proportional to the value
+  const Rt = it.radius || .3, top = it.rank <= 3, seed = idx * 31 + 37, accent = top ? '#ffd24d' : '#7ff0ff';
+  const HM = 2.1 * Rt, Ht = HM * it.value / MAXV, rb = .085 * HM, rt = rb * .56, Rd = Rt * .95, yb = .035 * Rt, sides = it.sides || 40;
+  const sst = (x, a, b) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+  const mesh = new THREE.Group();
+  // sandy point with dune grass in a round patch of sea (plane corners are pulled onto the circle)
+  const N = 48, g = new THREE.PlaneGeometry(2 * Rd, 2 * Rd, N, N).rotateX(-Math.PI / 2), pos = g.attributes.position, col = [], sand = new THREE.Color('#d9c692'), grass = new THREE.Color('#5f8f5a');
+  for (let i = 0; i < pos.count; i++) {
+    let x = pos.getX(i), z = pos.getZ(i), r = Math.hypot(x, z) / Rd; if (r > 1) { x /= r; z /= r; r = 1; pos.setX(i, x); pos.setZ(i, z); }
+    const a = Math.atan2(z, x), n = fbm(x / Rt * 4 + 3, z / Rt * 4 + 3, seed), shore = .62 + .16 * (fbm(Math.cos(a) * 1.4 + 5, Math.sin(a) * 1.4 + 5, seed) - .5) + .2 * sst(Math.cos(a - 1.1), .2, 1);
+    const q = sst(shore - r, 0, .2), h = -.004 + (yb + .004) * q + .03 * Rt * (n - .5) * q * sst(r, .22, .4);
+    pos.setY(i, h);
+    const c = new THREE.Color().lerpColors(new THREE.Color('#bfae7c'), sand, q); c.lerp(grass, sst(n, .5, .62) * q * sst(r, .2, .3) * .8); col.push(c.r, c.g, c.b);
+  }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  const tg = g.toNonIndexed(); tg.computeVertexNormals();
+  mesh.add(new THREE.Mesh(tg, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .9 })));
+  const water = new THREE.Mesh(new THREE.CircleGeometry(Rd * .995, 56).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#1c86d8', emissive: '#0a5fae', emissiveIntensity: .6, roughness: .15, metalness: .35 })); water.position.y = .003; mesh.add(water);
+  const cyl = (r1, r0, h, y, mat, seg = 32, open = false) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, h, seg, 1, open), mat); m.position.y = y + h / 2; mesh.add(m); return m; };
+  const dark = new THREE.MeshStandardMaterial({ color: it.lantern || '#20242b', emissive: it.lantern || '#000000', emissiveIntensity: .35, roughness: .5, metalness: .3, flatShading: true });
+  const white = new THREE.MeshStandardMaterial({ color: '#f1f4f6', emissive: '#aab4bd', emissiveIntensity: .35, roughness: .6, flatShading: true });
+  const [c1, c2] = it.colors || ['#f4f4f0', '#17181b'];
+  if (it.kind === 'skeletal') {   // iron skeleton tower: a central stair cylinder inside eight braced legs (Cape Charles)
+    const iron = new THREE.MeshStandardMaterial({ color: c1, emissive: c1, emissiveIntensity: .3, roughness: .5, metalness: .2, flatShading: true });
+    cyl(rt * .5, rt * .5, Ht, yb, iron, 12);
+    const R0 = rb * 1.9, R1 = rt * 1.05, lv = 7, rad = k => lerp(R0, R1, k / lv), yy = k => yb + Ht * k / lv;
+    const strut = (a, b, w) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(w, w, a.distanceTo(b), 5), iron); m.position.copy(a).lerp(b, .5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); mesh.add(m); };
+    const pt = (j, k) => new THREE.Vector3(Math.cos(j / 8 * 6.2832) * rad(k), yy(k), Math.sin(j / 8 * 6.2832) * rad(k));
+    for (let j = 0; j < 8; j++) { strut(pt(j, 0), pt(j, lv), rb * .075); for (let k = 0; k < lv; k++) { strut(pt(j, k + 1), pt(j + 1, k + 1), rb * .04); strut(pt(j, k), pt(j + 1, k + 1), rb * .028); strut(pt(j + 1, k), pt(j, k + 1), rb * .028); } }
+  } else {
+    const tex = lighthouseTex(it.pattern || 'solid', c1, c2);
+    cyl(rt, rb, Ht, yb, new THREE.MeshStandardMaterial({ map: tex, emissive: '#ffffff', emissiveMap: tex, emissiveIntensity: .28, roughness: .75, flatShading: sides < 12 }), sides);
+    cyl(rb * 1.12, rb * 1.3, Ht * .055, yb, new THREE.MeshStandardMaterial({ color: it.base || '#b9b3a6', emissive: it.base || '#5a564e', emissiveIntensity: .25, roughness: .8, flatShading: true }), it.sides || 8);   // plinth
+    for (let k = 1; k < 6; k++) { const wdw = new THREE.Mesh(new THREE.BoxGeometry(rb * .16, Ht * .035, rb * .1), dark), a = k * 2.2, rr = lerp(rb, rt, k / 6.3); wdw.position.set(Math.cos(a) * rr, yb + Ht * k / 6.3, Math.sin(a) * rr); wdw.rotation.y = -a + Math.PI / 2; mesh.add(wdw); }   // stair windows
+  }
+  // gallery, lantern room, roof
+  const yg = yb + Ht, hl = .07 * HM, rl = rt * .72;
+  cyl(rt * 1.55, rt * 1.2, hl * .22, yg - hl * .22, dark, 24);
+  const rail = new THREE.Mesh(new THREE.TorusGeometry(rt * 1.5, rb * .03, 5, 32).rotateX(Math.PI / 2), dark); rail.position.y = yg + hl * .3; mesh.add(rail);
+  for (let k = 0; k < 12; k++) { const a = k / 12 * 6.2832, m = new THREE.Mesh(new THREE.CylinderGeometry(rb * .02, rb * .02, hl * .3, 4), dark); m.position.set(Math.cos(a) * rt * 1.5, yg + hl * .15, Math.sin(a) * rt * 1.5); mesh.add(m); }
+  cyl(rl, rl, hl, yg, new THREE.MeshStandardMaterial({ color: '#fff3c4', emissive: '#ffd66b', emissiveIntensity: 1.5, roughness: .2 }), 12);   // glass, lit from inside
+  for (let k = 0; k < 8; k++) { const a = k / 8 * 6.2832, m = new THREE.Mesh(new THREE.CylinderGeometry(rb * .03, rb * .03, hl, 4), dark); m.position.set(Math.cos(a) * rl * 1.02, yg + hl / 2, Math.sin(a) * rl * 1.02); mesh.add(m); }   // glazing bars
+  cyl(.02 * rl, rl * 1.18, hl * .6, yg + hl, dark, 12);
+  const ball = new THREE.Mesh(new THREE.SphereGeometry(rl * .22, 8, 6), dark); ball.position.y = yg + hl * 1.62; mesh.add(ball);
+  const yl = yg + hl * .5, lamp = sprite('#fff1b8', .95); lamp.position.y = yl; lamp.scale.setScalar(HM * .2); mesh.add(lamp);
+  // two beams sweeping round
+  const rot = new THREE.Group(); rot.position.y = yl; mesh.add(rot); const BL = Rt * 2.3;
+  for (const sx of [-1, 1]) { const b = new THREE.Mesh(new THREE.CylinderGeometry(hl * .95, hl * .12, BL, 14, 1, true).rotateZ(Math.PI / 2 * sx).translate(-sx * BL / 2, 0, 0), new THREE.MeshBasicMaterial({ color: '#ffe9a6', transparent: true, opacity: .2, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, fog: false })); rot.add(b); }
+  const tick = t => { rot.rotation.y = t * 1.1 + idx; lamp.material.opacity = .8 + .15 * Math.sin(t * 2.2 + idx); };
+  // keeper's house
+  { const hw = Rt * .15, wall = new THREE.MeshStandardMaterial({ color: '#f1ece0', emissive: '#ffcf7a', emissiveIntensity: .3, roughness: .7, flatShading: true }), roof = new THREE.MeshStandardMaterial({ color: '#b5493a', emissive: '#6a2318', emissiveIntensity: .3, roughness: .7, flatShading: true });
+    const hx = -Rt * .2, hz = Rt * .24, b = new THREE.Mesh(new THREE.BoxGeometry(hw * 1.5, hw * .6, hw), wall); b.position.set(hx, yb + hw * .3, hz); b.rotation.y = .5; mesh.add(b);
+    const rf = new THREE.Mesh(new THREE.CylinderGeometry(hw * .62, hw * .62, hw * 1.56, 3).rotateZ(Math.PI / 2).scale(1, .55, 1), roof); rf.position.set(hx, yb + hw * .6 + hw * .17, hz); rf.rotation.y = .5; mesh.add(rf); }
+  const grp = new THREE.Group(); grp.add(mesh);
+  grp.add(new THREE.Mesh(new THREE.CylinderGeometry(Rd, Rd, GROUND + .012, 56, 1, true).translate(0, -(GROUND + .012) / 2, 0), new THREE.MeshStandardMaterial({ color: '#0e3d4a', roughness: .9 })));   // plinth down to sea level
+  grp.position.copy(P(it.lon, it.lat)).setY(GROUND + .012);
+  const Hh = yb + Ht + hl * 1.8, pk = new THREE.Vector3(0, Hh, 0);
+  const dot = sprite(accent, 1); dot.position.copy(pk); dot.visible = false; grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.copy(pk); beam.visible = false; grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.y = .012; grp.add(ring);
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(0, Hh * .55, 0); grp.add(halo);
+  const r2 = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r2() * 6.28, sp = .25 + r2() * .9; pv.push([Math.cos(a) * sp, .5 + r2() * 1.6, Math.sin(a) * sp, r2()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
+  scene.add(grp);
+  return { it, grp, mesh, Hh, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * 1.35, el: .2, lift: Rt * .45, solo: 40, tick };   // close neighbours hide while one is on screen
 }
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)

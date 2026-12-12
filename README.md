@@ -58,7 +58,9 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   needs a per-item `shape` [[[lon, lat], ...], ...] and optional `holes` (islands), made with `tools/lake_shape.py` from Natural Earth's lake polygons, which can also clip a
   lake system down to the lake being ranked; `lat`/`lon` are the centre of the outline; optional `islets` (count) scatters stylised islets over island-filled lakes that the map
   data draws as one sheet of water (Saimaa), optional `fit` (>1 = camera further away); viewed north-up; every lake is on the map as quiet dark water from the start and
-  bright neighbours hide while one is on screen; highlight the lakes' countries, set `map.frame` and `map.outro: "overview"`; see episode 044) are purpose-built markers: prefer a marker that looks like the
+  bright neighbours hide while one is on screen; highlight the lakes' countries, set `map.frame` and `map.outro: "overview"`; see episode 044) and `lighthouse` (a tapered tower on its own sandy point with a gallery, a lit lantern room and two turning beams; tower height is truly proportional to the value;
+  per-item `pattern` paints the real daymark: `solid` | `spiral` | `bands` | `halves` | `midband` | `diamonds` | `checker`, with `colors` [main, second], optional `lantern` and `base` colours, `sides: 8` for an octagonal tower and
+  `kind: "skeletal"` for an iron skeleton tower; only the lighthouse being told is on screen and all return for the outro; use `map.scale` ~2, `map.frame` and `map.outro: "overview"`; see episode 053) are purpose-built markers: prefer a marker that looks like the
   subject over a plain `column`, and add a new one to template/ranking-map/main.js when a topic needs it.
   Optional per-item `camAngle` (radians) overrides where the camera orbit starts, e.g. 2.5 to look inland (east)
   from an item on the west coast instead of out over the empty ocean (see episode 035, Columbia River).
