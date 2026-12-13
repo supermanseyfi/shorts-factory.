@@ -117,7 +117,8 @@
    "clock": "MEANWHILE",
    "focus": "muscles",
    "label": "MUSCLES",
-   "labelY": 430,
+   "labelX": 830,
+   "labelY": 470,
    "level": {
     "label": "SUGAR IN YOUR BLOOD",
     "value": 0.75

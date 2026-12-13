@@ -18,7 +18,7 @@ const ORG = { brain: [300, 95, 70], mouth: [300, 178, 30], head: [300, 110, 95],
 const PATHS = { swallow: [[300, 178], [300, 300], [330, 440], [372, 540]], 'stomach-gut': [[372, 545], [335, 625], [300, 700], [300, 790]], 'gut-liver': [[275, 760], [245, 640], [240, 530]],
   'liver-heart': [[250, 480], [290, 440], [312, 402]], 'gut-heart': [[285, 750], [250, 600], [270, 470], [312, 402]], 'heart-brain': [[312, 380], [303, 250], [300, 100]],
   'heart-kidneyL': [[312, 420], [265, 540], [207, 650]], 'heart-kidneyR': [[312, 420], [370, 540], [393, 650]], 'kidneyL-bladder': [[207, 695], [265, 880], [300, 980]], 'kidneyR-bladder': [[393, 695], [335, 880], [300, 980]],
-  'pancreas-heart': [[305, 615], [275, 540], [312, 405]], 'heart-armL': [[312, 400], [170, 320], [95, 420], [80, 640]], 'heart-armR': [[312, 400], [430, 320], [505, 420], [520, 640]],
+  'pancreas-heart': [[305, 615], [275, 540], [312, 405]], 'heart-armL': [[312, 400], [170, 320], [92, 420], [64, 640]], 'heart-armR': [[312, 400], [430, 320], [508, 420], [536, 640]],
   'heart-liver': [[312, 410], [280, 470], [240, 520]], colon: [[205, 870], [197, 705], [300, 688], [403, 700], [403, 860], [330, 905], [300, 945]],
   'mouth-brain': [[300, 178], [330, 150], [300, 95]], 'brain-body': [[300, 110], [300, 250], [312, 400]], 'gut-colon': [[300, 790], [370, 830], [403, 780]] };
 const COL = { brain: '#f29bb4', heart: '#ee4b5e', lungs: '#6f93b8', liver: '#b5503a', stomach: '#eaa57c', pancreas: '#f1d37a', intestine: '#e7998b', colon: '#c8766a', kidneys: '#c0573f', bladder: '#f3d46b', mouth: '#ff8a6a' };
@@ -40,32 +40,42 @@ function shaded(pathFn, col, cx, cy, r, on, t) {            // a solid organ: li
 function tube(pathFn, w, col, on, t) {                      // a tubular organ or vessel: dark edge, body colour, highlight line
   g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; pathFn(); if (on) { g.shadowColor = mix(col, .3); g.shadowBlur = 26 + 12 * Math.sin(t * 4); } g.strokeStyle = mix(col, -.5); g.lineWidth = w; g.stroke(); g.shadowBlur = 0;
   g.strokeStyle = col; g.lineWidth = w * .74; g.stroke(); g.translate(-w * .13, -w * .13); pathFn(); g.strokeStyle = mix(col, .55, .55); g.lineWidth = w * .2; g.stroke(); g.restore(); }
-const bodyHalf = () => { g.moveTo(-1, 214); g.lineTo(30, 206); g.lineTo(33, 244); g.bezierCurveTo(42, 262, 92, 270, 130, 282); g.bezierCurveTo(172, 292, 194, 322, 196, 362);
-  g.bezierCurveTo(206, 440, 206, 520, 212, 600); g.bezierCurveTo(222, 680, 236, 780, 240, 880); g.bezierCurveTo(246, 930, 240, 985, 222, 990); g.bezierCurveTo(205, 992, 196, 950, 196, 900);
-  g.bezierCurveTo(190, 800, 180, 700, 171, 612); g.bezierCurveTo(165, 520, 160, 450, 151, 398); g.bezierCurveTo(147, 480, 139, 560, 133, 640); g.bezierCurveTo(128, 700, 150, 760, 158, 822);
-  g.bezierCurveTo(166, 900, 160, 1000, 150, 1100); g.lineTo(14, 1100); g.bezierCurveTo(16, 1020, 10, 962, -1, 936); };
-const headPath = () => { g.beginPath(); g.moveTo(300, 12); g.bezierCurveTo(348, 12, 375, 50, 375, 100); g.bezierCurveTo(375, 130, 371, 150, 364, 166); g.bezierCurveTo(356, 192, 336, 216, 300, 218);
-  g.bezierCurveTo(264, 216, 244, 192, 236, 166); g.bezierCurveTo(229, 150, 225, 130, 225, 100); g.bezierCurveTo(225, 50, 252, 12, 300, 12); g.closePath(); };
+const HS = 1.16, hy = y => 218 + (y - 218) * HS, hx = x => 300 + (x - 300) * HS;     // the head is drawn 16% larger around the chin, so the torso is three head-heights long
+const headT = () => { g.translate(300, 218); g.scale(HS, HS); g.translate(-300, -218); };
+for (const tb of [ORG, CAM]) for (const k of ['brain', 'mouth', 'head']) { tb[k][0] = hx(tb[k][0]); tb[k][1] = hy(tb[k][1]); }
+for (const k in PATHS) PATHS[k] = PATHS[k].map(([x, y]) => y < 218 && Math.abs(x - 300) < 90 ? [hx(x), hy(y)] : [x, y]);
+const ax = (x, y) => x + Math.max(0, y - 380) * .085, B = (a, b, c, d, e, f) => g.bezierCurveTo(ax(a, b), b, ax(c, d), d, ax(e, f), f);   // the arms hang slightly away from the body
+const bodyHalf = () => { g.moveTo(-1, 219); g.lineTo(16, 218); g.quadraticCurveTo(50, 208, 61, 184); g.bezierCurveTo(60, 214, 61, 236, 66, 250);          // jaw line, neck
+  g.bezierCurveTo(78, 270, 124, 278, 162, 286); g.bezierCurveTo(182, 289, 196, 290, 206, 294); g.bezierCurveTo(232, 302, 246, 334, 246, 376);                 // trapezius, shoulder, deltoid
+  B(248, 440, 246, 520, 240, 590); B(238, 615, 240, 630, 244, 650); B(256, 700, 256, 770, 248, 840);                // upper arm, elbow, forearm
+  B(245, 870, 242, 890, 243, 906); B(254, 940, 260, 990, 252, 1040); B(248, 1075, 240, 1100, 226, 1104);            // wrist, back of the hand, fingers
+  B(212, 1106, 204, 1085, 202, 1050); B(201, 1030, 200, 1012, 196, 1000); B(186, 1004, 176, 990, 180, 966);          // palm, thumb
+  B(184, 940, 190, 925, 192, 906); B(190, 830, 182, 730, 172, 652); B(168, 632, 168, 616, 167, 596);                // inner forearm, elbow
+  B(163, 530, 162, 462, 168, 410); g.bezierCurveTo(174, 470, 162, 560, 151, 640); g.bezierCurveTo(146, 678, 148, 700, 152, 724);                // inner upper arm, armpit, chest, waist
+  g.bezierCurveTo(160, 770, 176, 810, 180, 856); g.bezierCurveTo(188, 930, 184, 1020, 174, 1100); g.lineTo(12, 1100); g.bezierCurveTo(14, 1030, 10, 972, -1, 938); };   // hip, thigh, inner thigh
+const headPath = () => { g.beginPath(); g.moveTo(300, 12); g.bezierCurveTo(342, 12, 369, 46, 369, 96); g.bezierCurveTo(369, 126, 366, 148, 358, 168); g.bezierCurveTo(352, 188, 334, 212, 314, 217); g.lineTo(286, 217);
+  g.bezierCurveTo(266, 212, 248, 188, 242, 168); g.bezierCurveTo(234, 148, 231, 126, 231, 96); g.bezierCurveTo(231, 46, 258, 12, 300, 12); g.closePath(); };
 function silhouette(a) {
   g.save(); g.globalAlpha = a; g.lineJoin = 'round'; g.lineCap = 'round';
   const skin = g.createLinearGradient(0, 0, 0, 1100); skin.addColorStop(0, 'rgba(46,104,170,.62)'); skin.addColorStop(.55, 'rgba(30,74,130,.58)'); skin.addColorStop(.86, 'rgba(22,54,100,.4)'); skin.addColorStop(1, 'rgba(14,34,64,0)');
   for (const s of [-1, 1]) { g.save(); g.translate(300, 0); g.scale(s, 1); g.beginPath(); bodyHalf(); g.closePath(); g.fillStyle = skin; g.fill();
     g.clip(); g.beginPath(); bodyHalf(); g.strokeStyle = 'rgba(150,225,255,.2)'; g.lineWidth = 46; g.shadowColor = 'rgba(150,225,255,.5)'; g.shadowBlur = 30; g.stroke(); g.restore();           // rim light gives the body volume
     g.save(); g.translate(300, 0); g.scale(s, 1); g.beginPath(); bodyHalf(); g.strokeStyle = 'rgba(160,230,255,.7)'; g.lineWidth = 2.5; g.shadowColor = 'rgba(100,210,255,.6)'; g.shadowBlur = 18; g.stroke(); g.restore(); }
-  for (const s of [-1, 1]) { g.beginPath(); g.ellipse(300 + s * 77, 116, 8, 20, s * .12, 0, TAU); g.fillStyle = skin; g.fill(); g.strokeStyle = 'rgba(160,230,255,.55)'; g.lineWidth = 2; g.stroke(); }                // ears
+  g.save(); headT();
+  for (const s of [-1, 1]) { g.beginPath(); g.ellipse(300 + s * 71, 118, 8, 19, s * .12, 0, TAU); g.fillStyle = skin; g.fill(); g.strokeStyle = 'rgba(160,230,255,.55)'; g.lineWidth = 2; g.stroke(); }                // ears
   headPath(); g.fillStyle = skin; g.fill(); g.save(); g.clip(); headPath(); g.strokeStyle = 'rgba(150,225,255,.22)'; g.lineWidth = 40; g.shadowColor = 'rgba(150,225,255,.5)'; g.shadowBlur = 26; g.stroke(); g.restore();
   headPath(); g.strokeStyle = 'rgba(160,230,255,.7)'; g.lineWidth = 2.5; g.shadowColor = 'rgba(100,210,255,.6)'; g.shadowBlur = 18; g.stroke(); g.shadowBlur = 0;
+  g.strokeStyle = 'rgba(214,236,255,.17)'; g.lineWidth = 4; g.beginPath(); for (const s of [-1, 1]) { g.ellipse(300 + s * 26, 110, 15, 12, 0, 0, TAU); g.moveTo(300 + s * 58, 150); g.quadraticCurveTo(300 + s * 50, 196, 300, 206); } g.moveTo(300, 130); g.lineTo(292, 152); g.lineTo(308, 152); g.closePath(); g.stroke(); g.restore();   // eye sockets, jaw, nose
   // skeleton, faint, like an X-ray under the skin
   g.strokeStyle = g.fillStyle = 'rgba(214,236,255,.17)'; g.lineWidth = 7;
   for (let y = 228, k = 0; y < 905; y += 23, k++) { g.beginPath(); g.roundRect(300 - 12 - k * .22, y, 24 + k * .44, 17, 5); g.fill(); }                                                   // spine
   g.beginPath(); g.roundRect(291, 300, 18, 150, 8); g.fill();                                                                                                                             // sternum
-  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(300 + s * 14, 292); g.quadraticCurveTo(300 + s * 80, 262, 300 + s * 158, 280); g.stroke();                                           // clavicle
+  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(300 + s * 14, 294); g.quadraticCurveTo(300 + s * 90, 270, 300 + s * 192, 296); g.stroke();                                           // clavicle
     for (let i = 0; i < 10; i++) { const y = 300 + i * 23, wd = Math.min(150, 96 + i * 9) - (i > 7 ? (i - 7) * 14 : 0); g.beginPath(); g.moveTo(300 + s * 13, y); g.bezierCurveTo(300 + s * wd * .7, y - 14, 300 + s * wd, y + 4, 300 + s * wd, y + 28);
       if (i < 7) g.bezierCurveTo(300 + s * wd, y + 52, 300 + s * 60, y + 58, 300 + s * 12, y + 46 - i * 2.5); else g.bezierCurveTo(300 + s * wd, y + 48, 300 + s * (wd - 30), y + 62, 300 + s * (wd - 62), y + 62); g.stroke(); }                         // ribs
     g.beginPath(); g.moveTo(300 + s * 18, 838); g.bezierCurveTo(300 + s * 70, 800, 300 + s * 150, 800, 300 + s * 142, 868); g.bezierCurveTo(300 + s * 136, 915, 300 + s * 80, 930, 300 + s * 46, 965); g.bezierCurveTo(300 + s * 30, 985, 300 + s * 10, 975, 300 + s * 6, 950); g.stroke(); // pelvis
-    g.lineWidth = 15; g.beginPath(); g.moveTo(300 + s * 172, 318); g.lineTo(300 + s * 192, 600); g.stroke(); g.lineWidth = 9; g.beginPath(); g.moveTo(300 + s * 188, 622); g.lineTo(300 + s * 210, 880); g.moveTo(300 + s * 200, 620); g.lineTo(300 + s * 226, 878); g.stroke();   // arm bones
+    g.lineWidth = 16; g.beginPath(); g.moveTo(300 + s * 198, 322); g.lineTo(300 + s * 224, 610); g.stroke(); g.lineWidth = 9; g.beginPath(); g.moveTo(300 + s * 218, 640); g.lineTo(300 + s * 252, 895); g.moveTo(300 + s * 236, 638); g.lineTo(300 + s * 274, 892); g.stroke(); g.lineWidth = 5; g.beginPath(); for (let f = 0; f < 4; f++) { g.moveTo(300 + s * (258 + f * 8), 925); g.lineTo(300 + s * (268 + f * 11), 1075 - Math.abs(f - 1.5) * 14); } g.stroke();   // arm bones
     g.lineWidth = 20; g.beginPath(); g.moveTo(300 + s * 118, 900); g.lineTo(300 + s * 86, 1100); g.stroke(); g.lineWidth = 7; }                                                           // femur
-  g.lineWidth = 4; g.beginPath(); for (const s of [-1, 1]) { g.ellipse(300 + s * 27, 108, 15, 12, 0, 0, TAU); g.moveTo(300 + s * 62, 150); g.quadraticCurveTo(300 + s * 52, 196, 300, 206); } g.moveTo(300, 128); g.lineTo(292, 150); g.lineTo(308, 150); g.closePath(); g.stroke();   // eye sockets, jaw, nose
   g.restore();
 }
 const lungPath = s => () => { g.beginPath(); g.moveTo(300 + s * 22, 302); g.bezierCurveTo(300 + s * 70, 284, 300 + s * 124, 330, 300 + s * 137, 410); g.bezierCurveTo(300 + s * 145, 460, 300 + s * 140, 498, 300 + s * 132, 512);
@@ -120,6 +130,7 @@ function organs(focus, t, beat) {
   shaded(() => { g.beginPath(); g.moveTo(-34, -26); g.bezierCurveTo(-60, -4, -46, 40, 8, 64); g.bezierCurveTo(42, 44, 58, 6, 43, -24); g.bezierCurveTo(28, -46, -12, -48, -34, -26); g.closePath(); }, '#c9303f', 0, 8, 58, hon, t);
   g.strokeStyle = 'rgba(90,5,20,.55)'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(2, -34); g.bezierCurveTo(-10, 0, 0, 30, 8, 58); g.moveTo(-2, -8); g.lineTo(-30, 14); g.moveTo(1, 8); g.lineTo(28, 22); g.stroke(); g.restore();
   // brain: two hemispheres with folds, cerebellum and brain stem
+  g.save(); headT();
   const bon = isOn('brain'); g.globalAlpha = al('brain'); tube(() => { g.beginPath(); g.moveTo(300, 132); g.lineTo(300, 166); }, 15, '#e2b3a6', false, t);
   shaded(() => { g.beginPath(); g.ellipse(300, 138, 36, 13, 0, 0, TAU); }, '#d98aa0', 300, 138, 30, false, t);
   shaded(brainPath, '#f0a3b8', 300, 88, 60, bon, t);
@@ -130,6 +141,7 @@ function organs(focus, t, beat) {
   g.globalAlpha = isOn('mouth') ? 1 : .4; g.fillStyle = '#f4f1e6'; for (let k = -4; k < 4; k++) { g.beginPath(); g.roundRect(300 + k * 6.6 + .6, 172, 5.4, 7, 1.5); g.roundRect(300 + k * 6.6 + .6, 180, 5.4, 6, 1.5); g.fill(); }
   if (isOn('mouth')) { g.strokeStyle = '#ff8a6a'; g.shadowColor = '#ff8a6a'; g.shadowBlur = 18; g.lineWidth = 5; g.beginPath(); g.ellipse(300, 179, 32, 13, 0, 0, TAU); g.stroke(); }
   g.restore();
+  g.restore();
 }
 function flows(list, t, a) { if (!list || a <= 0) return; g.save();
   for (const [fi, f] of list.entries()) { const pts = typeof f.path === 'string' ? PATHS[f.path] : f.path, n = f.n || 12, sp = f.speed || .28, col = f.color || TINT, r = f.size || 7;
@@ -138,9 +150,9 @@ function flows(list, t, a) { if (!list || a <= 0) return; g.save();
   g.restore(); }
 function effects(list, focus, t, a) { if (!list || a <= 0) return; g.save(); const [ox, oy, or] = ORG[focus] || ORG.body;
   for (const fx of list) {
-    if (fx === 'flush') { const gr = g.createRadialGradient(300, 120, 10, 300, 120, 120); gr.addColorStop(0, `rgba(255,70,60,${.55 * a})`); gr.addColorStop(1, 'rgba(255,70,60,0)'); g.fillStyle = gr; g.beginPath(); g.arc(300, 120, 120, 0, TAU); g.fill(); }
-    if (fx === 'flame') { const fl = .7 + .3 * Math.sin(t * 17) * Math.sin(t * 7.3), gr = g.createRadialGradient(300, 178, 4, 300, 178, 70 * fl); gr.addColorStop(0, `rgba(255,230,120,${.95 * a})`); gr.addColorStop(.4, `rgba(255,110,40,${.7 * a})`); gr.addColorStop(1, 'rgba(255,60,20,0)'); g.fillStyle = gr; g.beginPath(); g.arc(300, 178, 70, 0, TAU); g.fill(); }
-    if (fx === 'sweat') { g.fillStyle = '#8fdcff'; g.shadowColor = '#8fdcff'; g.shadowBlur = 10; for (let k = 0; k < 14; k++) { const u = (t * .45 + k * .173) % 1, x0 = k < 6 ? 236 + k * 26 : k < 10 ? 130 + (k - 6) * 22 : 400 + (k - 10) * 22, y0 = k < 6 ? 30 + (k % 3) * 14 : 290;
+    if (fx === 'flush') { const gr = g.createRadialGradient(300, hy(120), 10, 300, hy(120), 135); gr.addColorStop(0, `rgba(255,70,60,${.55 * a})`); gr.addColorStop(1, 'rgba(255,70,60,0)'); g.fillStyle = gr; g.beginPath(); g.arc(300, hy(120), 135, 0, TAU); g.fill(); }
+    if (fx === 'flame') { const fl = .7 + .3 * Math.sin(t * 17) * Math.sin(t * 7.3), gr = g.createRadialGradient(300, hy(178), 4, 300, hy(178), 70 * fl); gr.addColorStop(0, `rgba(255,230,120,${.95 * a})`); gr.addColorStop(.4, `rgba(255,110,40,${.7 * a})`); gr.addColorStop(1, 'rgba(255,60,20,0)'); g.fillStyle = gr; g.beginPath(); g.arc(300, hy(178), 70, 0, TAU); g.fill(); }
+    if (fx === 'sweat') { g.fillStyle = '#8fdcff'; g.shadowColor = '#8fdcff'; g.shadowBlur = 10; for (let k = 0; k < 14; k++) { const u = (t * .45 + k * .173) % 1, x0 = k < 6 ? 236 + k * 26 : k < 10 ? 110 + (k - 6) * 24 : 418 + (k - 10) * 24, y0 = k < 6 ? hy(34) + (k % 3) * 14 : 284;
         g.globalAlpha = a * Math.min(1, u * 5) * (1 - u); const y = y0 + u * 90; g.beginPath(); g.moveTo(x0, y - 11); g.quadraticCurveTo(x0 + 8, y + 3, x0, y + 7); g.quadraticCurveTo(x0 - 8, y + 3, x0, y - 11); g.fill(); } }
     if (fx === 'beat') { g.strokeStyle = '#ff8a96'; g.lineWidth = 4; for (let k = 0; k < 3; k++) { const u = (t * 1.5 + k / 3) % 1; g.globalAlpha = a * (1 - u) * .8; g.beginPath(); g.arc(312, 402, 50 + u * 90, 0, TAU); g.stroke(); } }
     if (fx === 'sparks') { g.strokeStyle = '#fff3b0'; g.lineWidth = 4; g.lineCap = 'round'; g.shadowColor = '#ffd24d'; g.shadowBlur = 14; for (let k = 0; k < 12; k++) { const an = k / 12 * TAU + .3 * Math.sin(t + k), u = (t * 1.1 + k * .37) % 1, r0 = or * (.95 + u * .5);
