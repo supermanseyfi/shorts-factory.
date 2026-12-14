@@ -68,10 +68,10 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [x] The 10 longest bridges in the USA by main span — 046-usa-10-longest-suspension-bridges (narrowed to suspension bridges, so the cable-stayed Gordie Howe International Bridge, 2,800 ft, opened July 2026, is not ranked; twin bridges count once: Tacoma Narrows, Delaware Memorial, and the Bay Bridge's two western spans; Ambassador Bridge, 1,850 ft, is #11; new `spanPow` option)
 - [ ] The 10 deepest canyons in the USA — passed over on 2026-12-13: no authoritative ranked list (depth depends on which rim and which point is measured: Hells Canyon 7,993 ft, Kings Canyon about 8,200 ft) and it needs a new `canyon` marker style
 - [x] The 10 largest lakes in the Alps — 054-alps-10-largest-lakes (the lakes of the Alpine rim, "Alpenrandseen", as in German Wikipedia's list: so Lake Neuchâtel, 215-218 km², at the foot of the Jura, would be #4 if counted, the steppe lake Neusiedl, 315 km², is out, and so is Lake Starnberg, 56 km², out in the Bavarian foreland, which would be #10 ahead of Lugano; Constance whole at 536 km² (Obersee 473 + Untersee 63; Austria's list gives 539); Geneva 580 (580.03 Swiss figure; 581-582 elsewhere); Maggiore 212 (Wikipedia 212.5; Swiss list 210.12); Lucerne 114 (113.6-113.72); Zurich 88 (88.17 Swiss list, 88.66 Wikipedia, 90.1 in the German list); Chiemsee 79.9 shown as 80; Iseo 65.3 as 65; Lugano 48.7 as 49; Lake Thun, 48 km² (47.7-48.4), is #11; Natural Earth labels Lake Maggiore's outline "Lago di Como" in ne_10m_lakes and has the real Como in ne_10m_lakes_europe; Monte Isola is missing there, so it is drawn as an approximate ellipse at its published position; `map.scale` 4)
-- [ ] The 10 largest lakes in Canada (style: lake) — in progress 2026-12-14 12:45 UTC
+- [x] The 10 largest lakes in Canada — 055-canada-10-largest-lakes (natural lakes entirely inside Canada, areas as in Statistics Canada's principal-lakes table, same figures in Wikipedia's list of lakes of Canada: so the Great Lakes shared with the USA (Huron 36,000 km² in Canada, Superior 28,700, Erie 12,800, Ontario 10,000) and Lake of the Woods (3,150 in Canada) are not ranked, nor are the reservoirs Smallwood 6,527 and Caniapiscau 4,359; Amadjuak Lake, 3,115 km², is #11; Natural Earth's outlines measure a little differently, e.g. Great Slave 25,700 and Nipigon 4,530; `lake` markers)
 - [ ] The 10 largest lakes in Asia (style: lake)
 - [ ] The 10 largest islands in Japan (style: island) — passed over on 2026-12-14: needs the owner's call on whether Etorofu (3,167 km²) and Kunashiri (1,489 km²) count; Japan's official GSI list ranks them #5 and #6, but they are administered by Russia, and either choice is political
-- [ ] The 10 largest islands in the USA (style: island) — in progress 2026-12-14 12:45 UTC
+- [x] The 10 largest islands in the USA — 056-usa-10-largest-islands (states and territories, areas and order as in Wikipedia's list of islands of the United States by area, same figures on WorldAtlas: Puerto Rico's main island counted at 3,513 sq mi as #3, so Long Island, 1,401 sq mi, is #11; with the 50 states only it would be #10; St. Lawrence Island at 1,983 sq mi though older lists give 1,792; `island` markers on the 50m map data with the USA highlighted)
 - [ ] The 10 largest lakes in the USA outside the Great Lakes (style: lake)
 - [ ] The 10 highest capital cities in Europe (style: city)
 - [ ] The 10 largest islands in the Canary and Balearic Islands (style: island)
@@ -80,6 +80,11 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 tallest waterfalls in the USA
 - [ ] The 10 highest lakes in the world you can sail on (navigable lakes by elevation; style: lake)
 - [ ] The 10 largest lakes in Türkiye's neighbours and the Caucasus (style: lake)
-- [ ] The 10 largest islands in the Philippines (style: island) — in progress 2026-12-14 12:45 UTC
+- [x] The 10 largest islands in the Philippines — 057-philippines-10-largest-islands (areas and order as in Wikipedia's list of islands of the Philippines, which itself warns that sources differ: PhilAtlas's areas measured from OpenStreetMap put Negros 13,058 km² ahead of Samar 12,803 and Panay 11,810 ahead of Palawan 11,690, and give Luzon 109,846 and Mindanao 95,468; the same ten islands either way; Masbate, 3,268 km², is #11; `map.scale` 0.5: at 3 the camera was so far from Luzon and Mindanao that they washed out)
 - [ ] The 10 largest islands in Indonesia (style: island)
 - [ ] The 10 longest rivers in South America (style: river)
+- [ ] The 10 largest islands in Canada (style: island)
+- [ ] The 10 largest islands in the British Isles (style: island)
+- [ ] The 10 longest rivers in Africa (style: river)
+- [ ] The 10 longest rivers in Canada (style: river)
+- [ ] The 10 largest lakes in Central Asia and Siberia (style: lake)

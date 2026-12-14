@@ -1,0 +1,177 @@
+{
+ "id": "056-usa-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -120,
+   42
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 1.2,
+  "frame": [
+   -186,
+   8,
+   -52,
+   72
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "AMERICA'S 10 LARGEST ISLANDS",
+ "unit": "sq mi",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten largest islands, ranked. Long Island does not even make the list!",
+  "cap": "America's ten largest islands, ranked. Long Island does not even make the list!"
+ },
+ "outro": {
+  "say": "How many of these did you know? Comment below!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU KNOW?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Baranof Island",
+   "sub": "ALASKA · PANHANDLE",
+   "value": 1570,
+   "lat": 57.0,
+   "lon": -135.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Sitka was Russian America's capital",
+   "say": "Number ten: Baranof Island, Alaska, once the heart of Russian America. 1570 square miles.",
+   "cap": "Number ten: Baranof Island, Alaska, once the heart of Russian America. 1,570 square miles."
+  },
+  {
+   "rank": 9,
+   "name": "Unimak Island",
+   "sub": "ALASKA · ALEUTIANS",
+   "value": 1590,
+   "lat": 54.75,
+   "lon": -164.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The Aleutians' highest volcano",
+   "say": "Nine: Oonimak, with the highest volcano in the Aleutians. 1590.",
+   "cap": "Nine: Unimak, with the highest volcano in the Aleutians. 1,590."
+  },
+  {
+   "rank": 8,
+   "name": "Nunivak Island",
+   "sub": "ALASKA · BERING SEA",
+   "value": 1625,
+   "lat": 60.1,
+   "lon": -166.2,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Wild musk oxen roam here",
+   "say": "Eight: Nunivak, where wild musk oxen roam. 1625.",
+   "cap": "Eight: Nunivak, where wild musk oxen roam. 1,625."
+  },
+  {
+   "rank": 7,
+   "name": "Admiralty Island",
+   "sub": "ALASKA · PANHANDLE",
+   "value": 1684,
+   "lat": 57.6,
+   "lon": -134.3,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "More brown bears than people",
+   "say": "Seven: Admiralty Island, with more brown bears than people. 1684.",
+   "cap": "Seven: Admiralty Island, with more brown bears than people. 1,684."
+  },
+  {
+   "rank": 6,
+   "name": "St. Lawrence Island",
+   "sub": "ALASKA · BERING SEA",
+   "value": 1983,
+   "lat": 63.4,
+   "lon": -170.2,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Closer to Russia than to Alaska",
+   "say": "Six: Saint Lawrence Island, closer to Russia than to mainland Alaska. 1983.",
+   "cap": "Six: St. Lawrence Island, closer to Russia than to mainland Alaska. 1,983."
+  },
+  {
+   "rank": 5,
+   "name": "Chichagof Island",
+   "sub": "ALASKA · PANHANDLE",
+   "value": 2080,
+   "lat": 57.8,
+   "lon": -135.6,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A maze of fjords and forest",
+   "say": "Five: Chichagoff, a maze of fjords and rainforest. 2080.",
+   "cap": "Five: Chichagof, a maze of fjords and rainforest. 2,080."
+  },
+  {
+   "rank": 4,
+   "name": "Prince of Wales Island",
+   "sub": "ALASKA · PANHANDLE",
+   "value": 2577,
+   "lat": 55.6,
+   "lon": -132.9,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Hundreds of limestone caves",
+   "say": "Four: Prince of Wales Island, riddled with caves. 2577.",
+   "cap": "Four: Prince of Wales Island, riddled with caves. 2,577."
+  },
+  {
+   "rank": 3,
+   "name": "Puerto Rico",
+   "sub": "U.S. TERRITORY · CARIBBEAN",
+   "value": 3513,
+   "lat": 18.2,
+   "lon": -66.4,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to over 3 million people",
+   "say": "Three: Puerto Rico, home to over 3 million people. 3513.",
+   "cap": "Three: Puerto Rico, home to over 3 million people. 3,513."
+  },
+  {
+   "rank": 2,
+   "name": "Kodiak Island",
+   "sub": "ALASKA · GULF OF ALASKA",
+   "value": 3588,
+   "lat": 57.4,
+   "lon": -153.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the giant Kodiak bear",
+   "say": "Two: Kodiak, home of the giant Kodiak bear. 3588.",
+   "cap": "Two: Kodiak, home of the giant Kodiak bear. 3,588."
+  },
+  {
+   "rank": 1,
+   "name": "Hawaiʻi",
+   "sub": "HAWAII · THE BIG ISLAND",
+   "value": 4028,
+   "lat": 19.6,
+   "lon": -155.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Bigger than all other Hawaiian islands combined",
+   "say": "And number one: Hawaii's Big Island! 4028 square miles, bigger than all other Hawaiian islands combined.",
+   "cap": "And number one: Hawaii's Big Island! 4,028 square miles, bigger than all other Hawaiian islands combined."
+  }
+ ]
+}

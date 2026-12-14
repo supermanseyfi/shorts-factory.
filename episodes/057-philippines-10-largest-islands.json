@@ -1,0 +1,175 @@
+{
+ "id": "057-philippines-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   122,
+   12
+  ],
+  "highlight": [],
+  "scale": 0.5,
+  "frame": [
+   115.5,
+   4,
+   128.5,
+   20
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "THE PHILIPPINES'",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "THE PHILIPPINES' 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "The Philippines has over 7000 islands. These are the ten largest, ranked!",
+  "cap": "The Philippines has over 7,000 islands. These are the ten largest, ranked!"
+ },
+ "outro": {
+  "say": "Which island would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Bohol",
+   "sub": "CENTRAL VISAYAS",
+   "value": 3821,
+   "lat": 9.85,
+   "lon": 124.2,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the Chocolate Hills",
+   "say": "Number ten: Bo-hole, home of the Chocolate Hills. 3821 square kilometers.",
+   "cap": "Number ten: Bohol, home of the Chocolate Hills. 3,821 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Cebu",
+   "sub": "CENTRAL VISAYAS",
+   "value": 4468,
+   "lat": 10.4,
+   "lon": 123.8,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The country's oldest city",
+   "say": "Nine: Seh-boo, home of the country's oldest city. 4468.",
+   "cap": "Nine: Cebu, home of the country's oldest city. 4,468."
+  },
+  {
+   "rank": 8,
+   "name": "Leyte",
+   "sub": "EASTERN VISAYAS",
+   "value": 7368,
+   "lat": 10.9,
+   "lon": 124.9,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A 2 km bridge links it to Samar",
+   "say": "Eight: Lay-tay, linked to its neighbor by a 2 kilometer bridge. 7368.",
+   "cap": "Eight: Leyte, linked to its neighbor by a 2 kilometer bridge. 7,368."
+  },
+  {
+   "rank": 7,
+   "name": "Mindoro",
+   "sub": "MIMAROPA",
+   "value": 10572,
+   "lat": 13.0,
+   "lon": 121.1,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Only home of the tamaraw buffalo",
+   "say": "Seven: Min-doro, only home of the tamaraw, a dwarf buffalo. 10572.",
+   "cap": "Seven: Mindoro, only home of the tamaraw, a dwarf buffalo. 10,572."
+  },
+  {
+   "rank": 6,
+   "name": "Panay",
+   "sub": "WESTERN VISAYAS",
+   "value": 12011,
+   "lat": 11.1,
+   "lon": 122.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Gateway to Boracay",
+   "say": "Six: Pah-nigh, the gateway to Boracay. 12011.",
+   "cap": "Six: Panay, the gateway to Boracay. 12,011."
+  },
+  {
+   "rank": 5,
+   "name": "Palawan",
+   "sub": "MIMAROPA",
+   "value": 12189,
+   "lat": 9.8,
+   "lon": 118.7,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Over 400 km long",
+   "say": "Five: Pah-lah-wahn, more than 400 kilometers long. 12189.",
+   "cap": "Five: Palawan, more than 400 kilometers long. 12,189."
+  },
+  {
+   "rank": 4,
+   "name": "Negros",
+   "sub": "NEGROS ISLAND REGION",
+   "value": 13310,
+   "lat": 10.0,
+   "lon": 123.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The sugar bowl of the Philippines",
+   "say": "Four: Neg-ross, the sugar bowl of the Philippines. 13310.",
+   "cap": "Four: Negros, the sugar bowl of the Philippines. 13,310."
+  },
+  {
+   "rank": 3,
+   "name": "Samar",
+   "sub": "EASTERN VISAYAS",
+   "value": 13429,
+   "lat": 12.0,
+   "lon": 125.2,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Barely ahead of Negros",
+   "say": "Three: Sah-mar, barely ahead of number four. 13429.",
+   "cap": "Three: Samar, barely ahead of number four. 13,429."
+  },
+  {
+   "rank": 2,
+   "name": "Mindanao",
+   "sub": "SOUTHERN PHILIPPINES",
+   "value": 97530,
+   "lat": 7.8,
+   "lon": 125.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Mount Apo, the country's highest peak",
+   "say": "Two: Mindanao, home of Mount Ah-po, the country's highest peak. 97530.",
+   "cap": "Two: Mindanao, home of Mount Apo, the country's highest peak. 97,530."
+  },
+  {
+   "rank": 1,
+   "name": "Luzon",
+   "sub": "NORTHERN PHILIPPINES",
+   "value": 109965,
+   "lat": 16.0,
+   "lon": 121.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to Manila and half the nation",
+   "say": "And number one: Luzon! 109965 square kilometers, home to Manila and half the nation.",
+   "cap": "And number one: Luzon! 109,965 square kilometers, home to Manila and half the nation."
+  }
+ ]
+}
