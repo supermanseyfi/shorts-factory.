@@ -68,10 +68,10 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [x] The 10 longest bridges in the USA by main span — 046-usa-10-longest-suspension-bridges (narrowed to suspension bridges, so the cable-stayed Gordie Howe International Bridge, 2,800 ft, opened July 2026, is not ranked; twin bridges count once: Tacoma Narrows, Delaware Memorial, and the Bay Bridge's two western spans; Ambassador Bridge, 1,850 ft, is #11; new `spanPow` option)
 - [ ] The 10 deepest canyons in the USA — passed over on 2026-12-13: no authoritative ranked list (depth depends on which rim and which point is measured: Hells Canyon 7,993 ft, Kings Canyon about 8,200 ft) and it needs a new `canyon` marker style
 - [x] The 10 largest lakes in the Alps — 054-alps-10-largest-lakes (the lakes of the Alpine rim, "Alpenrandseen", as in German Wikipedia's list: so Lake Neuchâtel, 215-218 km², at the foot of the Jura, would be #4 if counted, the steppe lake Neusiedl, 315 km², is out, and so is Lake Starnberg, 56 km², out in the Bavarian foreland, which would be #10 ahead of Lugano; Constance whole at 536 km² (Obersee 473 + Untersee 63; Austria's list gives 539); Geneva 580 (580.03 Swiss figure; 581-582 elsewhere); Maggiore 212 (Wikipedia 212.5; Swiss list 210.12); Lucerne 114 (113.6-113.72); Zurich 88 (88.17 Swiss list, 88.66 Wikipedia, 90.1 in the German list); Chiemsee 79.9 shown as 80; Iseo 65.3 as 65; Lugano 48.7 as 49; Lake Thun, 48 km² (47.7-48.4), is #11; Natural Earth labels Lake Maggiore's outline "Lago di Como" in ne_10m_lakes and has the real Como in ne_10m_lakes_europe; Monte Isola is missing there, so it is drawn as an approximate ellipse at its published position; `map.scale` 4)
-- [ ] The 10 largest lakes in Canada (style: lake)
+- [ ] The 10 largest lakes in Canada (style: lake) — in progress 2026-12-14 12:45 UTC
 - [ ] The 10 largest lakes in Asia (style: lake)
-- [ ] The 10 largest islands in Japan (style: island)
-- [ ] The 10 largest islands in the USA (style: island)
+- [ ] The 10 largest islands in Japan (style: island) — passed over on 2026-12-14: needs the owner's call on whether Etorofu (3,167 km²) and Kunashiri (1,489 km²) count; Japan's official GSI list ranks them #5 and #6, but they are administered by Russia, and either choice is political
+- [ ] The 10 largest islands in the USA (style: island) — in progress 2026-12-14 12:45 UTC
 - [ ] The 10 largest lakes in the USA outside the Great Lakes (style: lake)
 - [ ] The 10 highest capital cities in Europe (style: city)
 - [ ] The 10 largest islands in the Canary and Balearic Islands (style: island)
@@ -80,6 +80,6 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 tallest waterfalls in the USA
 - [ ] The 10 highest lakes in the world you can sail on (navigable lakes by elevation; style: lake)
 - [ ] The 10 largest lakes in Türkiye's neighbours and the Caucasus (style: lake)
-- [ ] The 10 largest islands in the Philippines (style: island)
+- [ ] The 10 largest islands in the Philippines (style: island) — in progress 2026-12-14 12:45 UTC
 - [ ] The 10 largest islands in Indonesia (style: island)
 - [ ] The 10 longest rivers in South America (style: river)
