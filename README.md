@@ -19,7 +19,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 |---|---|---|
 | voice | engine/tts.py | Kokoro v1.0 narration per segment -> build/voice/NN.wav |
 | timing | engine/timeline.py | scene + word timings from the real audio (captions follow the voice) |
-| map | engine/prep_map.mjs | country outlines around `map.center` from Natural Earth |
+| map | engine/prep_map.mjs | country outlines around `map.center` from Natural Earth (rings that cross the antimeridian, e.g. Russia, are unwrapped) |
 | picture | engine/render.mjs + template/ranking-map | Three.js scene filmed frame-by-frame in headless Chrome, one mp4 per scene, concat |
 | sound | engine/sfx.py | music bed, wind, whooshes, impacts, risers, bells, ticks - all synthesized with numpy; ducks under the voice |
 | mux | build.py | loudness-normalised (-14 LUFS) AAC + video copy |
