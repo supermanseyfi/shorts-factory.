@@ -74,7 +74,8 @@ for (const poly of map) {
   const isIsl = islandPts.some(([lo, la]) => ringHas(poly.ring, lo, la));
   if (isIsl) { scene.add(new THREE.Mesh(new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: .035, bevelEnabled: false }).rotateX(-Math.PI / 2), [islMat, trSide])); continue; }   // low, like unhighlighted land, so small islands are not all cliff
   const isTR = ALL || HI.has(poly.id);
-  const small = MS < .5 && poly.ring.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [999, 999, -999, -999]).reduce((a, v, k, b) => k === 2 ? Math.max(b[2] - b[0], b[3] - b[1]) : a, 0) * MS < .5;   // tiny highlighted islands on world maps stay low: at full height they read as towers
+  const ext = poly.ring.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [999, 999, -999, -999]).reduce((a, v, k, b) => k === 2 ? Math.max(b[2] - b[0], b[3] - b[1]) : a, 0);
+  const small = (MS < .5 && ext * MS < .5) || ext < (ep.map.flatIslands || 0);   // tiny highlighted islands on world maps stay low: at full height they read as towers; `map.flatIslands` (degrees) does the same at any scale, so a highlighted country's minor islands do not stand as blocks behind an `island` item's card (episode 060)
   const g = new THREE.ExtrudeGeometry(shapeOf(poly.ring), { depth: isTR && !small ? .16 : .035, bevelEnabled: false }).rotateX(-Math.PI / 2);
   scene.add(new THREE.Mesh(g, isTR ? [trMat, trSide] : otherMat));
   if (isTR) {

@@ -1,0 +1,180 @@
+{
+ "id": "060-spain-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -9,
+   34
+  ],
+  "highlight": [
+   "724"
+  ],
+  "scale": 4,
+  "detail": "data/coast-724.json",
+  "frame": [
+   -25,
+   23,
+   7,
+   44
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "SPAIN'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "SPAIN'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Spain's ten largest islands, ranked. Seven of them are closer to Africa than to Spain!",
+  "cap": "Spain's ten largest islands, ranked. Seven of them are closer to Africa than to Spain!"
+ },
+ "outro": {
+  "say": "Canaries or Balee-arics: which would you pick? Comment below!",
+  "cap": "Canaries or Balearics: which would you pick? Comment below!"
+ },
+ "outroLines": [
+  "CANARIES OR BALEARICS?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "El Hierro",
+   "sub": "CANARY ISLANDS",
+   "value": 269,
+   "lat": 27.744,
+   "lon": -18.038,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Once the edge of the known world",
+   "say": "Number ten: El Yairo, once the edge of the known world. 269 square kilometers.",
+   "cap": "Number ten: El Hierro, once the edge of the known world. 269 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "La Gomera",
+   "sub": "CANARY ISLANDS",
+   "value": 370,
+   "lat": 28.119,
+   "lon": -17.226,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Islanders whistle across its ravines",
+   "say": "Nine: La Gomaira, where islanders whistle across the ravines. 370.",
+   "cap": "Nine: La Gomera, where islanders whistle across the ravines. 370."
+  },
+  {
+   "rank": 8,
+   "name": "Ibiza",
+   "sub": "BALEARIC ISLANDS",
+   "value": 572,
+   "lat": 38.974,
+   "lon": 1.42,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Its old town is a World Heritage Site",
+   "say": "Eight: Ibeetha, party capital with a World Heritage old town. 572.",
+   "cap": "Eight: Ibiza, party capital with a World Heritage old town. 572."
+  },
+  {
+   "rank": 7,
+   "name": "Menorca",
+   "sub": "BALEARIC ISLANDS",
+   "value": 696,
+   "lat": 39.949,
+   "lon": 4.053,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A biosphere reserve since 1993",
+   "say": "Seven: Menorca, a biosphere reserve since 1993. 696.",
+   "cap": "Seven: Menorca, a biosphere reserve since 1993. 696."
+  },
+  {
+   "rank": 6,
+   "name": "La Palma",
+   "sub": "CANARY ISLANDS",
+   "value": 708,
+   "lat": 28.655,
+   "lon": -17.857,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "One of Earth's largest telescopes",
+   "say": "Six: La Palma, home to one of the largest telescopes on Earth. 708.",
+   "cap": "Six: La Palma, home to one of the largest telescopes on Earth. 708."
+  },
+  {
+   "rank": 5,
+   "name": "Lanzarote",
+   "sub": "CANARY ISLANDS",
+   "value": 846,
+   "lat": 29.039,
+   "lon": -13.637,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Timanfaya's Fire Mountains",
+   "say": "Five: Lanza-rotay, island of the Fire Mountains. 846.",
+   "cap": "Five: Lanzarote, island of the Fire Mountains. 846."
+  },
+  {
+   "rank": 4,
+   "name": "Gran Canaria",
+   "sub": "CANARY ISLANDS",
+   "value": 1560,
+   "lat": 27.958,
+   "lon": -15.606,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A continent in miniature",
+   "say": "Four: Gran Canahria, called a continent in miniature. 1560.",
+   "cap": "Four: Gran Canaria, called a continent in miniature. 1,560."
+  },
+  {
+   "rank": 3,
+   "name": "Fuerteventura",
+   "sub": "CANARY ISLANDS",
+   "value": 1660,
+   "lat": 28.401,
+   "lon": -14.005,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The oldest of the Canaries",
+   "say": "Three: Fuerta-ventura, the oldest of the Canary Islands. 1660.",
+   "cap": "Three: Fuerteventura, the oldest of the Canary Islands. 1,660."
+  },
+  {
+   "rank": 2,
+   "name": "Tenerife",
+   "sub": "CANARY ISLANDS",
+   "value": 2034,
+   "lat": 28.293,
+   "lon": -16.621,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Teide, 3,715 m: Spain's highest peak",
+   "say": "Two: Tenerife, crowned by Mount Tayday, the highest peak in Spain. 2034.",
+   "cap": "Two: Tenerife, crowned by Mount Teide, the highest peak in Spain. 2,034."
+  },
+  {
+   "rank": 1,
+   "name": "Mallorca",
+   "sub": "BALEARIC ISLANDS",
+   "value": 3640,
+   "lat": 39.613,
+   "lon": 2.88,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Bigger than Luxembourg",
+   "say": "And number one: My-orka, bigger than all of Luxembourg. 3640 square kilometers!",
+   "cap": "And number one: Mallorca, bigger than all of Luxembourg. 3,640 square kilometers!"
+  }
+ ]
+}
