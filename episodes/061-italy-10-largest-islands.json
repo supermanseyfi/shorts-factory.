@@ -1,0 +1,180 @@
+{
+ "id": "061-italy-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   12,
+   39.5
+  ],
+  "highlight": [
+   "380"
+  ],
+  "scale": 6,
+  "detail": "data/coast-380.json",
+  "frame": [
+   7.6,
+   35.6,
+   16.4,
+   43.6
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "ITALY'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "ITALY'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Italy's ten largest islands, ranked. Number two is 100 times bigger than number three!",
+  "cap": "Italy's ten largest islands, ranked. Number two is 100 times bigger than number three!"
+ },
+ "outro": {
+  "say": "Which Italian island would you visit first? Comment below!",
+  "cap": "Which Italian island would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Salina",
+   "sub": "AEOLIAN ISLANDS · SICILY",
+   "value": 26,
+   "lat": 38.559,
+   "lon": 14.836,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Twin volcanoes, capers and sweet wine",
+   "say": "Number ten: Sa-leena, twin volcanoes famous for capers and sweet wine. 26 square kilometers.",
+   "cap": "Number ten: Salina, twin volcanoes famous for capers and sweet wine. 26 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Lipari",
+   "sub": "AEOLIAN ISLANDS · SICILY",
+   "value": 37,
+   "lat": 38.481,
+   "lon": 14.94,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The largest Aeolian island",
+   "say": "Nine: Leepari, the largest of the volcanic Aeolian Islands. 37.",
+   "cap": "Nine: Lipari, the largest of the volcanic Aeolian Islands. 37."
+  },
+  {
+   "rank": 8,
+   "name": "Ischia",
+   "sub": "BAY OF NAPLES · CAMPANIA",
+   "value": 46,
+   "lat": 40.727,
+   "lon": 13.91,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A volcanic island of hot springs",
+   "say": "Eight: Iskia, a volcanic island of hot springs near Naples. 46.",
+   "cap": "Eight: Ischia, a volcanic island of hot springs near Naples. 46."
+  },
+  {
+   "rank": 7,
+   "name": "San Pietro",
+   "sub": "SULCIS ARCHIPELAGO · SARDINIA",
+   "value": 51,
+   "lat": 39.141,
+   "lon": 8.275,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Islanders speak a Genoese dialect",
+   "say": "Seven: San Pee-etro, where islanders still speak an old Jenno-eeze dialect. 51.",
+   "cap": "Seven: San Pietro, where islanders still speak an old Genoese dialect. 51."
+  },
+  {
+   "rank": 6,
+   "name": "Asinara",
+   "sub": "NATIONAL PARK · SARDINIA",
+   "value": 52,
+   "lat": 41.052,
+   "lon": 8.256,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A former prison island with white donkeys",
+   "say": "Six: Ahzee-nahra, a former prison island, now home to white donkeys. 52.",
+   "cap": "Six: Asinara, a former prison island, now home to white donkeys. 52."
+  },
+  {
+   "rank": 5,
+   "name": "Pantelleria",
+   "sub": "STRAIT OF SICILY",
+   "value": 83,
+   "lat": 36.787,
+   "lon": 12.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Closer to Tunisia than to Sicily",
+   "say": "Five: Pantelleh-reea, closer to Africa than to Sicily. 83.",
+   "cap": "Five: Pantelleria, closer to Africa than to Sicily. 83."
+  },
+  {
+   "rank": 4,
+   "name": "Sant'Antioco",
+   "sub": "SULCIS ARCHIPELAGO · SARDINIA",
+   "value": 109,
+   "lat": 39.03,
+   "lon": 8.42,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Joined to Sardinia by a causeway",
+   "say": "Four: Santan-teeoko, joined to Sardinia by a causeway. 109.",
+   "cap": "Four: Sant'Antioco, joined to Sardinia by a causeway. 109."
+  },
+  {
+   "rank": 3,
+   "name": "Elba",
+   "sub": "TUSCAN ARCHIPELAGO",
+   "value": 223,
+   "lat": 42.79,
+   "lon": 10.34,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Napoleon's island of exile, 1814",
+   "say": "Three: Elba, where Napoleon was sent into exile. 223.",
+   "cap": "Three: Elba, where Napoleon was sent into exile. 223."
+  },
+  {
+   "rank": 2,
+   "name": "Sardinia",
+   "sub": "ITALY'S SECOND ISLAND",
+   "value": 24100,
+   "lat": 40.062,
+   "lon": 9.098,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Over 100 times the size of Elba",
+   "say": "Two: Sardinia, and a giant leap, to 24100!",
+   "cap": "Two: Sardinia, and a giant leap, to 24,100!"
+  },
+  {
+   "rank": 1,
+   "name": "Sicily",
+   "sub": "LARGEST IN THE MEDITERRANEAN",
+   "value": 25662,
+   "lat": 37.473,
+   "lon": 14.139,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Mount Etna, Europe's tallest active volcano",
+   "say": "And number one: Sicily, the largest island in the Mediterranean, crowned by Mount Etna. 25662 square kilometers!",
+   "cap": "And number one: Sicily, the largest island in the Mediterranean, crowned by Mount Etna. 25,662 square kilometers!"
+  }
+ ]
+}

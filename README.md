@@ -40,6 +40,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   (episode 050: `data/coast-300.json` for Greece, from the geoBoundaries GRC file (EuroGeographics, CC BY 4.0), plus Türkiye's, at `map.scale` 4).
   Optional `map.flatIslands` (degrees, e.g. 1) keeps highlighted polygons smaller than that low, so a highlighted country's minor islands do not
   stand as raised blocks behind an `island` item's card (episode 060: Spain highlighted, with `data/coast-724.json` from the geoBoundaries ESP file, source IGN Spain, CC BY 4.0).
+  Episode 061 uses `data/coast-380.json` (geoBoundaries ITA file, source ISTAT, CC BY 3.0), where Sant'Antioco, which ISTAT draws as part of Sardinia because of its causeway, was cut off as its own polygon.
   `map.outro: "overview"` ends on the top-down hook view instead of the low fly-out: use it when the items span a
   wide map (see episode 004, USA cities at `map.scale` 0.5).
 - `items` (exactly the ranking, worst -> best): `rank, name, sub, value, lat, lon, style, fact, say, cap`.
