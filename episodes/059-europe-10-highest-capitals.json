@@ -1,0 +1,175 @@
+{
+ "id": "059-europe-10-highest-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   9,
+   44.5
+  ],
+  "highlight": [
+   "020",
+   "674",
+   "724",
+   "Kosovo",
+   "100",
+   "070",
+   "756",
+   "438",
+   "705",
+   "442"
+  ],
+  "scale": 1,
+  "frame": [
+   -12,
+   35,
+   29,
+   53
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "EUROPE'S",
+  "10 HIGHEST",
+  "CAPITALS"
+ ],
+ "series": "EUROPE'S 10 HIGHEST CAPITALS",
+ "unit": "m",
+ "barMin": 0,
+ "hook": {
+  "say": "Europe's ten highest capital cities, ranked. Number one sits more than a kilometer above the sea!"
+ },
+ "outro": {
+  "say": "Which one would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT FIRST?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Luxembourg",
+   "sub": "LUXEMBOURG",
+   "value": 273,
+   "lat": 49.6117,
+   "lon": 6.13,
+   "style": "city",
+   "fact": "Fortress above deep gorges",
+   "say": "Number ten: Luxembourg, a fortress above deep gorges. 273 meters.",
+   "cap": "Number ten: Luxembourg, a fortress above deep gorges. 273 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Ljubljana",
+   "sub": "SLOVENIA",
+   "value": 281,
+   "lat": 46.0514,
+   "lon": 14.506,
+   "style": "city",
+   "fact": "Between the Alps and the Karst",
+   "say": "Nine: Ljubljana, between the Alps and the Karst. 281 meters.",
+   "cap": "Nine: Ljubljana, between the Alps and the Karst. 281 meters."
+  },
+  {
+   "rank": 8,
+   "name": "Vaduz",
+   "sub": "LIECHTENSTEIN",
+   "value": 455,
+   "lat": 47.141,
+   "lon": 9.5215,
+   "style": "city",
+   "fact": "On the Rhine, below a castle",
+   "say": "Eight: Vah-doots, on the Rhine below its prince's castle. 455 meters.",
+   "cap": "Eight: Vaduz, on the Rhine below its prince's castle. 455 meters."
+  },
+  {
+   "rank": 7,
+   "name": "Bern",
+   "sub": "SWITZERLAND",
+   "value": 542,
+   "lat": 46.948,
+   "lon": 7.4474,
+   "style": "city",
+   "fact": "In a loop of the Aare",
+   "say": "Seven: Bern, wrapped in a loop of the Ah-reh river. 542 meters.",
+   "cap": "Seven: Bern, wrapped in a loop of the Aare river. 542 meters."
+  },
+  {
+   "rank": 6,
+   "name": "Sarajevo",
+   "sub": "BOSNIA AND HERZEGOVINA",
+   "value": 550,
+   "lat": 43.8563,
+   "lon": 18.4131,
+   "style": "city",
+   "fact": "1984 Winter Olympics host",
+   "say": "Six: Sarajevo, host of the 1984 Winter Olympics. 550 meters.",
+   "cap": "Six: Sarajevo, host of the 1984 Winter Olympics. 550 meters."
+  },
+  {
+   "rank": 5,
+   "name": "Sofia",
+   "sub": "BULGARIA",
+   "value": 560,
+   "lat": 42.6977,
+   "lon": 23.3219,
+   "style": "city",
+   "fact": "At the foot of Mount Vitosha",
+   "say": "Five: Sofia, at the foot of Mount Vee-tosha. 560 meters.",
+   "cap": "Five: Sofia, at the foot of Mount Vitosha. 560 meters."
+  },
+  {
+   "rank": 4,
+   "name": "Pristina",
+   "sub": "KOSOVO",
+   "value": 603,
+   "lat": 42.6629,
+   "lon": 21.1655,
+   "style": "city",
+   "fact": "Beside the Gollak hills",
+   "say": "Four: Prish-teena, Kosovo, beside the Gollak hills. 603 meters.",
+   "cap": "Four: Pristina, Kosovo, beside the Gollak hills. 603 meters."
+  },
+  {
+   "rank": 3,
+   "name": "Madrid",
+   "sub": "SPAIN",
+   "value": 667,
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "style": "city",
+   "fact": "Highest capital in the EU",
+   "say": "Three: Madrid, the highest capital in the European Union. 667 meters.",
+   "cap": "Three: Madrid, the highest capital in the European Union. 667 meters."
+  },
+  {
+   "rank": 2,
+   "name": "San Marino",
+   "sub": "SAN MARINO",
+   "value": 749,
+   "lat": 43.9346,
+   "lon": 12.4473,
+   "style": "city",
+   "fact": "Perched on Mount Titano",
+   "say": "Two: San Marino, perched on the cliffs of Mount Tee-tah-no. 749 meters.",
+   "cap": "Two: San Marino, perched on the cliffs of Mount Titano. 749 meters."
+  },
+  {
+   "rank": 1,
+   "name": "Andorra la Vella",
+   "sub": "ANDORRA",
+   "value": 1023,
+   "lat": 42.5063,
+   "lon": 1.5218,
+   "style": "city",
+   "fact": "Deep in the Pyrenees",
+   "say": "And number one: Andorra lah Vay-yah! 1023 meters, deep in the Pyrenees.",
+   "cap": "And number one: Andorra la Vella! 1,023 meters, deep in the Pyrenees."
+  }
+ ]
+}

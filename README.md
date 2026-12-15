@@ -27,6 +27,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 ## Episode spec (see episodes/001-turkey-10-highest-mountains.json)
 
 - `map.center` [lon, lat], `map.highlight` [ISO numeric country ids as strings, e.g. "792" Türkiye, "840" USA],
+  (a country that Natural Earth stores without an ISO id is listed by its name, e.g. "Kosovo", see episode 059),
   optional `map.scale` (world units per degree; 1 for one country, ~0.12 for whole-world topics), optional `map.lakes`.
   `map.highlight: "all"` raises and lights every country without border lines: a plain physical map for topics that cross many
   countries (rivers); set `map.frame` with it.

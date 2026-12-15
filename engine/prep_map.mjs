@@ -13,7 +13,7 @@ for (const f of fc.features) {
     if (p.length > 1 && ring.every(([, y]) => y < -89)) ring = [...p[1].slice(0, -1), [180, -89.9], [-180, -89.9]];   // Antarctica: the coast is stored as the second ring
     if (ring.some(([x], i) => i && Math.abs(x - ring[i - 1][0]) > 180)) { let off = 0, px = ring[0][0]; ring = ring.map(([x, y]) => { const d = x - px; px = x; if (d > 180) off -= 360; else if (d < -180) off += 360; return [x + off, y]; }); }   // a ring that crosses the antimeridian (Russia's Chukotka) is unwrapped, so no line runs back across the whole map
     if (!ring.some(([x, y]) => x > box[0] && x < box[2] && y > box[1] && y < box[3])) continue;
-    out.push({ id: f.id, name: f.properties.name, ring: ring.map(([x, y]) => [+x.toFixed(3), +y.toFixed(3)]) });
+    out.push({ id: f.id ?? f.properties.name, name: f.properties.name, ring: ring.map(([x, y]) => [+x.toFixed(3), +y.toFixed(3)]) });
   }
 }
 if (ep.map.detail) {   // detailed coastline for one or more countries (tools/coast_detail.py): replaces their Natural Earth polygons, so small islands missing from the 50m data exist and can be `island` markers
