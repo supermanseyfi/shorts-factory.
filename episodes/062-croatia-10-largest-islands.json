@@ -1,0 +1,182 @@
+{
+ "id": "062-croatia-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   16.0,
+   44.0
+  ],
+  "highlight": [
+   "191"
+  ],
+  "scale": 6,
+  "detail": "data/coast-191.json",
+  "frame": [
+   13.9,
+   42.4,
+   18.1,
+   45.4
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "CROATIA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "CROATIA'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Croatia's ten largest islands, ranked. The top two are almost the same size!",
+  "cap": "Croatia's ten largest islands, ranked. The top two are almost the same size!"
+ },
+ "outro": {
+  "say": "Which Croatian island would you visit first? Comment below!",
+  "cap": "Which Croatian island would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Rab",
+   "sub": "KVARNER GULF",
+   "value": 86.1,
+   "lat": 44.776,
+   "lon": 14.735,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Four bell towers and sandy beaches",
+   "say": "Number ten: Rahb, known for its four bell towers. 86 square kilometers.",
+   "cap": "Number ten: Rab, known for its four bell towers. 86 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Vis",
+   "sub": "CENTRAL DALMATIA",
+   "value": 89.7,
+   "lat": 43.043,
+   "lon": 16.166,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Closed to foreign visitors until 1989",
+   "say": "Nine: Veess, closed to foreign visitors until 1989. 90.",
+   "cap": "Nine: Vis, closed to foreign visitors until 1989. 90."
+  },
+  {
+   "rank": 8,
+   "name": "Mljet",
+   "sub": "SOUTHERN DALMATIA",
+   "value": 98.0,
+   "lat": 42.746,
+   "lon": 17.546,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A national park with saltwater lakes",
+   "say": "Eight: Mill-yet, a national park with saltwater lakes. 98.",
+   "cap": "Eight: Mljet, a national park with saltwater lakes. 98."
+  },
+  {
+   "rank": 7,
+   "name": "Dugi Otok",
+   "sub": "ZADAR ARCHIPELAGO",
+   "value": 113.3,
+   "lat": 44.021,
+   "lon": 15.032,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Its name means Long Island",
+   "say": "Seven: Doogy Oh-tock, which simply means Long Island. 113.",
+   "cap": "Seven: Dugi Otok, which simply means Long Island. 113."
+  },
+  {
+   "rank": 6,
+   "name": "Korčula",
+   "sub": "SOUTHERN DALMATIA",
+   "value": 271.5,
+   "lat": 42.944,
+   "lon": 16.913,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Claims to be Marco Polo's birthplace",
+   "say": "Six: Korchoola, which claims to be the birthplace of Marco Polo. 271.",
+   "cap": "Six: Korčula, which claims to be the birthplace of Marco Polo. 271."
+  },
+  {
+   "rank": 5,
+   "name": "Pag",
+   "sub": "NORTHERN DALMATIA",
+   "value": 284.2,
+   "lat": 44.496,
+   "lon": 14.946,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Moonlike rock, sheep cheese and lace",
+   "say": "Five: Pahg, a moonlike island famous for sheep cheese. 284.",
+   "cap": "Five: Pag, a moonlike island famous for sheep cheese. 284."
+  },
+  {
+   "rank": 4,
+   "name": "Hvar",
+   "sub": "CENTRAL DALMATIA",
+   "value": 297.4,
+   "lat": 43.174,
+   "lon": 16.556,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The longest island in the Adriatic",
+   "say": "Four: Huh-var, the longest island in the Adriatic. 297.",
+   "cap": "Four: Hvar, the longest island in the Adriatic. 297."
+  },
+  {
+   "rank": 3,
+   "name": "Brač",
+   "sub": "CENTRAL DALMATIA",
+   "value": 395.4,
+   "lat": 43.324,
+   "lon": 16.655,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The highest Adriatic island, 780 m",
+   "say": "Three: Brahch, the highest island in the Adriatic, famous for white stone. 395.",
+   "cap": "Three: Brač, the highest island in the Adriatic, famous for white stone. 395."
+  },
+  {
+   "rank": 2,
+   "name": "Krk",
+   "sub": "KVARNER GULF",
+   "value": 405.2,
+   "lat": 45.09,
+   "lon": 14.55,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Long listed as Croatia's largest",
+   "say": "Two: Kirk, joined to the mainland by a bridge and long listed as the largest. 405.",
+   "cap": "Two: Krk, joined to the mainland by a bridge and long listed as the largest. 405."
+  },
+  {
+   "rank": 1,
+   "name": "Cres",
+   "sub": "KVARNER GULF",
+   "value": 405.7,
+   "lat": 44.889,
+   "lon": 14.383,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Ahead of Krk by half a square kilometer",
+   "say": "And number one: Tress, home to griffon vultures, and ahead by just half a square kilometer. 406 square kilometers!",
+   "cap": "And number one: Cres, home to griffon vultures, and ahead by just half a square kilometer. 406 square kilometers!",
+   "fit": 0.68
+  }
+ ],
+ "decimals": 1
+}
