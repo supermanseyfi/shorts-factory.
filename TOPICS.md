@@ -81,7 +81,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 highest lakes in the world you can sail on (navigable lakes by elevation; style: lake) — passed over on 2026-12-16: "navigable" has no agreed definition and no source publishes a ranked list beyond Titicaca; needs a clear definition before using
 - [ ] The 10 largest lakes in Türkiye's neighbours and the Caucasus (style: lake) — passed over on 2026-12-16: no published list for this made-up region, Lake Urmia has all but dried up (see episode 058) and several of the rest are reservoirs; pick a single country or the Caucasus alone before using
 - [x] The 10 largest islands in the Philippines — 057-philippines-10-largest-islands (areas and order as in Wikipedia's list of islands of the Philippines, which itself warns that sources differ: PhilAtlas's areas measured from OpenStreetMap put Negros 13,058 km² ahead of Samar 12,803 and Panay 11,810 ahead of Palawan 11,690, and give Luzon 109,846 and Mindanao 95,468; the same ten islands either way; Masbate, 3,268 km², is #11; `map.scale` 0.5: at 3 the camera was so far from Luzon and Mindanao that they washed out)
-- [ ] The 10 largest islands in Indonesia (style: island) — in progress 2026-12-16 13:35 UTC
+- [x] The 10 largest islands in Indonesia — 063-indonesia-10-largest-islands (whole-island areas, also for the three shared islands New Guinea, Borneo and Timor; areas and order as in Wikipedia's list of Indonesian islands by area, same ten in the same order on WorldAtlas: New Guinea 785,753 km² though episode 016 used 821,400; Sumatra 473,481 though 016 used 443,066; Java 138,794, which includes Madura, the island alone is about 128,300; Timor 28,418 though 30,777 is also quoted; Halmahera 18,040 (17,780 elsewhere); Seram 17,454 (17,100); Sumbawa 14,386 though 15,448 is also quoted; Flores 14,154 though 13,540 is also quoted, which would still be #10; the voice rounds the five largest to the nearest thousand, the cards show the full figures; Yos Sudarso, 11,742 km², is #11 and Bali, 5,416, is #15; `island` markers on the 50m map data, shared islands joined with `also`)
 - [ ] The 10 longest rivers in South America (style: river)
 - [ ] The 10 largest islands in Canada (style: island)
 - [ ] The 10 largest islands in the British Isles (style: island)
@@ -98,3 +98,5 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 largest lakes in Italy (style: lake)
 - [ ] The 10 largest islands in Denmark (style: island)
 - [ ] The 10 largest islands in Scotland (style: island)
+- [ ] The 10 tallest lighthouses in the world (style: lighthouse)
+- [ ] The 10 biggest stadiums in the USA by capacity (style: stadium)

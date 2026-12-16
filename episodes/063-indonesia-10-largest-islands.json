@@ -1,0 +1,206 @@
+{
+ "id": "063-indonesia-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   118,
+   -2
+  ],
+  "highlight": [],
+  "scale": 0.5,
+  "frame": [
+   94,
+   -12,
+   152,
+   8
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "INDONESIA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "INDONESIA'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Indonesia has over 17000 islands. The ten largest, ranked. Three are not fully Indonesian!",
+  "cap": "Indonesia has over 17,000 islands. The ten largest, ranked. Three are not fully Indonesian!"
+ },
+ "outro": {
+  "say": "Surprised Bali did not make it? Comment below!"
+ },
+ "outroLines": [
+  "BALI DIDN'T MAKE IT!",
+  "SURPRISED? COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Flores",
+   "sub": "EAST NUSA TENGGARA",
+   "value": 14154,
+   "lat": -8.6,
+   "lon": 121.1,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the 'hobbit' humans",
+   "say": "Number ten: Flor-ess, where tiny hobbit fossils were found. 14154 square kilometers.",
+   "cap": "Number ten: Flores, where tiny hobbit fossils were found. 14,154 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Sumbawa",
+   "sub": "WEST NUSA TENGGARA",
+   "value": 14386,
+   "lat": -8.75,
+   "lon": 117.6,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Tambora: the biggest eruption on record",
+   "say": "Nine: Soom-bah-wah, site of history's biggest eruption. 14386.",
+   "cap": "Nine: Sumbawa, site of history's biggest eruption. 14,386."
+  },
+  {
+   "rank": 8,
+   "name": "Seram",
+   "sub": "MALUKU",
+   "value": 17454,
+   "lat": -3.1,
+   "lon": 129.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The 'mother island' of Maluku",
+   "say": "Eight: Seh-rahm, mother island of the Spice Islands. 17454.",
+   "cap": "Eight: Seram, mother island of the Spice Islands. 17,454."
+  },
+  {
+   "rank": 7,
+   "name": "Halmahera",
+   "sub": "NORTH MALUKU",
+   "value": 18040,
+   "lat": 1.2,
+   "lon": 127.75,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Largest of the Spice Islands",
+   "say": "Seven: Hal-ma-herra, largest of the Spice Islands. 18040.",
+   "cap": "Seven: Halmahera, largest of the Spice Islands. 18,040."
+  },
+  {
+   "rank": 6,
+   "name": "Timor",
+   "sub": "INDONESIA · TIMOR-LESTE",
+   "value": 28418,
+   "lat": -9.6,
+   "lon": 124.4,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Split between 2 countries",
+   "say": "Six: Tee-mor, split between two countries. 28418.",
+   "cap": "Six: Timor, split between two countries. 28,418.",
+   "also": [
+    [
+     125.9,
+     -8.8
+    ],
+    [
+     124.35,
+     -9.35
+    ]
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "Java",
+   "sub": "HOME OF JAKARTA",
+   "value": 138794,
+   "lat": -7.3,
+   "lon": 110.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Most populated island on Earth",
+   "say": "Five: Java, home to 150 million people. 139,000.",
+   "cap": "Five: Java, home to 150 million people. 139,000."
+  },
+  {
+   "rank": 4,
+   "name": "Sulawesi",
+   "sub": "FORMERLY CELEBES",
+   "value": 180681,
+   "lat": -2.0,
+   "lon": 120.3,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Four long peninsulas",
+   "say": "Four: Sulawesi, shaped like a giant letter K. 181,000.",
+   "cap": "Four: Sulawesi, shaped like a giant letter K. 181,000.",
+   "fit": 0.66
+  },
+  {
+   "rank": 3,
+   "name": "Sumatra",
+   "sub": "WESTERN INDONESIA",
+   "value": 473481,
+   "lat": 0.0,
+   "lon": 101.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Largest island fully in Indonesia",
+   "say": "Three: Sumatra, the largest that is entirely Indonesian. 473,000.",
+   "cap": "Three: Sumatra, the largest that is entirely Indonesian. 473,000."
+  },
+  {
+   "rank": 2,
+   "name": "Borneo",
+   "sub": "INDONESIA · MALAYSIA · BRUNEI",
+   "value": 748168,
+   "lat": 0.5,
+   "lon": 114.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Shared by 3 countries",
+   "say": "Two: Borneo, shared by three countries. 748,000.",
+   "cap": "Two: Borneo, shared by three countries. 748,000.",
+   "also": [
+    [
+     113.5,
+     3.0
+    ],
+    [
+     114.6,
+     4.5
+    ],
+    [
+     115.1,
+     4.6
+    ]
+   ]
+  },
+  {
+   "rank": 1,
+   "name": "New Guinea",
+   "sub": "INDONESIA · PAPUA NEW GUINEA",
+   "value": 785753,
+   "lat": -4.0,
+   "lon": 138.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "2nd largest island on Earth",
+   "say": "And number one: New Guinea! 786,000 square kilometers. Indonesia owns the western half.",
+   "cap": "And number one: New Guinea! 786,000 square kilometers. Indonesia owns the western half.",
+   "also": [
+    [
+     144.0,
+     -6.0
+    ]
+   ]
+  }
+ ]
+}
