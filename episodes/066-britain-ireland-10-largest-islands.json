@@ -1,0 +1,178 @@
+{
+ "id": "066-britain-ireland-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -4.5,
+   55.5
+  ],
+  "highlight": [],
+  "scale": 1,
+  "detail": "data/coast-britain-ireland.json",
+  "frame": [
+   -13,
+   48.5,
+   4.5,
+   62.2
+  ],
+  "outro": "overview",
+  "adaptFog": true
+ },
+ "title": [
+  "BRITAIN & IRELAND",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "BRITAIN & IRELAND: 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Britain and Ireland's ten largest islands, ranked. The Isle of Wight does not even make the list!",
+  "cap": "Britain and Ireland's ten largest islands, ranked. The Isle of Wight does not even make the list!"
+ },
+ "outro": {
+  "say": "Which one would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Orkney Mainland",
+   "sub": "ORKNEY · SCOTLAND",
+   "value": 523,
+   "lat": 59.013,
+   "lon": -3.229,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Skara Brae: older than the pyramids",
+   "say": "Number ten: Orkney Mainland, with a village older than the pyramids. 523 square kilometers.",
+   "cap": "Number ten: Orkney Mainland, with a village older than the pyramids. 523 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Isle of Man",
+   "sub": "IRISH SEA · CROWN DEPENDENCY",
+   "value": 572,
+   "lat": 54.236,
+   "lon": -4.515,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the TT motorcycle races",
+   "say": "Nine: the Isle of Man, home of the TT motorcycle races. 572.",
+   "cap": "Nine: the Isle of Man, home of the TT motorcycle races. 572."
+  },
+  {
+   "rank": 8,
+   "name": "Islay",
+   "sub": "INNER HEBRIDES · SCOTLAND",
+   "value": 620,
+   "lat": 55.752,
+   "lon": -6.174,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Scotland's whisky island",
+   "say": "Eight: Islay, Scotland's whisky island. 620.",
+   "cap": "Eight: Islay, Scotland's whisky island. 620."
+  },
+  {
+   "rank": 7,
+   "name": "Anglesey",
+   "sub": "WALES · WITH HOLY ISLAND",
+   "value": 714,
+   "lat": 53.281,
+   "lon": -4.363,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A village with a 58-letter name",
+   "say": "Seven: Anglesey, home to a village with a 58 letter name. 714.",
+   "cap": "Seven: Anglesey, home to a village with a 58 letter name. 714."
+  },
+  {
+   "rank": 6,
+   "name": "Mull",
+   "sub": "INNER HEBRIDES · SCOTLAND",
+   "value": 875,
+   "lat": 56.462,
+   "lon": -5.863,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Scotland's sea eagle island",
+   "say": "Six: Mull, famous for its sea eagles. 875.",
+   "cap": "Six: Mull, famous for its sea eagles. 875."
+  },
+  {
+   "rank": 5,
+   "name": "Shetland Mainland",
+   "sub": "SHETLAND · SCOTLAND",
+   "value": 969,
+   "lat": 60.242,
+   "lon": -1.533,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Closer to Norway than to London",
+   "say": "Five: Shetland Mainland, closer to Norway than to London. 969.",
+   "cap": "Five: Shetland Mainland, closer to Norway than to London. 969."
+  },
+  {
+   "rank": 4,
+   "name": "Skye",
+   "sub": "INNER HEBRIDES · SCOTLAND",
+   "value": 1656,
+   "lat": 57.365,
+   "lon": -6.298,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Joined to the mainland by a bridge",
+   "say": "Four: Skye, joined to the mainland by a bridge. 1,656.",
+   "cap": "Four: Skye, joined to the mainland by a bridge. 1,656."
+  },
+  {
+   "rank": 3,
+   "name": "Lewis and Harris",
+   "sub": "OUTER HEBRIDES · SCOTLAND",
+   "value": 2179,
+   "lat": 58.133,
+   "lon": -6.759,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "One island, two names",
+   "say": "Three: Lewis and Harris, one island with two names. 2,179.",
+   "cap": "Three: Lewis and Harris, one island with two names. 2,179."
+  },
+  {
+   "rank": 2,
+   "name": "Ireland",
+   "sub": "IRELAND · NORTHERN IRELAND",
+   "value": 84421,
+   "lat": 53.415,
+   "lon": -7.967,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "3rd largest island in Europe",
+   "say": "Two: Ireland, the third largest island in Europe. 84,000.",
+   "cap": "Two: Ireland, the third largest island in Europe. 84,000."
+  },
+  {
+   "rank": 1,
+   "name": "Great Britain",
+   "sub": "ENGLAND · SCOTLAND · WALES",
+   "value": 209331,
+   "lat": 54.312,
+   "lon": -1.916,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "9th largest island on Earth",
+   "say": "And number one: Great Britain! 209,000 square kilometers, the ninth largest island on Earth.",
+   "cap": "And number one: Great Britain! 209,000 square kilometers, the ninth largest island on Earth.",
+   "fit": 0.65
+  }
+ ]
+}
