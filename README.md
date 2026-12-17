@@ -46,6 +46,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   and IMN (Sentinel-2 land cover, CC BY 4.0) files: the island of Ireland is merged into one outline (stored under "372"), so use it with an empty `map.highlight`, not to highlight the two countries.
   Optional `map.adaptFog: true` thins the haze while the camera stands far back: use it at `map.scale` ~1 when the largest `island` item is hundreds of times bigger than the smallest
   (episode 066: at scale 1 Great Britain washed out without it, at scale 0.4 the small islands became tiny, chunky blocks).
+  It also helps `river` episodes on a whole-continent map (episode 067, Africa at `map.scale` 0.2: the Nile and Congo need the camera far back).
   `map.outro: "overview"` ends on the top-down hook view instead of the low fly-out: use it when the items span a
   wide map (see episode 004, USA cities at `map.scale` 0.5).
 - `items` (exactly the ranking, worst -> best): `rank, name, sub, value, lat, lon, style, fact, say, cap`.
