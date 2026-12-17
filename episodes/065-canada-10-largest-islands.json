@@ -1,0 +1,179 @@
+{
+ "id": "065-canada-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -90,
+   66
+  ],
+  "highlight": [
+   "124"
+  ],
+  "scale": 0.18,
+  "frame": [
+   -142,
+   42,
+   -38,
+   92
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "CANADA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "CANADA'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Canada's ten largest islands, ranked. Vancouver Island does not even make the list!",
+  "cap": "Canada's ten largest islands, ranked. Vancouver Island does not even make the list!"
+ },
+ "outro": {
+  "say": "Which one would you dare to visit? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Prince of Wales Island",
+   "sub": "NUNAVUT · ARCTIC",
+   "value": 33339,
+   "lat": 72.6,
+   "lon": -99.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Bigger than Belgium, no residents",
+   "say": "Number ten: Prince of Wales Island, bigger than Belgium, yet nobody lives there. 33,000 square kilometers.",
+   "cap": "Number ten: Prince of Wales Island, bigger than Belgium, yet nobody lives there. 33,000 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Southampton Island",
+   "sub": "NUNAVUT · HUDSON BAY",
+   "value": 41214,
+   "lat": 64.5,
+   "lon": -84.3,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Guards the mouth of Hudson Bay",
+   "say": "Nine: Southampton Island, guarding the mouth of Hudson Bay. 41,000.",
+   "cap": "Nine: Southampton Island, guarding the mouth of Hudson Bay. 41,000."
+  },
+  {
+   "rank": 8,
+   "name": "Melville Island",
+   "sub": "N.W.T. · NUNAVUT",
+   "value": 42149,
+   "lat": 75.4,
+   "lon": -111.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Parry's ships wintered here in 1819",
+   "say": "Eight: Melville Island, where explorers wintered in 1819. 42,000.",
+   "cap": "Eight: Melville Island, where explorers wintered in 1819. 42,000."
+  },
+  {
+   "rank": 7,
+   "name": "Axel Heiberg Island",
+   "sub": "NUNAVUT · HIGH ARCTIC",
+   "value": 43178,
+   "lat": 79.7,
+   "lon": -91.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A 45-million-year-old fossil forest",
+   "say": "Seven: Axel High-berg, hiding a 45 million year old fossil forest. 43,000.",
+   "cap": "Seven: Axel Heiberg, hiding a 45 million year old fossil forest. 43,000."
+  },
+  {
+   "rank": 6,
+   "name": "Devon Island",
+   "sub": "NUNAVUT · HIGH ARCTIC",
+   "value": 55247,
+   "lat": 75.2,
+   "lon": -87.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Largest uninhabited island on Earth",
+   "say": "Six: Devon, the largest uninhabited island on Earth. 55,000.",
+   "cap": "Six: Devon, the largest uninhabited island on Earth. 55,000."
+  },
+  {
+   "rank": 5,
+   "name": "Banks Island",
+   "sub": "NORTHWEST TERRITORIES",
+   "value": 70028,
+   "lat": 73.0,
+   "lon": -121.5,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Land of the musk ox",
+   "say": "Five: Banks Island, home to thousands of musk oxen. 70,000.",
+   "cap": "Five: Banks Island, home to thousands of musk oxen. 70,000."
+  },
+  {
+   "rank": 4,
+   "name": "Newfoundland",
+   "sub": "NEWFOUNDLAND AND LABRADOR",
+   "value": 108860,
+   "lat": 48.8,
+   "lon": -56.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Vikings landed 1,000 years ago",
+   "say": "Four: Newfoundland, where Vikings landed 1000 years ago. 109,000.",
+   "cap": "Four: Newfoundland, where Vikings landed 1,000 years ago. 109,000."
+  },
+  {
+   "rank": 3,
+   "name": "Ellesmere Island",
+   "sub": "NUNAVUT · HIGH ARCTIC",
+   "value": 196236,
+   "lat": 80.0,
+   "lon": -78.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Earth's northernmost settlement: Alert",
+   "say": "Three: Elz-meer, with the northernmost settlement on Earth. 196,000.",
+   "cap": "Three: Ellesmere, with the northernmost settlement on Earth. 196,000.",
+   "fit": 1.2
+  },
+  {
+   "rank": 2,
+   "name": "Victoria Island",
+   "sub": "N.W.T. · NUNAVUT",
+   "value": 217291,
+   "lat": 71.0,
+   "lon": -110.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Bigger than Great Britain",
+   "say": "Two: Victoria Island, bigger than Great Britain. 217,000.",
+   "cap": "Two: Victoria Island, bigger than Great Britain. 217,000."
+  },
+  {
+   "rank": 1,
+   "name": "Baffin Island",
+   "sub": "NUNAVUT · ARCTIC",
+   "value": 507451,
+   "lat": 68.5,
+   "lon": -72.0,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Bigger than Spain",
+   "say": "And number one: Baffin Island! 507,000 square kilometers, bigger than Spain.",
+   "cap": "And number one: Baffin Island! 507,000 square kilometers, bigger than Spain.",
+   "fit": 1.1
+  }
+ ]
+}
