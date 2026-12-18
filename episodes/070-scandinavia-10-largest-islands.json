@@ -1,0 +1,182 @@
+{
+ "id": "070-scandinavia-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   14,
+   62
+  ],
+  "highlight": [
+   "208",
+   "578",
+   "752"
+  ],
+  "scale": 1,
+  "detail": [
+   "data/coast-208.json",
+   "data/coast-578.json",
+   "data/coast-752.json"
+  ],
+  "frame": [-3, 49.5, 37, 72],
+  "outro": "overview",
+  "adaptFog": true,
+  "flatIslands": 4
+ },
+ "title": [
+  "SCANDINAVIA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "SCANDINAVIA'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Scandinavia's ten largest islands, ranked. Number two only became an island in 1825!",
+  "cap": "Scandinavia's ten largest islands, ranked. Number two only became an island in 1825!"
+ },
+ "outro": {
+  "say": "Should Arctic Spitsbergen, five times bigger, count? Comment below!",
+  "cap": "Should Arctic Spitsbergen, five times bigger, count? Comment below!"
+ },
+ "outroLines": [
+  "SHOULD SVALBARD COUNT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Sørøya",
+   "sub": "FINNMARK · NORWAY",
+   "value": 811,
+   "lat": 70.671,
+   "lon": 22.863,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "70° north, deep in the Arctic",
+   "say": "Number ten: Sir-oya, in Arctic Norway. 811 square kilometers.",
+   "cap": "Number ten: Sørøya, in Arctic Norway. 811 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Langøya",
+   "sub": "VESTERÅLEN · NORWAY",
+   "value": 850,
+   "lat": 68.8,
+   "lon": 15.168,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Heart of the Vesterålen islands",
+   "say": "Nine: Lang-oya, in the Vester-awlen islands. 850.",
+   "cap": "Nine: Langøya, in the Vesterålen islands. 850."
+  },
+  {
+   "rank": 8,
+   "name": "Lolland",
+   "sub": "BALTIC SEA · DENMARK",
+   "value": 1243,
+   "lat": 54.798,
+   "lon": 11.427,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Highest point: just 25 m",
+   "say": "Eight: Lolland, highest point: just 25 meters. 1,243.",
+   "cap": "Eight: Lolland, highest point: just 25 meters. 1,243."
+  },
+  {
+   "rank": 7,
+   "name": "Öland",
+   "sub": "BALTIC SEA · SWEDEN",
+   "value": 1342,
+   "lat": 56.786,
+   "lon": 16.658,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "137 km long, reached by a 6 km bridge",
+   "say": "Seven: Urland, reached by a 6 kilometer bridge. 1,342.",
+   "cap": "Seven: Öland, reached by a 6 kilometer bridge. 1,342."
+  },
+  {
+   "rank": 6,
+   "name": "Senja",
+   "sub": "TROMS · NORWAY",
+   "value": 1586,
+   "lat": 69.304,
+   "lon": 17.459,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Called Norway in miniature",
+   "say": "Six: Senya, called Norway in miniature. 1,586.",
+   "cap": "Six: Senja, called Norway in miniature. 1,586."
+  },
+  {
+   "rank": 5,
+   "name": "Hinnøya",
+   "sub": "LOFOTEN–VESTERÅLEN · NORWAY",
+   "value": 2205,
+   "lat": 68.635,
+   "lon": 16.239,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Largest island off mainland Norway",
+   "say": "Five: Hin-oya, mainland Norway's largest island. 2,205.",
+   "cap": "Five: Hinnøya, mainland Norway's largest island. 2,205."
+  },
+  {
+   "rank": 4,
+   "name": "Funen",
+   "sub": "FYN · DENMARK",
+   "value": 2985,
+   "lat": 55.315,
+   "lon": 10.35,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Birthplace of Hans Christian Andersen",
+   "say": "Four: Few-nen, birthplace of Hans Christian Andersen. 2,985.",
+   "cap": "Four: Funen, birthplace of Hans Christian Andersen. 2,985."
+  },
+  {
+   "rank": 3,
+   "name": "Gotland",
+   "sub": "BALTIC SEA · SWEDEN",
+   "value": 2994,
+   "lat": 57.429,
+   "lon": 18.458,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Ahead of Funen by just 9 km²",
+   "say": "Three: Gotland, ahead by just 9 square kilometers. 2,994.",
+   "cap": "Three: Gotland, ahead by just 9 square kilometers. 2,994."
+  },
+  {
+   "rank": 2,
+   "name": "Vendsyssel-Thy",
+   "sub": "NORTH JUTLAND · DENMARK",
+   "value": 4685,
+   "lat": 57.159,
+   "lon": 9.946,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Mainland until a storm in 1825",
+   "say": "Two: Vensoosel-Too, mainland until a storm in 1825. 4,685.",
+   "cap": "Two: Vendsyssel-Thy, mainland until a storm in 1825. 4,685."
+  },
+  {
+   "rank": 1,
+   "name": "Zealand",
+   "sub": "SJÆLLAND · DENMARK",
+   "value": 7031,
+   "lat": 55.554,
+   "lon": 11.7,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to Copenhagen",
+   "say": "And number one: Zealand, home to Copenhagen! 7,031 square kilometers.",
+   "cap": "And number one: Zealand, home to Copenhagen! 7,031 square kilometers."
+  }
+ ]
+}

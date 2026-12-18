@@ -42,6 +42,8 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   stand as raised blocks behind an `island` item's card (episode 060: Spain highlighted, with `data/coast-724.json` from the geoBoundaries ESP file, source IGN Spain, CC BY 4.0).
   Episode 061 uses `data/coast-380.json` (geoBoundaries ITA file, source ISTAT, CC BY 3.0), where Sant'Antioco, which ISTAT draws as part of Sardinia because of its causeway, was cut off as its own polygon.
   Episode 062 uses `data/coast-191.json` (geoBoundaries HRV file, derived from OpenStreetMap, ODbL) for Croatia's islands.
+  Episode 070 uses `data/coast-208.json` (geoBoundaries DNK file, CC BY 4.0; Vendsyssel-Thy is its own polygon there, Natural Earth joins it to Jutland), `data/coast-578.json` (geoBoundaries NOR file, derived from OpenStreetMap, ODbL;
+  made with tolerances 0.006 / 0.0015 and a 4 km² minimum to keep the fjord coast small) and `data/coast-752.json` (geoBoundaries SWE file, Open Government Licence v3.0) for Scandinavia's islands, with `map.flatIslands` 4.
   Episode 066 uses `data/coast-britain-ireland.json`, made with `tools/coast_britain_ireland.py` from the geoBoundaries GBR (Eurostat, CC BY 4.0), IRL (OpenStreetMap, ODbL)
   and IMN (Sentinel-2 land cover, CC BY 4.0) files: the island of Ireland is merged into one outline (stored under "372"), so use it with an empty `map.highlight`, not to highlight the two countries.
   Optional `map.adaptFog: true` thins the haze while the camera stands far back: use it at `map.scale` ~1 when the largest `island` item is hundreds of times bigger than the smallest
