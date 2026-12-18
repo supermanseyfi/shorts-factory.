@@ -1,0 +1,180 @@
+{
+ "id": "073-portugal-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.2
+ },
+ "map": {
+  "center": [
+   -19,
+   37
+  ],
+  "highlight": [
+   "620"
+  ],
+  "scale": 4,
+  "detail": "data/coast-620.json",
+  "frame": [
+   -32.5,
+   31.5,
+   -6,
+   42.5
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "PORTUGAL'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "PORTUGAL'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Portugal's ten largest islands, ranked. Number one wins by just 4 square kilometers!",
+  "cap": "Portugal's ten largest islands, ranked. Number one wins by just 4 square kilometers!"
+ },
+ "outro": {
+  "say": "Azores or Madeera: which would you visit first? Comment below!",
+  "cap": "Azores or Madeira: which would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "AZORES OR MADEIRA?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Porto Santo",
+   "sub": "MADEIRA ARCHIPELAGO",
+   "value": 42,
+   "lat": 33.066,
+   "lon": -16.336,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A 9 km beach of golden sand",
+   "say": "Number ten: Porto Santo, with a golden beach 9 kilometers long. 42 square kilometers.",
+   "cap": "Number ten: Porto Santo, with a golden beach 9 kilometers long. 42 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Graciosa",
+   "sub": "AZORES · CENTRAL GROUP",
+   "value": 61,
+   "lat": 39.053,
+   "lon": -28.013,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A UNESCO biosphere reserve",
+   "say": "Nine: Grassy-ohza, a UNESCO biosphere reserve. 61.",
+   "cap": "Nine: Graciosa, a UNESCO biosphere reserve. 61."
+  },
+  {
+   "rank": 8,
+   "name": "Santa Maria",
+   "sub": "AZORES · EASTERN GROUP",
+   "value": 97,
+   "lat": 36.973,
+   "lon": -25.103,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The oldest island of the Azores",
+   "say": "Eight: Santa Maria, the oldest island of the Azores. 97.",
+   "cap": "Eight: Santa Maria, the oldest island of the Azores. 97."
+  },
+  {
+   "rank": 7,
+   "name": "Flores",
+   "sub": "AZORES · WESTERN GROUP",
+   "value": 141,
+   "lat": 39.448,
+   "lon": -31.197,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The far western edge of Europe",
+   "say": "Seven: Flores, the far western edge of Europe. 141.",
+   "cap": "Seven: Flores, the far western edge of Europe. 141."
+  },
+  {
+   "rank": 6,
+   "name": "Faial",
+   "sub": "AZORES · CENTRAL GROUP",
+   "value": 173,
+   "lat": 38.58,
+   "lon": -28.71,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Its volcano added new land in 1957",
+   "say": "Six: Fy-al, where a volcano added new land in 1957. 173.",
+   "cap": "Six: Faial, where a volcano added new land in 1957. 173."
+  },
+  {
+   "rank": 5,
+   "name": "São Jorge",
+   "sub": "AZORES · CENTRAL GROUP",
+   "value": 244,
+   "lat": 38.645,
+   "lon": -28.056,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "54 km long, barely 7 km wide",
+   "say": "Five: Sao Zhorzh, 54 kilometers long but barely 7 wide. 244.",
+   "cap": "Five: São Jorge, 54 kilometers long but barely 7 wide. 244."
+  },
+  {
+   "rank": 4,
+   "name": "Terceira",
+   "sub": "AZORES · CENTRAL GROUP",
+   "value": 400,
+   "lat": 38.721,
+   "lon": -27.218,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Angra: a World Heritage town",
+   "say": "Four: Tersayra, home to a World Heritage town. 400.",
+   "cap": "Four: Terceira, home to a World Heritage town. 400."
+  },
+  {
+   "rank": 3,
+   "name": "Pico",
+   "sub": "AZORES · CENTRAL GROUP",
+   "value": 445,
+   "lat": 38.472,
+   "lon": -28.364,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Portugal's highest peak: 2,351 m",
+   "say": "Three: Peeko, crowned by Portugal's highest mountain. 445.",
+   "cap": "Three: Pico, crowned by Portugal's highest mountain. 445."
+  },
+  {
+   "rank": 2,
+   "name": "Madeira",
+   "sub": "MADEIRA ARCHIPELAGO",
+   "value": 741,
+   "lat": 32.752,
+   "lon": -16.982,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Peaks up to 1,862 m",
+   "say": "Two: Madeera, the island of eternal spring. 741.",
+   "cap": "Two: Madeira, the island of eternal spring. 741."
+  },
+  {
+   "rank": 1,
+   "name": "São Miguel",
+   "sub": "AZORES · EASTERN GROUP",
+   "value": 745,
+   "lat": 37.809,
+   "lon": -25.473,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to over half of all Azoreans",
+   "say": "And number one: Sao Mee-gail, the Green Island of the Azores. 745 square kilometers!",
+   "cap": "And number one: São Miguel, the Green Island of the Azores. 745 square kilometers!"
+  }
+ ]
+}
