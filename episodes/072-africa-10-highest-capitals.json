@@ -1,0 +1,175 @@
+{
+ "id": "072-africa-10-highest-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   31,
+   -8
+  ],
+  "highlight": [
+   "710",
+   "450",
+   "716",
+   "108",
+   "646",
+   "426",
+   "516",
+   "404",
+   "232",
+   "231"
+  ],
+  "scale": 1,
+  "frame": [
+   9,
+   -36,
+   53,
+   19
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AFRICA'S",
+  "10 HIGHEST",
+  "CAPITALS"
+ ],
+ "series": "AFRICA'S 10 HIGHEST CAPITALS",
+ "unit": "m",
+ "barMin": 800,
+ "hook": {
+  "say": "Africa's ten highest capitals, ranked. Number ten wins by a single meter!"
+ },
+ "outro": {
+  "say": "Which would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT FIRST?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Pretoria",
+   "sub": "SOUTH AFRICA",
+   "value": 1271,
+   "lat": -25.7479,
+   "lon": 28.2293,
+   "style": "city",
+   "fact": "The Jacaranda City",
+   "say": "Number ten: Pretoria, South Africa's Jacaranda City. 1271 meters.",
+   "cap": "Number ten: Pretoria, South Africa's Jacaranda City. 1,271 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Antananarivo",
+   "sub": "MADAGASCAR",
+   "value": 1288,
+   "lat": -18.8792,
+   "lon": 47.5079,
+   "style": "city",
+   "fact": "\"City of the Thousand\"",
+   "say": "Nine: Antanana-reevo, Madagascar's City of the Thousand. 1288 meters.",
+   "cap": "Nine: Antananarivo, Madagascar's City of the Thousand. 1,288 meters."
+  },
+  {
+   "rank": 8,
+   "name": "Harare",
+   "sub": "ZIMBABWE",
+   "value": 1483,
+   "lat": -17.8292,
+   "lon": 31.0522,
+   "style": "city",
+   "fact": "The Sunshine City",
+   "say": "Eight: Harare, Zimbabwe's Sunshine City. 1483 meters.",
+   "cap": "Eight: Harare, Zimbabwe's Sunshine City. 1,483 meters."
+  },
+  {
+   "rank": 7,
+   "name": "Gitega",
+   "sub": "BURUNDI",
+   "value": 1504,
+   "lat": -3.4264,
+   "lon": 29.9306,
+   "style": "city",
+   "fact": "Capital since 2019",
+   "say": "Seven: Ghee-tayga, Burundi's capital since 2019. 1504 meters.",
+   "cap": "Seven: Gitega, Burundi's capital since 2019. 1,504 meters."
+  },
+  {
+   "rank": 6,
+   "name": "Kigali",
+   "sub": "RWANDA",
+   "value": 1567,
+   "lat": -1.9441,
+   "lon": 30.0619,
+   "style": "city",
+   "fact": "Land of a thousand hills",
+   "say": "Six: Kigali, Rwanda, land of a thousand hills. 1567 meters.",
+   "cap": "Six: Kigali, Rwanda, land of a thousand hills. 1,567 meters."
+  },
+  {
+   "rank": 5,
+   "name": "Maseru",
+   "sub": "LESOTHO",
+   "value": 1673,
+   "lat": -29.3151,
+   "lon": 27.4869,
+   "style": "city",
+   "fact": "Whole country lies above 1,000 m",
+   "say": "Five: Ma-sairoo. All of Lesotho lies above 1000 meters. 1673 meters.",
+   "cap": "Five: Maseru. All of Lesotho lies above 1,000 meters. 1,673 meters."
+  },
+  {
+   "rank": 4,
+   "name": "Windhoek",
+   "sub": "NAMIBIA",
+   "value": 1721,
+   "lat": -22.5609,
+   "lon": 17.0658,
+   "style": "city",
+   "fact": "Between two deserts",
+   "say": "Four: Vindhook, Namibia, between two deserts. 1721 meters.",
+   "cap": "Four: Windhoek, Namibia, between two deserts. 1,721 meters."
+  },
+  {
+   "rank": 3,
+   "name": "Nairobi",
+   "sub": "KENYA",
+   "value": 1795,
+   "lat": -1.2921,
+   "lon": 36.8219,
+   "style": "city",
+   "fact": "A national park inside the city",
+   "say": "Three: Nairobi, with a national park inside. 1795 meters.",
+   "cap": "Three: Nairobi, with a national park inside. 1,795 meters."
+  },
+  {
+   "rank": 2,
+   "name": "Asmara",
+   "sub": "ERITREA",
+   "value": 2325,
+   "lat": 15.3229,
+   "lon": 38.9251,
+   "style": "city",
+   "fact": "UNESCO World Heritage city",
+   "say": "Two: Asmara, a UNESCO World Heritage city. 2325 meters.",
+   "cap": "Two: Asmara, a UNESCO World Heritage city. 2,325 meters."
+  },
+  {
+   "rank": 1,
+   "name": "Addis Ababa",
+   "sub": "ETHIOPIA",
+   "value": 2355,
+   "lat": 9.03,
+   "lon": 38.74,
+   "style": "city",
+   "fact": "Its name means \"new flower\"",
+   "say": "And number one: Addis Ababa, Ethiopia's new flower! 2355 meters.",
+   "cap": "And number one: Addis Ababa, Ethiopia's new flower! 2,355 meters."
+  }
+ ]
+}
