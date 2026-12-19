@@ -1,0 +1,167 @@
+{
+ "id": "074-usa-10-highest-state-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -107,
+   41
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 1.5,
+  "frame": [
+   -125,
+   30,
+   -90,
+   50
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S",
+  "10 HIGHEST",
+  "STATE CAPITALS"
+ ],
+ "series": "AMERICA'S 10 HIGHEST STATE CAPITALS",
+ "unit": "ft",
+ "metersPerUnit": 0.3048,
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten highest state capitals, ranked. Denver is only number three!"
+ },
+ "outro": {
+  "say": "How high is your state capital? Comment below!"
+ },
+ "outroLines": [
+  "HOW HIGH IS YOUR CAPITAL?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Oklahoma City",
+   "sub": "OKLAHOMA",
+   "value": 1201,
+   "lat": 35.4676,
+   "lon": -97.5164,
+   "style": "city",
+   "fact": "Just ahead of Lincoln, Nebraska",
+   "say": "Number ten: Oklahoma City, just ahead of Lincoln, Nebraska. 1201 feet.",
+   "cap": "Number ten: Oklahoma City, just ahead of Lincoln, Nebraska. 1,201 feet."
+  },
+  {
+   "rank": 9,
+   "name": "Pierre",
+   "sub": "SOUTH DAKOTA",
+   "value": 1453,
+   "lat": 44.3683,
+   "lon": -100.351,
+   "style": "city",
+   "fact": "Second-smallest state capital",
+   "say": "Nine: Peer, South Dakota, the second smallest capital. 1453 feet.",
+   "cap": "Nine: Pierre, South Dakota, the second smallest capital. 1,453 feet."
+  },
+  {
+   "rank": 8,
+   "name": "Bismarck",
+   "sub": "NORTH DAKOTA",
+   "value": 1686,
+   "lat": 46.8083,
+   "lon": -100.7837,
+   "style": "city",
+   "fact": "Named after Germany's chancellor",
+   "say": "Eight: Bismarck, North Dakota, named after Germany's chancellor. 1686 feet.",
+   "cap": "Eight: Bismarck, North Dakota, named after Germany's chancellor. 1,686 feet."
+  },
+  {
+   "rank": 7,
+   "name": "Boise",
+   "sub": "IDAHO",
+   "value": 2730,
+   "lat": 43.615,
+   "lon": -116.2023,
+   "style": "city",
+   "fact": "The City of Trees",
+   "say": "Seven: Boysee, Idaho, the City of Trees. 2730 feet.",
+   "cap": "Seven: Boise, Idaho, the City of Trees. 2,730 feet."
+  },
+  {
+   "rank": 6,
+   "name": "Helena",
+   "sub": "MONTANA",
+   "value": 3875,
+   "lat": 46.5891,
+   "lon": -112.0391,
+   "style": "city",
+   "fact": "Born as a gold camp in 1864",
+   "say": "Six: Hellenna, Montana, born as a gold camp. 3875 feet.",
+   "cap": "Six: Helena, Montana, born as a gold camp. 3,875 feet."
+  },
+  {
+   "rank": 5,
+   "name": "Salt Lake City",
+   "sub": "UTAH",
+   "value": 4226,
+   "lat": 40.7608,
+   "lon": -111.891,
+   "style": "city",
+   "fact": "At the foot of the Wasatch Range",
+   "say": "Five: Salt Lake City, under the Wasatch Range. 4226 feet.",
+   "cap": "Five: Salt Lake City, under the Wasatch Range. 4,226 feet."
+  },
+  {
+   "rank": 4,
+   "name": "Carson City",
+   "sub": "NEVADA",
+   "value": 4802,
+   "lat": 39.1638,
+   "lon": -119.7674,
+   "style": "city",
+   "fact": "Named after Kit Carson",
+   "say": "Four: Carson City, Nevada, named after Kit Carson. 4802 feet.",
+   "cap": "Four: Carson City, Nevada, named after Kit Carson. 4,802 feet."
+  },
+  {
+   "rank": 3,
+   "name": "Denver",
+   "sub": "COLORADO",
+   "value": 5280,
+   "lat": 39.7392,
+   "lon": -104.9903,
+   "style": "city",
+   "fact": "Exactly one mile high",
+   "say": "Three: Denver, exactly one mile high. 5280 feet.",
+   "cap": "Three: Denver, exactly one mile high. 5,280 feet."
+  },
+  {
+   "rank": 2,
+   "name": "Cheyenne",
+   "sub": "WYOMING",
+   "value": 6062,
+   "lat": 41.14,
+   "lon": -104.8202,
+   "style": "city",
+   "fact": "Home of a giant outdoor rodeo",
+   "say": "Two: Shy-ann, Wyoming, home of a giant rodeo. 6062 feet.",
+   "cap": "Two: Cheyenne, Wyoming, home of a giant rodeo. 6,062 feet."
+  },
+  {
+   "rank": 1,
+   "name": "Santa Fe",
+   "sub": "NEW MEXICO",
+   "value": 7199,
+   "lat": 35.687,
+   "lon": -105.9378,
+   "style": "city",
+   "fact": "Also the oldest: founded 1610",
+   "say": "And number one: Santa Fay, New Mexico! 7199 feet, and America's oldest capital too.",
+   "cap": "And number one: Santa Fe, New Mexico! 7,199 feet, and America's oldest capital too."
+  }
+ ]
+}
