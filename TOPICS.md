@@ -105,7 +105,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 largest islands in Africa (Madagascar, Socotra, Réunion ...; style: island)
 - [ ] The 10 largest islands in Alaska (style: island) — check overlap with episode 056 first
 - [ ] The 10 longest rivers in North America (style: river) — check overlap with episode 035 (USA) first: tell it as river systems incl. Mackenzie, Yukon, St. Lawrence, Nelson
-- [ ] The 10 longest rivers in Australia (style: river) — in progress 2026-12-19 (reserved for the owner's satellite-flyover pilot, built in a live session; scheduled runs should skip it)
+- [ ] The 10 longest rivers in Australia (style: river)
 - [ ] The 10 largest lakes in Scandinavia (Vänern, Vättern, Mälaren, Mjøsa ...; style: lake) — check overlap with episode 044 first
 - [ ] The 10 longest rivers in China (style: river)
 - [ ] The 10 largest lakes in Mongolia (style: lake)
