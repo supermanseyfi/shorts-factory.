@@ -1,0 +1,181 @@
+{
+ "id": "075-france-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.2
+ },
+ "map": {
+  "center": [
+   2.5,
+   45.4
+  ],
+  "highlight": [
+   "250"
+  ],
+  "scale": 6,
+  "detail": "data/coast-250.json",
+  "frame": [
+   -7.2,
+   41,
+   12.2,
+   49.4
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "FRANCE'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "FRANCE'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "France's ten largest islands, ranked. Number one is 18 times bigger than the other nine combined!",
+  "cap": "France's ten largest islands, ranked. Number one is 18 times bigger than the other nine combined!"
+ },
+ "outro": {
+  "say": "Which French island would you visit first? Comment below!",
+  "cap": "Which French island would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Île du Levant",
+   "sub": "HYÈRES ISLANDS · MEDITERRANEAN",
+   "value": 9.0,
+   "lat": 43.028,
+   "lon": 6.467,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Mostly a French Navy test site",
+   "say": "Number ten: Eel dew Luh-vahn, mostly a navy test site off the Riviera. 9 square kilometers.",
+   "cap": "Number ten: Île du Levant, mostly a navy test site off the Riviera. 9 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Porquerolles",
+   "sub": "HYÈRES ISLANDS · MEDITERRANEAN",
+   "value": 12.5,
+   "lat": 43.005,
+   "lon": 6.233,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Part of Port-Cros National Park",
+   "say": "Nine: Porker-roll, a national park island of beaches and vineyards. 12.5.",
+   "cap": "Nine: Porquerolles, a national park island of beaches and vineyards. 12.5."
+  },
+  {
+   "rank": 8,
+   "name": "Groix",
+   "sub": "BRITTANY · ATLANTIC",
+   "value": 14.8,
+   "lat": 47.637,
+   "lon": -3.461,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Nicknamed the island of garnets",
+   "say": "Eight: Groo-ah, nicknamed the island of garnets. 14.8.",
+   "cap": "Eight: Groix, nicknamed the island of garnets. 14.8."
+  },
+  {
+   "rank": 7,
+   "name": "Ushant (Ouessant)",
+   "sub": "BRITTANY · ATLANTIC",
+   "value": 15.6,
+   "lat": 48.46,
+   "lon": -5.084,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The far western edge of France",
+   "say": "Seven: Ushant, the far western edge of France. 15.6.",
+   "cap": "Seven: Ushant, the far western edge of France. 15.6."
+  },
+  {
+   "rank": 6,
+   "name": "Île d'Yeu",
+   "sub": "VENDÉE · ATLANTIC",
+   "value": 23.3,
+   "lat": 46.71,
+   "lon": -2.348,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "17 km out in the Atlantic",
+   "say": "Six: Yuh, 17 kilometers out in the Atlantic. 23.3.",
+   "cap": "Six: Yeu, 17 kilometers out in the Atlantic. 23.3."
+  },
+  {
+   "rank": 5,
+   "name": "Noirmoutier",
+   "sub": "VENDÉE · ATLANTIC",
+   "value": 49.0,
+   "lat": 46.961,
+   "lon": -2.201,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Its old road floods twice a day",
+   "say": "Five: Noir-moot-yay, where the old road floods twice a day. 49.",
+   "cap": "Five: Noirmoutier, where the old road floods twice a day. 49."
+  },
+  {
+   "rank": 4,
+   "name": "Île de Ré",
+   "sub": "CHARENTE-MARITIME · ATLANTIC",
+   "value": 85.3,
+   "lat": 46.201,
+   "lon": -1.4,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A 3 km bridge to La Rochelle",
+   "say": "Four: Ray, tied to La Ro-shell by a 3 kilometer bridge. 85.3.",
+   "cap": "Four: Ré, tied to La Rochelle by a 3 kilometer bridge. 85.3."
+  },
+  {
+   "rank": 3,
+   "name": "Belle-Île",
+   "sub": "BRITTANY · ATLANTIC",
+   "value": 85.6,
+   "lat": 47.334,
+   "lon": -3.198,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Brittany's largest island",
+   "say": "Three: Bell-eel, Brittany's largest, bigger by a hair. 85.6.",
+   "cap": "Three: Belle-Île, Brittany's largest, bigger by a hair. 85.6."
+  },
+  {
+   "rank": 2,
+   "name": "Oléron",
+   "sub": "CHARENTE-MARITIME · ATLANTIC",
+   "value": 174,
+   "lat": 45.925,
+   "lon": -1.291,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Famous for its oysters",
+   "say": "Two: Oh-lay-rawn, famous for its oysters. 174.",
+   "cap": "Two: Oléron, famous for its oysters. 174."
+  },
+  {
+   "rank": 1,
+   "name": "Corsica",
+   "sub": "MEDITERRANEAN",
+   "value": 8680,
+   "lat": 42.188,
+   "lon": 9.068,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Monte Cinto: 2,706 m",
+   "say": "And number one: Corsica, with peaks over 2,700 meters. 8,680 square kilometers!",
+   "cap": "And number one: Corsica, with peaks over 2,700 meters. 8,680 square kilometers!"
+  }
+ ],
+ "decimals": 1
+}
