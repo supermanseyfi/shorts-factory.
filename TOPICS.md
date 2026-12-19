@@ -120,7 +120,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 longest rivers in Russia (style: river) — check overlap with episode 071 first: Yenisei, Ob, Amur and Lena are in it
 - [ ] The 10 highest capital cities in South America, or in the Americas (La Paz, Quito, Bogotá ...; style: city) — check overlap with episode 006 first
 - [ ] The 10 largest lakes in Türkiye's Lakes Region and Central Anatolia, or Türkiye's 10 deepest lakes (style: lake) — check overlap with episode 020 first
-- [ ] The 10 highest US state capitals by elevation (Santa Fe, Cheyenne, Denver ...; style: city)
+- [ ] The 10 highest US state capitals by elevation (Santa Fe, Cheyenne, Denver ...; style: city) — in progress 2026-12-19 05:02 UTC
 - [ ] The 10 largest islands in Cape Verde (Santiago, Santo Antão, Boa Vista ...; style: island; needs a geoBoundaries CPV coastline)
 - [ ] The 10 highest islands in the Atlantic by summit (Tenerife's Teide, Fogo, Pico ...; style: volcano)
 - [ ] The 10 largest islands in Hawaii (style: island) — check overlap with episode 056 first
