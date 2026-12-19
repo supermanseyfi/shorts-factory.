@@ -1,0 +1,181 @@
+{
+ "id": "076-australia-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   134,
+   -27
+  ],
+  "highlight": [
+   "036"
+  ],
+  "scale": 1,
+  "detail": "data/coast-036.json",
+  "frame": [
+   105,
+   -45,
+   160,
+   0
+  ],
+  "outro": "overview",
+  "adaptFog": true,
+  "flatIslands": 4
+ },
+ "title": [
+  "AUSTRALIA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "AUSTRALIA'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Australia has 8222 islands. Here are the ten largest!",
+  "cap": "Australia has 8,222 islands. Here are the ten largest!"
+ },
+ "outro": {
+  "say": "Which would you visit first? Comment below!",
+  "cap": "Which would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Dirk Hartog Island",
+   "sub": "WESTERN AUSTRALIA · SHARK BAY",
+   "value": 620,
+   "lat": -25.822,
+   "lon": 113.05,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "First European landing in WA, 1616",
+   "say": "Number ten: Dirk Hartog Island, where Europeans first reached Western Australia. 620 square kilometers.",
+   "cap": "Number ten: Dirk Hartog Island, where Europeans first reached Western Australia. 620 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Mornington Island",
+   "sub": "QUEENSLAND · GULF OF CARPENTARIA",
+   "value": 1002,
+   "lat": -16.563,
+   "lon": 139.34,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the Lardil people",
+   "say": "Nine: Mornington Island, home of the Lardil people. 1002.",
+   "cap": "Nine: Mornington Island, home of the Lardil people. 1,002."
+  },
+  {
+   "rank": 8,
+   "name": "King Island",
+   "sub": "TASMANIA · BASS STRAIT",
+   "value": 1091,
+   "lat": -39.869,
+   "lon": 143.979,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Famous for its cheese",
+   "say": "Eight: King Island, famous for its cheese. 1091.",
+   "cap": "Eight: King Island, famous for its cheese. 1,091."
+  },
+  {
+   "rank": 7,
+   "name": "Flinders Island",
+   "sub": "TASMANIA · BASS STRAIT",
+   "value": 1359,
+   "lat": -39.997,
+   "lon": 148.09,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Relic of an ice-age land bridge",
+   "say": "Seven: Flinders Island, once part of a land bridge to Tasmania. 1359.",
+   "cap": "Seven: Flinders Island, once part of a land bridge to Tasmania. 1,359."
+  },
+  {
+   "rank": 6,
+   "name": "K'gari",
+   "sub": "QUEENSLAND · FRASER ISLAND",
+   "value": 1653,
+   "lat": -25.247,
+   "lon": 153.147,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "World's largest sand island",
+   "say": "Six: Gurry, the largest sand island on Earth. 1653.",
+   "cap": "Six: K'gari, the largest sand island on Earth. 1,653."
+  },
+  {
+   "rank": 5,
+   "name": "Bathurst Island",
+   "sub": "NORTHERN TERRITORY · TIWI ISLANDS",
+   "value": 1693,
+   "lat": -11.575,
+   "lon": 130.331,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "One of the two Tiwi Islands",
+   "say": "Five: Bathurst, one of the Teewee Islands. 1693.",
+   "cap": "Five: Bathurst, one of the Tiwi Islands. 1,693."
+  },
+  {
+   "rank": 4,
+   "name": "Groote Eylandt",
+   "sub": "NORTHERN TERRITORY · GULF OF CARPENTARIA",
+   "value": 2285,
+   "lat": -13.98,
+   "lon": 136.587,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Old Dutch for \"big island\"",
+   "say": "Four: Groot Eyeland, old Dutch for big island. 2285.",
+   "cap": "Four: Groote Eylandt, old Dutch for big island. 2,285."
+  },
+  {
+   "rank": 3,
+   "name": "Kangaroo Island",
+   "sub": "SOUTH AUSTRALIA",
+   "value": 4416,
+   "lat": -35.818,
+   "lon": 137.157,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Named by hungry sailors in 1802",
+   "say": "Three: Kangaroo Island, named by sailors who feasted on kangaroos. 4416.",
+   "cap": "Three: Kangaroo Island, named by sailors who feasted on kangaroos. 4,416."
+  },
+  {
+   "rank": 2,
+   "name": "Melville Island",
+   "sub": "NORTHERN TERRITORY · TIWI ISLANDS",
+   "value": 5786,
+   "lat": -11.552,
+   "lon": 130.972,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A narrow strait from Bathurst",
+   "say": "Two: Melville Island, a narrow strait from Bathurst. 5786.",
+   "cap": "Two: Melville Island, a narrow strait from Bathurst. 5,786."
+  },
+  {
+   "rank": 1,
+   "name": "Tasmania",
+   "sub": "AUSTRALIA'S ISLAND STATE",
+   "value": 64519,
+   "lat": -42.142,
+   "lon": 146.673,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "3× the other nine combined",
+   "say": "And number one: Tasmania! 64519 square kilometers, 3 times the other nine combined.",
+   "cap": "And number one: Tasmania! 64,519 square kilometers, 3 times the other nine combined."
+  }
+ ]
+}

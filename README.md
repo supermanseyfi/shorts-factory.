@@ -47,6 +47,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   Episode 073 uses `data/coast-620.json` (geoBoundaries PRT file, source DG Território, ODbL; tolerances 0.004 / 0.0006) for the Azores and Madeira, with `map.scale` 4 and `map.flatIslands` 1.
   Episode 075 uses `data/coast-250.json`, made with `tools/coast_france.py` from the geoBoundaries FRA ADM1 (regions) file (source IGN ADMIN EXPRESS, Etalab Open Licence 2.0), because the FRA ADM0 file
   has no small islands: the regions are merged into one outline of metropolitan France, so only real islands stay separate; `map.scale` 6 and `map.flatIslands` 1.
+  Episode 076 uses `data/coast-036.json` (geoBoundaries AUS file, source Australian Bureau of Statistics, CC BY 4.0; tolerances 0.006 / 0.0015 and a 4 km² minimum) for Australia's islands, at `map.scale` 1 with `map.adaptFog` and `map.flatIslands` 4.
   Episode 066 uses `data/coast-britain-ireland.json`, made with `tools/coast_britain_ireland.py` from the geoBoundaries GBR (Eurostat, CC BY 4.0), IRL (OpenStreetMap, ODbL)
   and IMN (Sentinel-2 land cover, CC BY 4.0) files: the island of Ireland is merged into one outline (stored under "372"), so use it with an empty `map.highlight`, not to highlight the two countries.
   Optional `map.adaptFog: true` thins the haze while the camera stands far back: use it at `map.scale` ~1 when the largest `island` item is hundreds of times bigger than the smallest
