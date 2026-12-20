@@ -138,7 +138,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 largest islands in the Indian Ocean (Madagascar, Sri Lanka, Sumatra? needs a rule for the ocean's eastern edge; style: island) — check overlap with episodes 063 and 078 first
 - [ ] The 10 largest lake islands in the world (Manitoulin 2,766 km², René-Levasseur, Olkhon, Ukerewe ...; style: island; needs lake outlines under the islands)
 - [ ] The 10 highest islands in Africa by summit (Bioko's Pico Basilé 3,012 m, Réunion's Piton des Neiges 3,070 m, Tenerife's Teide, Fogo, Karthala ...; style: volcano) — check overlap with the Atlantic-summits idea above
-- [ ] The 10 largest natural lakes that lie entirely inside one US state (Iliamna, Great Salt Lake, Okeechobee, Becharof, Red Lake ...; style: lake) — the different cut asked for on the "outside the Great Lakes" line above
+- [ ] The 10 largest natural lakes that lie entirely inside one US state (Iliamna, Great Salt Lake, Okeechobee, Becharof, Red Lake ...; style: lake) — the different cut asked for on the "outside the Great Lakes" line above — in progress 2026-12-20 19:30 UTC
 - [ ] The 10 longest suspension and cable-stayed spans in Türkiye (1915 Çanakkale 2,023 m, Osmangazi 1,550 m, Yavuz Sultan Selim 1,408 m ...; style: bridge) — the narrowed version of the skipped "longest bridges in Türkiye"
 - [ ] The 10 largest lakes in Norway (Mjøsa 369 km², Røssvatnet, Femunden, Randsfjorden, Tyrifjorden ...; NVE figures; style: lake) — only Mjøsa was in episode 079
 - [ ] The 10 deepest lakes in Europe (Hornindalsvatnet 514 m, Salvatnet, Tinnsjå, Mjøsa, Como ...; most are Norwegian; style: lake)
