@@ -1,0 +1,183 @@
+{
+ "id": "078-africa-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   20,
+   2
+  ],
+  "highlight": [],
+  "scale": 1,
+  "detail": [
+   "data/coast-724.json",
+   "data/coast-africa-islands.json"
+  ],
+  "frame": [
+   -24,
+   -30,
+   68,
+   34
+  ],
+  "outro": "overview",
+  "adaptFog": true,
+  "flatIslands": 1
+ },
+ "title": [
+  "AFRICA'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "AFRICA'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Africa's ten largest islands, ranked. Three are Spanish, and one belongs to Yemen!",
+  "cap": "Africa's ten largest islands, ranked. Three are Spanish, and one belongs to Yemen!"
+ },
+ "outro": {
+  "say": "Should the Canaries count as Africa? Comment below!",
+  "cap": "Should the Canaries count as Africa? Comment below!"
+ },
+ "outroLines": [
+  "DO THE CANARIES COUNT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Grande Comore",
+   "sub": "COMOROS",
+   "value": 1025,
+   "lat": -11.6,
+   "lon": 43.35,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Karthala: an active volcano, 2,361 m",
+   "say": "Number ten: Grahnd Ko-mor, home of the volcano Kar-tah-la. 1025 square kilometers.",
+   "cap": "Number ten: Grande Comore, home of the volcano Karthala. 1,025 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Gran Canaria",
+   "sub": "CANARY ISLANDS · SPAIN",
+   "value": 1560,
+   "lat": 27.958,
+   "lon": -15.606,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A continent in miniature",
+   "say": "Nine: Gran Canahria, in Spain's Canaries. 1560.",
+   "cap": "Nine: Gran Canaria, in Spain's Canaries. 1,560."
+  },
+  {
+   "rank": 8,
+   "name": "Fuerteventura",
+   "sub": "CANARY ISLANDS · SPAIN",
+   "value": 1660,
+   "lat": 28.401,
+   "lon": -14.005,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "About 100 km off Morocco",
+   "say": "Eight: Fuerta-ventura, 100 kilometers off Morocco. 1660.",
+   "cap": "Eight: Fuerteventura, 100 kilometers off Morocco. 1,660."
+  },
+  {
+   "rank": 7,
+   "name": "Unguja",
+   "sub": "ZANZIBAR · TANZANIA",
+   "value": 1666,
+   "lat": -6.13,
+   "lon": 39.33,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The main island of Zanzibar",
+   "say": "Seven: Oon-goo-jah, Zanzibar's main island. 1666.",
+   "cap": "Seven: Unguja, Zanzibar's main island. 1,666."
+  },
+  {
+   "rank": 6,
+   "name": "Mauritius",
+   "sub": "INDIAN OCEAN",
+   "value": 1865,
+   "lat": -20.25,
+   "lon": 57.57,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The only home of the dodo",
+   "say": "Six: Mauritius, the only home of the dodo. 1865.",
+   "cap": "Six: Mauritius, the only home of the dodo. 1,865."
+  },
+  {
+   "rank": 5,
+   "name": "Bioko",
+   "sub": "EQUATORIAL GUINEA",
+   "value": 2017,
+   "lat": 3.5,
+   "lon": 8.7,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Only 32 km off Cameroon",
+   "say": "Five: Bee-oko, just 32 kilometers off Cameroon. 2017.",
+   "cap": "Five: Bioko, just 32 kilometers off Cameroon. 2,017."
+  },
+  {
+   "rank": 4,
+   "name": "Tenerife",
+   "sub": "CANARY ISLANDS · SPAIN",
+   "value": 2034,
+   "lat": 28.293,
+   "lon": -16.621,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Teide, 3,715 m: Spain's highest peak",
+   "say": "Four: Tenerife, crowned by Mount Tayday. 2034.",
+   "cap": "Four: Tenerife, crowned by Mount Teide. 2,034."
+  },
+  {
+   "rank": 3,
+   "name": "Réunion",
+   "sub": "FRANCE · INDIAN OCEAN",
+   "value": 2512,
+   "lat": -21.13,
+   "lon": 55.53,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "100+ eruptions since 1640",
+   "say": "Three: Ray-yoon-yon, France's volcano island. 2512.",
+   "cap": "Three: Réunion, France's volcano island. 2,512."
+  },
+  {
+   "rank": 2,
+   "name": "Socotra",
+   "sub": "YEMEN",
+   "value": 3796,
+   "lat": 12.5,
+   "lon": 53.9,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A third of its plants grow nowhere else",
+   "say": "Two: Yemen's So-koh-tra, home of the dragon blood tree. 3796.",
+   "cap": "Two: Yemen's Socotra, home of the dragon blood tree. 3,796."
+  },
+  {
+   "rank": 1,
+   "name": "Madagascar",
+   "sub": "INDIAN OCEAN",
+   "value": 587041,
+   "lat": -19,
+   "lon": 46.7,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "4th largest island on Earth",
+   "say": "And number one: Madagascar! 587,000 square kilometers, 30 times the other nine combined.",
+   "cap": "And number one: Madagascar! 587,000 square kilometers, 30 times the other nine combined.",
+   "fit": 0.6
+  }
+ ]
+}

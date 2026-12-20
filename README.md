@@ -48,6 +48,8 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   Episode 075 uses `data/coast-250.json`, made with `tools/coast_france.py` from the geoBoundaries FRA ADM1 (regions) file (source IGN ADMIN EXPRESS, Etalab Open Licence 2.0), because the FRA ADM0 file
   has no small islands: the regions are merged into one outline of metropolitan France, so only real islands stay separate; `map.scale` 6 and `map.flatIslands` 1.
   Episode 076 uses `data/coast-036.json` (geoBoundaries AUS file, source Australian Bureau of Statistics, CC BY 4.0; tolerances 0.006 / 0.0015 and a 4 km² minimum) for Australia's islands, at `map.scale` 1 with `map.adaptFog` and `map.flatIslands` 4.
+  Episode 078 (Africa's islands) uses `data/coast-africa-islands.json`, made with `tools/coast_ne10m.mjs` from Natural Earth's 10m countries (world-atlas `countries-10m.json`, public domain): Madagascar, Yemen (Socotra), the Comoros,
+  Tanzania (Zanzibar), Mauritius, Equatorial Guinea (Bioko) and France (Réunion) at 10m detail, next to `data/coast-724.json` for the Canaries; a quick way to get finer outlines for islands of 1,000 km² and up without a geoBoundaries download; `map.scale` 1 with `map.adaptFog`.
   Episode 066 uses `data/coast-britain-ireland.json`, made with `tools/coast_britain_ireland.py` from the geoBoundaries GBR (Eurostat, CC BY 4.0), IRL (OpenStreetMap, ODbL)
   and IMN (Sentinel-2 land cover, CC BY 4.0) files: the island of Ireland is merged into one outline (stored under "372"), so use it with an empty `map.highlight`, not to highlight the two countries.
   Optional `map.adaptFog: true` thins the haze while the camera stands far back: use it at `map.scale` ~1 when the largest `island` item is hundreds of times bigger than the smallest
