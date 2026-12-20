@@ -1,0 +1,176 @@
+{
+ "id": "081-world-10-northernmost-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   10,
+   59
+  ],
+  "highlight": [
+   "112",
+   "440",
+   "208",
+   "643",
+   "428",
+   "752",
+   "233",
+   "578",
+   "246",
+   "352"
+  ],
+  "scale": 1,
+  "frame": [
+   -38,
+   48,
+   50,
+   70
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "THE WORLD'S",
+  "10 NORTHERNMOST",
+  "CAPITALS"
+ ],
+ "series": "THE WORLD'S 10 NORTHERNMOST CAPITALS",
+ "unit": "°N",
+ "barMin": 50,
+ "decimals": 2,
+ "hook": {
+  "say": "The world's ten northernmost capitals, ranked. Moscow is further north than Copenhagen!"
+ },
+ "outro": {
+  "say": "How far north have you been? Comment below!"
+ },
+ "outroLines": [
+  "HOW FAR NORTH HAVE YOU BEEN?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Minsk",
+   "sub": "BELARUS",
+   "value": 53.9,
+   "lat": 53.9006,
+   "lon": 27.559,
+   "style": "city",
+   "fact": "Just ahead of Dublin, Ireland",
+   "say": "Number ten: Minsk, Belarus, just ahead of Dublin. 53.9 degrees north.",
+   "cap": "Number ten: Minsk, Belarus, just ahead of Dublin. 53.9 degrees north."
+  },
+  {
+   "rank": 9,
+   "name": "Vilnius",
+   "sub": "LITHUANIA",
+   "value": 54.69,
+   "lat": 54.6872,
+   "lon": 25.2797,
+   "style": "city",
+   "fact": "Baroque old town, World Heritage Site",
+   "say": "Nine: Vilnius, Lithuania, with its baroque old town. 54.7 degrees.",
+   "cap": "Nine: Vilnius, Lithuania, with its baroque old town. 54.7 degrees."
+  },
+  {
+   "rank": 8,
+   "name": "Copenhagen",
+   "sub": "DENMARK",
+   "value": 55.68,
+   "lat": 55.6761,
+   "lon": 12.5683,
+   "style": "city",
+   "fact": "Built on two islands",
+   "say": "Eight: Copenhagen, Denmark, built on two islands. 55.7 degrees.",
+   "cap": "Eight: Copenhagen, Denmark, built on two islands. 55.7 degrees."
+  },
+  {
+   "rank": 7,
+   "name": "Moscow",
+   "sub": "RUSSIA",
+   "value": 55.76,
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "style": "city",
+   "fact": "The northernmost megacity on Earth",
+   "say": "Seven: Moscow, Russia, the northernmost megacity on Earth. 55.8 degrees.",
+   "cap": "Seven: Moscow, Russia, the northernmost megacity on Earth. 55.8 degrees."
+  },
+  {
+   "rank": 6,
+   "name": "Riga",
+   "sub": "LATVIA",
+   "value": 56.95,
+   "lat": 56.9496,
+   "lon": 24.1052,
+   "style": "city",
+   "fact": "Famous for Art Nouveau streets",
+   "say": "Six: Reega, Latvia, famous for Art Nouveau streets. 56.9 degrees.",
+   "cap": "Six: Riga, Latvia, famous for Art Nouveau streets. 56.9 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Stockholm",
+   "sub": "SWEDEN",
+   "value": 59.33,
+   "lat": 59.3293,
+   "lon": 18.0686,
+   "style": "city",
+   "fact": "Spread over 14 islands",
+   "say": "Five: Stockholm, Sweden, spread over 14 islands. 59.3 degrees.",
+   "cap": "Five: Stockholm, Sweden, spread over 14 islands. 59.3 degrees."
+  },
+  {
+   "rank": 4,
+   "name": "Tallinn",
+   "sub": "ESTONIA",
+   "value": 59.44,
+   "lat": 59.437,
+   "lon": 24.7536,
+   "style": "city",
+   "fact": "80 km across the gulf from Helsinki",
+   "say": "Four: Tallinn, Estonia, 80 kilometers across the gulf from Helsinki. 59.4 degrees.",
+   "cap": "Four: Tallinn, Estonia, 80 kilometers across the gulf from Helsinki. 59.4 degrees."
+  },
+  {
+   "rank": 3,
+   "name": "Oslo",
+   "sub": "NORWAY",
+   "value": 59.91,
+   "lat": 59.9139,
+   "lon": 10.7522,
+   "style": "city",
+   "fact": "At the head of the Oslofjord",
+   "say": "Three: Oslo, Norway, at the head of its fjord. 59.9 degrees.",
+   "cap": "Three: Oslo, Norway, at the head of its fjord. 59.9 degrees."
+  },
+  {
+   "rank": 2,
+   "name": "Helsinki",
+   "sub": "FINLAND",
+   "value": 60.17,
+   "lat": 60.1699,
+   "lon": 24.9384,
+   "style": "city",
+   "fact": "Under 6 hours of daylight in midwinter",
+   "say": "Two: Helsinki, Finland, with under 6 hours of daylight in midwinter. 60.2 degrees.",
+   "cap": "Two: Helsinki, Finland, with under 6 hours of daylight in midwinter. 60.2 degrees."
+  },
+  {
+   "rank": 1,
+   "name": "Reykjavík",
+   "sub": "ICELAND",
+   "value": 64.15,
+   "lat": 64.1466,
+   "lon": -21.9426,
+   "style": "city",
+   "fact": "Only 4 hours of daylight in midwinter",
+   "say": "And number one: Rake-yah-vik, Iceland! 64.1 degrees north, with only 4 hours of daylight in midwinter.",
+   "cap": "And number one: Reykjavík, Iceland! 64.1 degrees north, with only 4 hours of daylight in midwinter."
+  }
+ ]
+}
