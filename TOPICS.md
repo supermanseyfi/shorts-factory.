@@ -125,7 +125,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 highest islands in the Atlantic by summit (Tenerife's Teide, Fogo, Pico ...; style: volcano)
 - [ ] The 10 largest islands in Hawaii (style: island) — check overlap with episode 056 first
 - [ ] The 10 lowest US state capitals that are not on the coast, or the 10 highest state capitals east of the Mississippi (Atlanta, Charleston WV ...; style: city) — check overlap with episode 074 first
-- [ ] The 10 northernmost capital cities in the world (Reykjavík, Helsinki, Oslo ...; latitude is an abstract value, style: column or city)
+- [ ] The 10 northernmost capital cities in the world (Reykjavík, Helsinki, Oslo ...; latitude is an abstract value, style: column or city) — in progress 2026-12-20 21:03 UTC
 - [ ] The 10 largest islands in Brittany, or France's 10 largest islands that no bridge reaches (Belle-Île, Yeu, Ouessant, Groix ...; style: island; data/coast-250.json has them) — check overlap with episode 075 first
 - [ ] The 10 largest islands in Corsica and Sardinia's straits, or the 10 highest mountains in Corsica (Monte Cinto 2,706 m ...; style: jagged/massif)
 - [ ] The 10 largest French overseas islands (Grande Terre, Kerguelen, Réunion, Martinique ...; style: island, whole-world map)
