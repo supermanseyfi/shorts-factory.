@@ -144,7 +144,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 deepest lakes in Europe (Hornindalsvatnet 514 m, Salvatnet, Tinnsjå, Mjøsa, Como ...; most are Norwegian; style: lake)
 - [ ] The 10 longest fjords in Norway, or in the world (Sognefjord 205 km, Hardangerfjord, Scoresby Sund ...; needs a `fjord` marker or the coastline detail of data/coast-578.json)
 - [ ] The longest river of each Australian state and territory (Geoscience Australia publishes it: Murray, Flinders, Gascoyne, Goulburn, Victoria, South Esk ...; eight items, style: river) — the narrower cut of the dropped Australian rivers topic
-- [ ] The 10 southernmost capital cities in the world (Wellington, Canberra, Montevideo, Buenos Aires, Santiago ...; latitude, style: city) — the mirror of episode 081
+- [ ] The 10 southernmost capital cities in the world (Wellington, Canberra, Montevideo, Buenos Aires, Santiago ...; latitude, style: city) — the mirror of episode 081 — in progress 2026-12-21 13:02 UTC
 - [ ] The 10 northernmost cities with over a million people (Saint Petersburg, Helsinki's metro?, Stockholm, Moscow ...; needs one population definition; style: city)
 - [ ] The 10 northernmost US state capitals, or the 10 southernmost (Juneau, Olympia, Bismarck, Helena ... / Honolulu, Austin, Tallahassee ...; latitude, style: city)
 
