@@ -129,6 +129,7 @@ function buildMountain(it, idx) {
   if (it.style === 'river') return buildRiver(it, idx);
   if (it.style === 'lake') return buildLake(it, idx);
   if (it.style === 'lighthouse') return buildLighthouse(it, idx);
+  if (it.style === 'airport') return buildAirport(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
   const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
   const N = 72, seed = idx * 31 + 5;
@@ -638,6 +639,73 @@ function buildLighthouse(it, idx) {   // lighthouse on its own sandy point: tape
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
   scene.add(grp);
   return { it, grp, mesh, Hh, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * 1.35, el: .2, lift: Rt * .45, solo: 40, tick };   // close neighbours hide while one is on screen
+}
+const runwayTex = (() => { const c = document.createElement('canvas'); c.width = 1024; c.height = 64; const x = c.getContext('2d');
+  x.fillStyle = '#2a2f36'; x.fillRect(0, 0, 1024, 64); x.fillStyle = '#f3f5f6';
+  x.fillRect(0, 2, 1024, 2); x.fillRect(0, 60, 1024, 2);   // edge lines
+  for (let k = 0; k < 6; k++) { x.fillRect(16, 9 + k * 8.4, 54, 4.5); x.fillRect(954, 9 + k * 8.4, 54, 4.5); }   // threshold "piano keys"
+  for (const sx of [96, 890]) { x.fillRect(sx, 14, 38, 9); x.fillRect(sx, 41, 38, 9); }   // aiming-point marks
+  for (let k = 0; k < 15; k++) x.fillRect(170 + k * 47, 30, 28, 4);   // centre line
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; })();
+function buildAirport(it, idx) {   // airport on its own round airfield: runways with painted markings and edge lights, apron, terminal with parked airliners, a control tower and a jet taking off; tower height, terminal length, the number of runways and of parked jets follow the value
+  const BMN = ep.barMin || 0, f = clamp((it.value - BMN) / (MAXV - BMN)), sf = Math.sqrt(f), Rt = it.radius || .27, top = it.rank <= 3, accent = top ? '#ffd24d' : '#7ff0ff', seed = idx * 31 + 41;
+  const Rd = Rt, yb = .006 * Rt + .002, nr = it.runways || (f > .45 ? 3 : f > .08 ? 2 : 1);
+  const mesh = new THREE.Group(), std = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: .8, flatShading: true, ...o });
+  const box = (w, h, d, x, y, z, mat) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w * Rt, h * Rt, d * Rt), mat); m.position.set(x * Rt, yb + (y + h / 2) * Rt, z * Rt); mesh.add(m); return m; };
+  // airfield: mown grass, patchy
+  { const g = new THREE.CircleGeometry(Rd, 64).rotateX(-Math.PI / 2), pos = g.attributes.position, col = [], g1 = new THREE.Color('#4e8a4c'), g2 = new THREE.Color('#7fa659');
+    for (let i = 0; i < pos.count; i++) { const c = new THREE.Color().lerpColors(g1, g2, fbm(pos.getX(i) / Rt * 3 + 2, pos.getZ(i) / Rt * 3 + 2, seed)); col.push(c.r, c.g, c.b); }
+    g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+    const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .95, emissive: '#234a26', emissiveIntensity: .25 })); m.position.y = yb; mesh.add(m); }
+  // runways (x runs along them), taxiways, apron
+  const tarmac = std('#4a515b'), concrete = std('#99a2ab', { emissive: '#3c4650', emissiveIntensity: .3 });
+  const rws = [[.5, 1.5], [-.58, 1.4], [.76, 1.05]].slice(0, nr), lights = [];
+  for (const [z, L] of rws) {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(L * Rt, .1 * Rt).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: runwayTex, roughness: .7, emissive: '#ffffff', emissiveMap: runwayTex, emissiveIntensity: .22 })); m.position.set(0, yb + .004 * Rt + .001, z * Rt); mesh.add(m);
+    for (let k = 0; k <= 14; k++) for (const s of [-1, 1]) lights.push((k / 14 - .5) * L * Rt, yb + .012 * Rt, (z + s * .062) * Rt);
+  }
+  box(1.02, .003, .36, 0, 0, .14, concrete);   // apron in front of the terminal
+  box(.05, .003, .2, -.56, 0, .4, tarmac); box(.05, .003, .2, .56, 0, .4, tarmac); box(1.17, .003, .05, 0, 0, .385, tarmac);   // taxiways out to the main runway
+  if (nr > 1) { box(.05, .003, .5, -.62, 0, -.3, tarmac); box(.05, .003, .5, .62, 0, -.3, tarmac); }
+  { const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(lights, 3));
+    mesh.add(new THREE.Points(lg, new THREE.PointsMaterial({ map: glowTex, color: '#fff4c8', size: .05 * Rt, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }))); }
+  // terminal: long hall with a glass front and a curved roof
+  const Lt = lerp(.42, .96, sf), tz = -.13, glass = new THREE.MeshStandardMaterial({ color: '#bfeaff', emissive: '#6fd0ff', emissiveIntensity: .9, roughness: .2, metalness: .3 }), white = std('#eef2f5', { emissive: '#8a98a6', emissiveIntensity: .3 });
+  box(Lt, .07, .15, 0, 0, tz, white); box(Lt * .97, .045, .012, 0, .012, tz + .078, glass); box(Lt * .97, .045, .012, 0, .012, tz - .078, glass);
+  { const m = new THREE.Mesh(new THREE.CylinderGeometry(.095 * Rt, .095 * Rt, Lt * 1.03 * Rt, 20, 1, false, 0, Math.PI).rotateZ(Math.PI / 2).rotateX(-Math.PI / 2), std('#dfe7ee', { flatShading: false, emissive: '#7d8b99', emissiveIntensity: .3, metalness: .2, roughness: .5 })); m.scale.y = .42; m.position.set(0, yb + .068 * Rt, tz * Rt); mesh.add(m); }
+  // airliners: fuselage along x (nose +x), swept wings, tail fin
+  const jetW = std('#f6f8fa', { flatShading: false, emissive: '#9aa7b4', emissiveIntensity: .35, roughness: .45 }), fin = std(it.color || (top ? '#e0a52a' : '#d8333a'), { emissive: it.color || (top ? '#7a5200' : '#7a1218'), emissiveIntensity: .5 }), eng = std('#5a6570');
+  const jet = s => { const g = new THREE.Group(), add = (geo, mat, x, y, z, ry = 0) => { const m = new THREE.Mesh(geo, mat); m.position.set(x * s, y * s, z * s); m.rotation.y = ry; g.add(m); return m; };
+    add(new THREE.CapsuleGeometry(.085 * s, .8 * s, 4, 10).rotateZ(Math.PI / 2), jetW, 0, .14, 0);
+    for (const sd of [-1, 1]) { add(new THREE.BoxGeometry(.2 * s, .022 * s, .52 * s), jetW, -.04 - .09, .12, sd * .3, sd * .42); add(new THREE.CylinderGeometry(.036 * s, .036 * s, .15 * s, 8).rotateZ(Math.PI / 2), eng, .03, .07, sd * .2); add(new THREE.BoxGeometry(.1 * s, .016 * s, .2 * s), jetW, -.44, .17, sd * .11, sd * .4); }
+    const fn = add(new THREE.BoxGeometry(.16 * s, .2 * s, .02 * s), fin, -.42, .3, 0); fn.geometry.translate(0, 0, 0); fn.rotation.z = .35;
+    return g; };
+  const JS = .17 * Rt, np = Math.round(lerp(2, 7, sf));
+  for (let k = 0; k < np; k++) { const j = jet(JS); j.position.set(((k + .5) / np - .5) * Lt * .96 * Rt, yb + .004 * Rt, (tz + .2) * Rt); j.rotation.y = Math.PI / 2; mesh.add(j);   // parked nose-in at the gates
+    box(.018, .018, .07, ((k + .5) / np - .5) * Lt * .96 + .03, .03, tz + .11, white); }   // jet bridges
+  // control tower: its height follows the value (`heightPow` compresses a wide range)
+  const HM = 1.0 * Rt, Ht = HM * Math.pow(it.value / MAXV, ep.heightPow || 1), tx = -(Lt / 2 + .13) * Rt, tzz = (tz - .02) * Rt, rs = .024 * Rt;
+  const cyl = (r1, r0, h, y, mat, seg = 16) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r0, h, seg), mat); m.position.set(tx, yb + y + h / 2, tzz); mesh.add(m); return m; };
+  cyl(rs * .8, rs * 1.25, Ht, 0, std('#e8edf1', { flatShading: false, emissive: '#8f9ba8', emissiveIntensity: .35 }));
+  const hc = .055 * Rt; cyl(rs * 2.5, rs * 1.3, hc * .5, Ht, white); cyl(rs * 2.7, rs * 2.2, hc, Ht + hc * .5, glass, 10); cyl(rs * .4, rs * 2.9, hc * .35, Ht + hc * 1.5, std('#39424d'), 10); cyl(rs * .12, rs * .12, hc * 1.1, Ht + hc * 1.85, std('#39424d'), 5);
+  const Hh = Ht + hc * 2.95, bea = sprite('#ff5a4a', .95); bea.position.set(tx, yb + Hh, tzz); bea.scale.setScalar(.11 * Rt); mesh.add(bea);
+  // one jet taking off from the main runway, over and over
+  const fly = jet(JS * 1.08); mesh.add(fly);
+  const tick = t => { const u = ((t * .2 + idx * .37) % 1), k = clamp((u - .5) / .5), x = lerp(-.62, 1.0, Math.pow(u, 1.5)), sc = clamp(u / .06) * clamp((1 - u) / .12);
+    fly.position.set(x * Rt, yb + .004 * Rt + Math.pow(k, 1.6) * .75 * Rt, .5 * Rt); fly.rotation.z = Math.min(.3, k * 1.6); fly.scale.setScalar(Math.max(.001, sc)); bea.material.opacity = (t * 1.2 + idx * .3) % 1 < .5 ? .95 : .15; };
+  const grp = new THREE.Group(); grp.add(mesh);
+  grp.add(new THREE.Mesh(new THREE.CylinderGeometry(Rd, Rd, GROUND + .004, 56, 1, true).translate(0, -(GROUND + .004) / 2, 0), new THREE.MeshStandardMaterial({ color: '#0e3d4a', roughness: .9 })));   // plinth down to sea level
+  grp.rotation.y = (it.rot || 0) * Math.PI / 180; grp.position.copy(P(it.lon, it.lat)).setY(GROUND + .004);
+  const pk = new THREE.Vector3(0, Hh, 0);
+  const dot = sprite(accent, 1); dot.position.copy(pk); dot.visible = false; grp.add(dot);
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(.006, .006, 1, 6).translate(0, .5, 0), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: .9, fog: false })); beam.position.copy(pk); beam.visible = false; grp.add(beam);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#8ff3ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending })); ring.position.y = .012; grp.add(ring);
+  const halo = sprite(it.rank === 1 ? '#ffcf70' : '#59c9ff', 0); halo.position.set(0, Hh * .55, 0); grp.add(halo);
+  const r2 = rng(idx * 31 + 8), NP = 140, pv = []; for (let k = 0; k < NP; k++) { const a = r2() * 6.28, sp = .25 + r2() * .9; pv.push([Math.cos(a) * sp, .5 + r2() * 1.6, Math.sin(a) * sp, r2()]); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
+  scene.add(grp);
+  return { it, grp, mesh, Hh, R: Rt * .8, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), stadium: Rt * .8, el: .5, lift: Rt * .5, solo: 1.2, tick };   // close neighbours hide while one is on screen
 }
 const mts = ep.items.map(buildMountain);
 // teaser beams (hook)

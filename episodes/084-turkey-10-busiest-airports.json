@@ -1,0 +1,162 @@
+{
+ "id": "084-turkey-10-busiest-airports",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "TÜRKİYE'S",
+  "10 BUSIEST",
+  "AIRPORTS"
+ ],
+ "series": "TÜRKİYE'S 10 BUSIEST AIRPORTS",
+ "unit": "",
+ "barMin": 0,
+ "heightPow": 0.4,
+ "hook": {
+  "say": "Turkey's ten busiest airports, ranked. Number seven is barely two years old!",
+  "cap": "Türkiye's ten busiest airports, ranked. Number seven is barely two years old!"
+ },
+ "outro": {
+  "say": "Which one was your first stop in Turkey? Comment below!",
+  "cap": "Which one was your first stop in Türkiye? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WAS YOUR FIRST STOP?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Gaziantep",
+   "sub": "GZT · GAZİANTEP",
+   "value": 3068220,
+   "lat": 36.9472,
+   "lon": 37.4787,
+   "style": "airport",
+   "fact": "Gateway to the baklava capital",
+   "say": "Number ten: Gah-zee-ahn-tep, gateway to Turkey's baklava capital. 3.1 million passengers.",
+   "cap": "Number ten: Gaziantep, gateway to Türkiye's baklava capital. 3.1 million passengers."
+  },
+  {
+   "rank": 9,
+   "name": "Trabzon",
+   "sub": "TZX · TRABZON",
+   "value": 3874640,
+   "lat": 40.9951,
+   "lon": 39.7897,
+   "style": "airport",
+   "fact": "Runway on the Black Sea shore",
+   "say": "Nine: Trab-zon, where the runway hugs the Black Sea shore. 3.9 million.",
+   "cap": "Nine: Trabzon, where the runway hugs the Black Sea shore. 3.9 million."
+  },
+  {
+   "rank": 8,
+   "name": "Milas–Bodrum",
+   "sub": "BJV · MUĞLA",
+   "value": 4357902,
+   "lat": 37.2506,
+   "lon": 27.6643,
+   "style": "airport",
+   "fact": "Door to the Aegean resorts",
+   "say": "Eight: Mee-lahs Bo-droom, the door to the Aegean resorts. 4.4 million.",
+   "cap": "Eight: Milas Bodrum, the door to the Aegean resorts. 4.4 million."
+  },
+  {
+   "rank": 7,
+   "name": "Çukurova",
+   "sub": "COV · MERSİN–ADANA",
+   "value": 5434070,
+   "lat": 36.8989,
+   "lon": 35.065,
+   "style": "airport",
+   "fact": "Opened in August 2024",
+   "say": "Seven: Choo-koo-ro-vah, which replaced Ah-dah-nah's old airport in 2024. 5.4 million.",
+   "cap": "Seven: Çukurova, which replaced Adana's old airport in 2024. 5.4 million."
+  },
+  {
+   "rank": 6,
+   "name": "Dalaman",
+   "sub": "DLM · MUĞLA",
+   "value": 5577142,
+   "lat": 36.7131,
+   "lon": 28.7925,
+   "style": "airport",
+   "fact": "For the Turquoise Coast",
+   "say": "Six: Dah-lah-mahn, for Fet-hee-yeh and the Turquoise Coast. 5.6 million.",
+   "cap": "Six: Dalaman, for Fethiye and the Turquoise Coast. 5.6 million."
+  },
+  {
+   "rank": 5,
+   "name": "İzmir Adnan Menderes",
+   "sub": "ADB · İZMİR",
+   "value": 12665660,
+   "lat": 38.2924,
+   "lon": 27.157,
+   "style": "airport",
+   "fact": "Hub of the Aegean",
+   "say": "Five: Iz-meer Ahd-nahn Men-deh-ress, hub of the Aegean. 12.7 million.",
+   "cap": "Five: İzmir Adnan Menderes, hub of the Aegean. 12.7 million."
+  },
+  {
+   "rank": 4,
+   "name": "Ankara Esenboğa",
+   "sub": "ESB · ANKARA",
+   "value": 13926680,
+   "lat": 40.1281,
+   "lon": 32.9951,
+   "style": "airport",
+   "fact": "The capital's airport",
+   "say": "Four: Ankara Ess-en-bo-ah, the capital's airport. 13.9 million.",
+   "cap": "Four: Ankara Esenboğa, the capital's airport. 13.9 million."
+  },
+  {
+   "rank": 3,
+   "name": "Antalya",
+   "sub": "AYT · ANTALYA",
+   "value": 39000177,
+   "lat": 36.8987,
+   "lon": 30.8005,
+   "style": "airport",
+   "fact": "8 in 10 on international flights",
+   "say": "Three: Ahn-tahl-yah. 39 million passengers, and 8 in 10 were on international flights.",
+   "cap": "Three: Antalya. 39 million passengers, and 8 in 10 were on international flights."
+  },
+  {
+   "rank": 2,
+   "name": "Sabiha Gökçen",
+   "sub": "SAW · İSTANBUL",
+   "value": 48407318,
+   "lat": 40.8986,
+   "lon": 29.3092,
+   "style": "airport",
+   "fact": "Named after a pioneering pilot",
+   "say": "Two: Istanbul's Sah-bee-hah Gurk-chen, named after a pioneering woman fighter pilot. 48.4 million.",
+   "cap": "Two: İstanbul's Sabiha Gökçen, named after a pioneering woman fighter pilot. 48.4 million."
+  },
+  {
+   "rank": 1,
+   "name": "İstanbul Airport",
+   "sub": "IST · İSTANBUL",
+   "value": 84513937,
+   "lat": 41.2753,
+   "lon": 28.7519,
+   "style": "airport",
+   "fact": "8th busiest on Earth",
+   "say": "And number one: Istanbul Airport! 84.5 million passengers, the eighth busiest on Earth.",
+   "cap": "And number one: İstanbul Airport! 84.5 million passengers, the eighth busiest on Earth."
+  }
+ ]
+}
