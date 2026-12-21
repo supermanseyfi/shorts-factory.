@@ -1,0 +1,169 @@
+{
+ "id": "085-usa-10-busiest-airports",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -125,
+   24.5,
+   -66.5,
+   49.5
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "AMERICA'S",
+  "10 BUSIEST",
+  "AIRPORTS"
+ ],
+ "series": "AMERICA'S 10 BUSIEST AIRPORTS",
+ "unit": "",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten busiest airports, ranked. Number ten just knocked Charlotte off the list!",
+  "cap": "America's ten busiest airports, ranked. Number ten just knocked Charlotte off the list!"
+ },
+ "outro": {
+  "say": "Which one have you been stuck in? Comment below!",
+  "cap": "Which one have you been stuck in? Comment below!"
+ },
+ "outroLines": [
+  "WHICH HAVE YOU BEEN STUCK IN?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "San Francisco",
+   "sub": "SFO · CALIFORNIA",
+   "value": 54532613,
+   "lat": 37.6213,
+   "lon": -122.379,
+   "style": "airport",
+   "fact": "New to the top 10",
+   "say": "Number ten: San Francisco, which just knocked out Charlotte. 54.5 million passengers.",
+   "cap": "Number ten: San Francisco, which just knocked out Charlotte. 54.5 million passengers."
+  },
+  {
+   "rank": 9,
+   "name": "Las Vegas Harry Reid",
+   "sub": "LAS · NEVADA",
+   "value": 55030375,
+   "lat": 36.084,
+   "lon": -115.1537,
+   "style": "airport",
+   "fact": "Minutes from the Strip",
+   "say": "Nine: Las Vegas, minutes from the Strip. 55 million.",
+   "cap": "Nine: Las Vegas, minutes from the Strip. 55 million."
+  },
+  {
+   "rank": 8,
+   "name": "Miami",
+   "sub": "MIA · FLORIDA",
+   "value": 55314661,
+   "lat": 25.7959,
+   "lon": -80.287,
+   "style": "airport",
+   "fact": "284,000 ahead of Las Vegas",
+   "say": "Eight: Miami, ahead of Las Vegas by just 284,000. 55.3 million.",
+   "cap": "Eight: Miami, ahead of Las Vegas by just 284,000. 55.3 million."
+  },
+  {
+   "rank": 7,
+   "name": "Orlando",
+   "sub": "MCO · FLORIDA",
+   "value": 57675573,
+   "lat": 28.4312,
+   "lon": -81.3081,
+   "style": "airport",
+   "fact": "The door to Disney World",
+   "say": "Seven: Orlando, the door to Disney World. 57.7 million.",
+   "cap": "Seven: Orlando, the door to Disney World. 57.7 million."
+  },
+  {
+   "rank": 6,
+   "name": "New York JFK",
+   "sub": "JFK · NEW YORK",
+   "value": 62629455,
+   "lat": 40.6413,
+   "lon": -73.7781,
+   "style": "airport",
+   "fact": "New York's busiest",
+   "say": "Six: JFK, New York's busiest. 62.6 million.",
+   "cap": "Six: JFK, New York's busiest. 62.6 million."
+  },
+  {
+   "rank": 5,
+   "name": "Los Angeles",
+   "sub": "LAX · CALIFORNIA",
+   "value": 73709594,
+   "lat": 33.9416,
+   "lon": -118.4085,
+   "style": "airport",
+   "fact": "Busiest on the West Coast",
+   "say": "Five: L.A.X., the busiest on the West Coast. 73.7 million.",
+   "cap": "Five: LAX, the busiest on the West Coast. 73.7 million."
+  },
+  {
+   "rank": 4,
+   "name": "Denver",
+   "sub": "DEN · COLORADO",
+   "value": 82427962,
+   "lat": 39.8561,
+   "lon": -104.6737,
+   "style": "airport",
+   "fact": "America's largest by land area",
+   "say": "Four: Denver, America's largest airport by land area. 82.4 million.",
+   "cap": "Four: Denver, America's largest airport by land area. 82.4 million."
+  },
+  {
+   "rank": 3,
+   "name": "Chicago O'Hare",
+   "sub": "ORD · ILLINOIS",
+   "value": 84856018,
+   "lat": 41.9742,
+   "lon": -87.9073,
+   "style": "airport",
+   "fact": "Most takeoffs and landings on Earth",
+   "say": "Three: Chicago O'Hare, with more takeoffs and landings than any airport on Earth. 84.9 million.",
+   "cap": "Three: Chicago O'Hare, with more takeoffs and landings than any airport on Earth. 84.9 million."
+  },
+  {
+   "rank": 2,
+   "name": "Dallas Fort Worth",
+   "sub": "DFW · TEXAS",
+   "value": 85660127,
+   "lat": 32.8998,
+   "lon": -97.0403,
+   "style": "airport",
+   "fact": "4th busiest in the world",
+   "say": "Two: Dallas Fort Worth, the fourth busiest in the world. 85.7 million.",
+   "cap": "Two: Dallas Fort Worth, the fourth busiest in the world. 85.7 million."
+  },
+  {
+   "rank": 1,
+   "name": "Atlanta",
+   "sub": "ATL · GEORGIA",
+   "value": 106302208,
+   "lat": 33.6407,
+   "lon": -84.4277,
+   "style": "airport",
+   "fact": "Busiest airport on Earth",
+   "say": "And number one: Atlanta! 106.3 million passengers, the busiest airport on Earth.",
+   "cap": "And number one: Atlanta! 106.3 million passengers, the busiest airport on Earth."
+  }
+ ]
+}
