@@ -1,0 +1,177 @@
+{
+ "id": "083-world-10-southernmost-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   50,
+   -30
+  ],
+  "highlight": [
+   "554",
+   "036",
+   "858",
+   "032",
+   "710",
+   "152",
+   "426",
+   "748",
+   "508",
+   "600"
+  ],
+  "scale": 0.25,
+  "frame": [
+   -150,
+   -50,
+   206,
+   -12
+  ],
+  "outro": "overview",
+  "adaptFog": true
+ },
+ "title": [
+  "THE WORLD'S",
+  "10 SOUTHERNMOST",
+  "CAPITALS"
+ ],
+ "series": "THE WORLD'S 10 SOUTHERNMOST CAPITALS",
+ "unit": "°S",
+ "barMin": 20,
+ "decimals": 2,
+ "hook": {
+  "say": "The world's ten southernmost capitals, ranked. None is as far from the equator as Rome!"
+ },
+ "outro": {
+  "say": "How far south have you been? Comment below!"
+ },
+ "outroLines": [
+  "HOW FAR SOUTH HAVE YOU BEEN?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Asunción",
+   "sub": "PARAGUAY",
+   "value": 25.27,
+   "lat": -25.2867,
+   "lon": -57.647,
+   "style": "city",
+   "fact": "Founded in 1537",
+   "say": "Number ten: Ah-soon-see-own, Paraguay, founded in 1537. 25.3 degrees south.",
+   "cap": "Number ten: Asunción, Paraguay, founded in 1537. 25.3 degrees south."
+  },
+  {
+   "rank": 9,
+   "name": "Maputo",
+   "sub": "MOZAMBIQUE",
+   "value": 25.97,
+   "lat": -25.9692,
+   "lon": 32.5732,
+   "style": "city",
+   "fact": "A port on the Indian Ocean",
+   "say": "Nine: Mah-poo-toe, Mozambique, a port on the Indian Ocean. 26 degrees.",
+   "cap": "Nine: Maputo, Mozambique, a port on the Indian Ocean. 26 degrees."
+  },
+  {
+   "rank": 8,
+   "name": "Mbabane",
+   "sub": "ESWATINI",
+   "value": 26.32,
+   "lat": -26.3054,
+   "lon": 31.1367,
+   "style": "city",
+   "fact": "1,200 m up in the hills",
+   "say": "Eight: Um-bah-bah-neh, Eswatini, 1,200 meters up in the hills. 26.3 degrees.",
+   "cap": "Eight: Mbabane, Eswatini, 1,200 meters up in the hills. 26.3 degrees."
+  },
+  {
+   "rank": 7,
+   "name": "Maseru",
+   "sub": "LESOTHO",
+   "value": 29.3,
+   "lat": -29.3151,
+   "lon": 27.4869,
+   "style": "city",
+   "fact": "Right on the South African border",
+   "say": "Seven: Mah-seh-roo, Lesotho, right on the South African border. 29.3 degrees.",
+   "cap": "Seven: Maseru, Lesotho, right on the South African border. 29.3 degrees."
+  },
+  {
+   "rank": 6,
+   "name": "Santiago",
+   "sub": "CHILE",
+   "value": 33.45,
+   "lat": -33.4489,
+   "lon": -70.6693,
+   "style": "city",
+   "fact": "At the foot of the Andes",
+   "say": "Six: Santiago, Chile, at the foot of the Andes. 33.5 degrees.",
+   "cap": "Six: Santiago, Chile, at the foot of the Andes. 33.5 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Cape Town",
+   "sub": "SOUTH AFRICA",
+   "value": 33.92,
+   "lat": -33.9249,
+   "lon": 18.4241,
+   "style": "city",
+   "fact": "One of South Africa's 3 capitals",
+   "say": "Five: Cape Town, one of South Africa's 3 capitals. 33.9 degrees.",
+   "cap": "Five: Cape Town, one of South Africa's 3 capitals. 33.9 degrees."
+  },
+  {
+   "rank": 4,
+   "name": "Buenos Aires",
+   "sub": "ARGENTINA",
+   "value": 34.6,
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "style": "city",
+   "fact": "On the Río de la Plata",
+   "say": "Four: Buenos Aires, Argentina, on the Rio de la Plata. 34.6 degrees.",
+   "cap": "Four: Buenos Aires, Argentina, on the Río de la Plata. 34.6 degrees."
+  },
+  {
+   "rank": 3,
+   "name": "Montevideo",
+   "sub": "URUGUAY",
+   "value": 34.88,
+   "lat": -34.9011,
+   "lon": -56.1645,
+   "style": "city",
+   "fact": "Across the water from Buenos Aires",
+   "say": "Three: Montevideo, Uruguay, across the water from Buenos Aires. 34.9 degrees.",
+   "cap": "Three: Montevideo, Uruguay, across the water from Buenos Aires. 34.9 degrees."
+  },
+  {
+   "rank": 2,
+   "name": "Canberra",
+   "sub": "AUSTRALIA",
+   "value": 35.3,
+   "lat": -35.2809,
+   "lon": 149.13,
+   "style": "city",
+   "fact": "Built from scratch as the capital",
+   "say": "Two: Canberra, Australia, built from scratch as the capital. 35.3 degrees.",
+   "cap": "Two: Canberra, Australia, built from scratch as the capital. 35.3 degrees."
+  },
+  {
+   "rank": 1,
+   "name": "Wellington",
+   "sub": "NEW ZEALAND",
+   "value": 41.28,
+   "lat": -41.2866,
+   "lon": 174.7756,
+   "style": "city",
+   "fact": "Nicknamed Windy Wellington",
+   "say": "And number one: Wellington, New Zealand! 41.3 degrees south, nicknamed Windy Wellington.",
+   "cap": "And number one: Wellington, New Zealand! 41.3 degrees south, nicknamed Windy Wellington."
+  }
+ ]
+}
