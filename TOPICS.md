@@ -154,4 +154,4 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 
 - [ ] The 10 southernmost cities with over a million people (Melbourne, Auckland, Buenos Aires, Montevideo, Cape Town, Sydney, Adelaide ...; needs one population definition; latitude, style: city)
 - [ ] The 10 capital cities closest to the equator (Quito 0.2° S, Kampala, São Tomé, Libreville, Singapore ...; latitude either side, style: city)
-- [ ] The 10 easternmost and westernmost US state capitals, or the 10 westernmost capitals of Europe (Reykjavík, Lisbon, Dublin ...; longitude, style: city)
+- [ ] The 10 easternmost and westernmost US state capitals, or the 10 westernmost capitals of Europe (Reykjavík, Lisbon, Dublin ...; longitude, style: city)- [ ] The 10 busiest airports in Türkiye by passengers (DHMİ 2025 figures; style: airport) — in progress 2026-12-21 19:26 UTC
