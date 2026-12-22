@@ -1,0 +1,182 @@
+{
+ "id": "087-new-zealand-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   173,
+   -43.5
+  ],
+  "highlight": [
+   "554"
+  ],
+  "scale": 2,
+  "detail": "data/coast-554.json",
+  "frame": [
+   156,
+   -54,
+   193,
+   -33
+  ],
+  "outro": "overview",
+  "adaptFog": true,
+  "flatIslands": 4
+ },
+ "title": [
+  "NEW ZEALAND'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "NEW ZEALAND'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "New Zealand's ten largest islands, ranked. Four of them have no people at all!",
+  "cap": "New Zealand's ten largest islands, ranked. Four of them have no people at all!"
+ },
+ "outro": {
+  "say": "How many did you know? Comment below!",
+  "cap": "How many did you know? Comment below!"
+ },
+ "outroLines": [
+  "HOW MANY DID YOU KNOW?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Adams Island",
+   "sub": "AUCKLAND ISLANDS · SUBANTARCTIC",
+   "value": 100,
+   "lat": -50.88,
+   "lon": 166.06,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Never invaded by introduced mammals",
+   "say": "Number ten: Adams Island, never invaded by introduced mammals. 100 square kilometers.",
+   "cap": "Number ten: Adams Island, never invaded by introduced mammals. 100 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Campbell Island",
+   "sub": "MOTU IHUPUKU · SUBANTARCTIC",
+   "value": 113,
+   "lat": -52.54,
+   "lon": 169.15,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the world's loneliest tree",
+   "say": "Nine: Campbell Island, home of the world's loneliest tree. 113.",
+   "cap": "Nine: Campbell Island, home of the world's loneliest tree. 113."
+  },
+  {
+   "rank": 8,
+   "name": "D'Urville Island",
+   "sub": "RANGITOTO KI TE TONGA · MARLBOROUGH",
+   "value": 150,
+   "lat": -40.818,
+   "lon": 173.87,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Largest island of the Marlborough Sounds",
+   "say": "Eight: Durr-vil Island, in the Marlborough Sounds. 150.",
+   "cap": "Eight: D'Urville Island, in the Marlborough Sounds. 150."
+  },
+  {
+   "rank": 7,
+   "name": "Resolution Island",
+   "sub": "FIORDLAND · SOUTH ISLAND",
+   "value": 209,
+   "lat": -45.678,
+   "lon": 166.636,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Named after Captain Cook's ship, 1773",
+   "say": "Seven: Resolution Island, named after Captain Cook's ship. 209.",
+   "cap": "Seven: Resolution Island, named after Captain Cook's ship. 209."
+  },
+  {
+   "rank": 6,
+   "name": "Great Barrier Island",
+   "sub": "AOTEA · HAURAKI GULF",
+   "value": 285,
+   "lat": -36.199,
+   "lon": 175.417,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Off-grid dark sky sanctuary",
+   "say": "Six: Great Barrier Island, an off-grid dark sky sanctuary. 285.",
+   "cap": "Six: Great Barrier Island, an off-grid dark sky sanctuary. 285."
+  },
+  {
+   "rank": 5,
+   "name": "Auckland Island",
+   "sub": "SUBANTARCTIC · 50° SOUTH",
+   "value": 443,
+   "lat": -50.72,
+   "lon": 166.1,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Uninhabited · 1,600 km from Auckland city",
+   "say": "Five: Auckland Island, nowhere near the city of Auckland. 443.",
+   "cap": "Five: Auckland Island, nowhere near the city of Auckland. 443."
+  },
+  {
+   "rank": 4,
+   "name": "Chatham Island",
+   "sub": "RĒKOHU · 800 KM EAST",
+   "value": 900,
+   "lat": -43.912,
+   "lon": 183.493,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Clocks run 45 minutes ahead",
+   "say": "Four: Chatham Island, 800 kilometers east, with clocks 45 minutes ahead. 900.",
+   "cap": "Four: Chatham Island, 800 kilometers east, with clocks 45 minutes ahead. 900."
+  },
+  {
+   "rank": 3,
+   "name": "Stewart Island",
+   "sub": "RAKIURA · FOVEAUX STRAIT",
+   "value": 1683,
+   "lat": -46.987,
+   "lon": 167.88,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "About 85% national park",
+   "say": "Three: Stewart Island, or Rah-kee-oo-rah, 85 percent national park. 1,683.",
+   "cap": "Three: Stewart Island, or Rakiura, 85 percent national park. 1,683."
+  },
+  {
+   "rank": 2,
+   "name": "North Island",
+   "sub": "TE IKA-A-MĀUI",
+   "value": 113729,
+   "lat": -38.003,
+   "lon": 175.957,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to 3 in 4 New Zealanders",
+   "say": "Two: the North Island, home to 3 in 4 New Zealanders. Almost 114,000.",
+   "cap": "Two: the North Island, home to 3 in 4 New Zealanders. Almost 114,000."
+  },
+  {
+   "rank": 1,
+   "name": "South Island",
+   "sub": "TE WAIPOUNAMU",
+   "value": 150437,
+   "lat": -43.586,
+   "lon": 171.2,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "12th largest island on Earth",
+   "say": "And number one: the South Island, twelfth largest island on Earth! Over 150,000 square kilometers.",
+   "cap": "And number one: the South Island, twelfth largest island on Earth! Over 150,000 square kilometers.",
+   "fit": 1.0
+  }
+ ]
+}

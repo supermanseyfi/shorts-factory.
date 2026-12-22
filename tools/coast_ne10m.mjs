@@ -15,7 +15,7 @@ for (const f of fc.features) {
   for (const p of polys) {
     const ring = p[0]; if (!ring.some(([x, y]) => x > box[0] && x < box[2] && y > box[1] && y < box[3])) continue;
     res[f.id].push(ring.map(([x, y]) => [+x.toFixed(4), +y.toFixed(4)]));
-    const a = area(ring); if (a > 300 && a < 7e5) console.log(f.properties.name.padEnd(18), a.toFixed(0).padStart(8), 'km2  centre', (ring.reduce((s, p) => s + p[0], 0) / ring.length).toFixed(2), (ring.reduce((s, p) => s + p[1], 0) / ring.length).toFixed(2), ring.length, 'pts');
+    const a = area(ring); if (a > (+process.env.MIN_KM2 || 300) && a < 7e5) console.log(f.properties.name.padEnd(18), a.toFixed(0).padStart(8), 'km2  centre', (ring.reduce((s, p) => s + p[0], 0) / ring.length).toFixed(2), (ring.reduce((s, p) => s + p[1], 0) / ring.length).toFixed(2), ring.length, 'pts');
   }
 }
 fs.writeFileSync(out, JSON.stringify(res)); console.log(Object.entries(res).map(([k, v]) => k + ': ' + v.length + ' rings').join(', '), '->', out);
