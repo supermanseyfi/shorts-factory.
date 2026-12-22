@@ -1,0 +1,178 @@
+{
+ "id": "088-europe-10-busiest-airports",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   11,
+   46.5
+  ],
+  "highlight": [
+   "826",
+   "792",
+   "250",
+   "528",
+   "724",
+   "276",
+   "380"
+  ],
+  "scale": 1,
+  "frame": [
+   -11,
+   35,
+   32,
+   57
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "EUROPE'S",
+  "10 BUSIEST",
+  "AIRPORTS"
+ ],
+ "series": "EUROPE'S 10 BUSIEST AIRPORTS",
+ "unit": "",
+ "barMin": 30000000,
+ "hook": {
+  "say": "Europe's ten busiest airports. Number one wins by just 44,000 passengers, and number nine is in Asia!",
+  "cap": "Europe's ten busiest airports. Number one wins by just 44,000 passengers, and number nine is in Asia!"
+ },
+ "outro": {
+  "say": "Will Istanbul take the crown this year? Comment below!",
+  "cap": "Will İstanbul take the crown this year? Comment below!"
+ },
+ "outroLines": [
+  "WILL İSTANBUL TAKE THE CROWN?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Munich",
+   "sub": "MUC · GERMANY",
+   "value": 43394442,
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "style": "airport",
+   "fact": "Germany's second busiest",
+   "say": "Number ten: Munich, Germany's second busiest. 43.4 million passengers.",
+   "cap": "Number ten: Munich, Germany's second busiest. 43.4 million passengers.",
+   "runways": 2
+  },
+  {
+   "rank": 9,
+   "name": "İstanbul Sabiha Gökçen",
+   "sub": "SAW · TÜRKİYE",
+   "value": 48407318,
+   "lat": 40.8986,
+   "lon": 29.3092,
+   "style": "airport",
+   "fact": "On İstanbul's Asian side · up 16.7%",
+   "say": "Nine: Sah-bee-hah Gurk-chen, on Istanbul's Asian side, the fastest growing of the ten. 48.4 million.",
+   "cap": "Nine: Sabiha Gökçen, on İstanbul's Asian side, the fastest growing of the ten. 48.4 million.",
+   "runways": 2
+  },
+  {
+   "rank": 8,
+   "name": "Rome Fiumicino",
+   "sub": "FCO · ITALY",
+   "value": 51306744,
+   "lat": 41.8003,
+   "lon": 12.2389,
+   "style": "airport",
+   "fact": "Past 50 million for the first time",
+   "say": "Eight: Rome Few-me-chee-no, past 50 million for the first time. 51.3 million.",
+   "cap": "Eight: Rome Fiumicino, past 50 million for the first time. 51.3 million."
+  },
+  {
+   "rank": 7,
+   "name": "Barcelona–El Prat",
+   "sub": "BCN · SPAIN",
+   "value": 57483036,
+   "lat": 41.2974,
+   "lon": 2.0833,
+   "style": "airport",
+   "fact": "A record year",
+   "say": "Seven: Barcelona, after a record year. 57.5 million.",
+   "cap": "Seven: Barcelona, after a record year. 57.5 million."
+  },
+  {
+   "rank": 6,
+   "name": "Frankfurt",
+   "sub": "FRA · GERMANY",
+   "value": 63189666,
+   "lat": 50.0379,
+   "lon": 8.5622,
+   "style": "airport",
+   "fact": "Germany's busiest",
+   "say": "Six: Frankfurt, Germany's busiest. 63.2 million.",
+   "cap": "Six: Frankfurt, Germany's busiest. 63.2 million."
+  },
+  {
+   "rank": 5,
+   "name": "Madrid–Barajas",
+   "sub": "MAD · SPAIN",
+   "value": 68179054,
+   "lat": 40.4983,
+   "lon": -3.5676,
+   "style": "airport",
+   "fact": "Spain's busiest",
+   "say": "Five: Madrid, Spain's busiest. 68.2 million.",
+   "cap": "Five: Madrid, Spain's busiest. 68.2 million."
+  },
+  {
+   "rank": 4,
+   "name": "Amsterdam Schiphol",
+   "sub": "AMS · NETHERLANDS",
+   "value": 68771592,
+   "lat": 52.3105,
+   "lon": 4.7683,
+   "style": "airport",
+   "fact": "600,000 ahead of Madrid",
+   "say": "Four: Amsterdam Skip-hole, ahead of Madrid by 600,000. 68.8 million.",
+   "cap": "Four: Amsterdam Schiphol, ahead of Madrid by 600,000. 68.8 million."
+  },
+  {
+   "rank": 3,
+   "name": "Paris Charles de Gaulle",
+   "sub": "CDG · FRANCE",
+   "value": 72029407,
+   "lat": 49.0097,
+   "lon": 2.5479,
+   "style": "airport",
+   "fact": "Busiest in the European Union",
+   "say": "Three: Paris Sharl duh Gohl, the busiest in the European Union. 72 million.",
+   "cap": "Three: Paris Charles de Gaulle, the busiest in the European Union. 72 million."
+  },
+  {
+   "rank": 2,
+   "name": "İstanbul",
+   "sub": "IST · TÜRKİYE",
+   "value": 84437710,
+   "lat": 41.2753,
+   "lon": 28.7519,
+   "style": "airport",
+   "fact": "Opened only in 2018",
+   "say": "Two: Istanbul, opened only in 2018. 84.4 million.",
+   "cap": "Two: İstanbul, opened only in 2018. 84.4 million."
+  },
+  {
+   "rank": 1,
+   "name": "London Heathrow",
+   "sub": "LHR · UNITED KINGDOM",
+   "value": 84482126,
+   "lat": 51.47,
+   "lon": -0.4543,
+   "style": "airport",
+   "fact": "Ahead by just 44,416 · two runways",
+   "say": "And number one: London Heathrow! 84.5 million passengers, with only two runways.",
+   "cap": "And number one: London Heathrow! 84.5 million passengers, with only two runways.",
+   "runways": 2
+  }
+ ]
+}
