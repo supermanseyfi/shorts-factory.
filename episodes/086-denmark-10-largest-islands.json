@@ -1,0 +1,180 @@
+{
+ "id": "086-denmark-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   11.5,
+   56.1
+  ],
+  "highlight": [
+   "208"
+  ],
+  "scale": 4,
+  "detail": "data/coast-208.json",
+  "frame": [
+   6.6,
+   54.2,
+   16.3,
+   58.1
+  ],
+  "outro": "overview",
+  "flatIslands": 4
+ },
+ "title": [
+  "DENMARK'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "DENMARK'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Denmark's ten largest islands, ranked. Number five lies closer to Sweden than to the rest of Denmark!",
+  "cap": "Denmark's ten largest islands, ranked. Number five lies closer to Sweden than to the rest of Denmark!"
+ },
+ "outro": {
+  "say": "Which Danish island would you visit first? Comment below!",
+  "cap": "Which Danish island would you visit first? Comment below!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Møn",
+   "sub": "BALTIC SEA · DENMARK",
+   "value": 218,
+   "lat": 54.98,
+   "lon": 12.3,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Chalk cliffs up to 128 m high",
+   "say": "Number ten: Mern, with chalk cliffs over 100 meters high. 218 square kilometers.",
+   "cap": "Number ten: Møn, with chalk cliffs over 100 meters high. 218 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Langeland",
+   "sub": "GREAT BELT · DENMARK",
+   "value": 284,
+   "lat": 54.93,
+   "lon": 10.77,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The \"long land\": 52 km long",
+   "say": "Nine: Lang-eh-lan, the long land, 52 kilometers long. 284.",
+   "cap": "Nine: Langeland, the long land, 52 kilometers long. 284."
+  },
+  {
+   "rank": 8,
+   "name": "Als",
+   "sub": "LITTLE BELT · DENMARK",
+   "value": 321,
+   "lat": 54.98,
+   "lon": 9.9,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Joined to Jutland by two bridges",
+   "say": "Eight: Alss, joined to Jutland by two bridges. 321.",
+   "cap": "Eight: Als, joined to Jutland by two bridges. 321."
+  },
+  {
+   "rank": 7,
+   "name": "Mors",
+   "sub": "LIMFJORD · DENMARK",
+   "value": 368,
+   "lat": 56.8,
+   "lon": 8.75,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Largest island in the Limfjord",
+   "say": "Seven: Morse, the largest island in the Lim-fiord. 368.",
+   "cap": "Seven: Mors, the largest island in the Limfjord. 368."
+  },
+  {
+   "rank": 6,
+   "name": "Falster",
+   "sub": "BALTIC SEA · DENMARK",
+   "value": 514,
+   "lat": 54.8,
+   "lon": 11.95,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Denmark's southernmost point",
+   "say": "Six: Falster, home to Denmark's southernmost point. 514.",
+   "cap": "Six: Falster, home to Denmark's southernmost point. 514."
+  },
+  {
+   "rank": 5,
+   "name": "Bornholm",
+   "sub": "BALTIC SEA · DENMARK",
+   "value": 588,
+   "lat": 55.13,
+   "lon": 14.92,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Nearer Sweden than the rest of Denmark",
+   "say": "Five: Bornholm, a granite island far out in the Baltic. 588.",
+   "cap": "Five: Bornholm, a granite island far out in the Baltic. 588."
+  },
+  {
+   "rank": 4,
+   "name": "Lolland",
+   "sub": "BALTIC SEA · DENMARK",
+   "value": 1243,
+   "lat": 54.798,
+   "lon": 11.427,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Nicknamed the pancake island",
+   "say": "Four: Lolland, so flat it's called the pancake island. 1,243.",
+   "cap": "Four: Lolland, so flat it's called the pancake island. 1,243."
+  },
+  {
+   "rank": 3,
+   "name": "Funen",
+   "sub": "FYN · DENMARK",
+   "value": 2985,
+   "lat": 55.315,
+   "lon": 10.35,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Birthplace of Hans Christian Andersen",
+   "say": "Three: Few-nen, birthplace of Hans Christian Andersen. 2,985.",
+   "cap": "Three: Funen, birthplace of Hans Christian Andersen. 2,985."
+  },
+  {
+   "rank": 2,
+   "name": "Vendsyssel-Thy",
+   "sub": "NORTH JUTLAND · DENMARK",
+   "value": 4685,
+   "lat": 57.159,
+   "lon": 9.946,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Mainland until a storm in 1825",
+   "say": "Two: Vensoosel-Too, mainland until a storm in 1825. 4,685.",
+   "cap": "Two: Vendsyssel-Thy, mainland until a storm in 1825. 4,685."
+  },
+  {
+   "rank": 1,
+   "name": "Zealand",
+   "sub": "SJÆLLAND · DENMARK",
+   "value": 7031,
+   "lat": 55.554,
+   "lon": 11.7,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to Copenhagen",
+   "say": "And number one: Zealand, home to Copenhagen and 4 in 10 Danes! 7,031 square kilometers.",
+   "cap": "And number one: Zealand, home to Copenhagen and 4 in 10 Danes! 7,031 square kilometers."
+  }
+ ]
+}
