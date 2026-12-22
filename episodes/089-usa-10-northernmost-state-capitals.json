@@ -1,0 +1,167 @@
+{
+ "id": "089-usa-10-northernmost-state-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -100,
+   48
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 1,
+  "frame": [
+   -150,
+   36,
+   -54,
+   62
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S",
+  "10 NORTHERNMOST",
+  "STATE CAPITALS"
+ ],
+ "series": "AMERICA'S 10 NORTHERNMOST STATE CAPITALS",
+ "unit": "°N",
+ "barMin": 40,
+ "decimals": 2,
+ "hook": {
+  "say": "America's ten northernmost state capitals, ranked. Nine of them are further north than Toronto!"
+ },
+ "outro": {
+  "say": "How far north is your state capital? Comment below!"
+ },
+ "outroLines": [
+  "HOW FAR NORTH IS YOUR CAPITAL?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Boise",
+   "sub": "IDAHO",
+   "value": 43.62,
+   "lat": 43.615,
+   "lon": -116.2023,
+   "style": "city",
+   "fact": "Just ahead of Concord, New Hampshire",
+   "say": "Number ten: Boy-see, Idaho, just ahead of Concord, New Hampshire. 43.6 degrees north.",
+   "cap": "Number ten: Boise, Idaho, just ahead of Concord, New Hampshire. 43.6 degrees north."
+  },
+  {
+   "rank": 9,
+   "name": "Montpelier",
+   "sub": "VERMONT",
+   "value": 44.26,
+   "lat": 44.2601,
+   "lon": -72.5754,
+   "style": "city",
+   "fact": "America's smallest state capital",
+   "say": "Nine: Mont-peel-yer, Vermont, America's smallest state capital. 44.3 degrees.",
+   "cap": "Nine: Montpelier, Vermont, America's smallest state capital. 44.3 degrees."
+  },
+  {
+   "rank": 8,
+   "name": "Augusta",
+   "sub": "MAINE",
+   "value": 44.31,
+   "lat": 44.3106,
+   "lon": -69.7795,
+   "style": "city",
+   "fact": "The easternmost state capital",
+   "say": "Eight: Augusta, Maine, the easternmost state capital. 44.3 degrees.",
+   "cap": "Eight: Augusta, Maine, the easternmost state capital. 44.3 degrees."
+  },
+  {
+   "rank": 7,
+   "name": "Pierre",
+   "sub": "SOUTH DAKOTA",
+   "value": 44.37,
+   "lat": 44.3683,
+   "lon": -100.351,
+   "style": "city",
+   "fact": "On the Missouri River",
+   "say": "Seven: Peer, South Dakota, on the Missouri River. 44.4 degrees.",
+   "cap": "Seven: Pierre, South Dakota, on the Missouri River. 44.4 degrees."
+  },
+  {
+   "rank": 6,
+   "name": "Salem",
+   "sub": "OREGON",
+   "value": 44.94,
+   "lat": 44.9429,
+   "lon": -123.0351,
+   "style": "city",
+   "fact": "Almost halfway to the North Pole",
+   "say": "Six: Salem, Oregon, almost exactly halfway to the North Pole. 44.9 degrees.",
+   "cap": "Six: Salem, Oregon, almost exactly halfway to the North Pole. 44.9 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Saint Paul",
+   "sub": "MINNESOTA",
+   "value": 44.95,
+   "lat": 44.9537,
+   "lon": -93.09,
+   "style": "city",
+   "fact": "Beats Salem by about a mile",
+   "say": "Five: Saint Paul, Minnesota, which beats Salem by about a mile. 44.95 degrees.",
+   "cap": "Five: Saint Paul, Minnesota, which beats Salem by about a mile. 44.95 degrees."
+  },
+  {
+   "rank": 4,
+   "name": "Helena",
+   "sub": "MONTANA",
+   "value": 46.59,
+   "lat": 46.5891,
+   "lon": -112.0391,
+   "style": "city",
+   "fact": "Born in an 1864 gold rush",
+   "say": "Four: Hellenna, Montana, born in a gold rush. 46.6 degrees.",
+   "cap": "Four: Helena, Montana, born in a gold rush. 46.6 degrees."
+  },
+  {
+   "rank": 3,
+   "name": "Bismarck",
+   "sub": "NORTH DAKOTA",
+   "value": 46.81,
+   "lat": 46.8083,
+   "lon": -100.7837,
+   "style": "city",
+   "fact": "Named after Germany's chancellor",
+   "say": "Three: Bismarck, North Dakota, named after Germany's chancellor. 46.8 degrees.",
+   "cap": "Three: Bismarck, North Dakota, named after Germany's chancellor. 46.8 degrees."
+  },
+  {
+   "rank": 2,
+   "name": "Olympia",
+   "sub": "WASHINGTON",
+   "value": 47.04,
+   "lat": 47.0379,
+   "lon": -122.9007,
+   "style": "city",
+   "fact": "At the southern tip of Puget Sound",
+   "say": "Two: Olympia, Washington, at the southern tip of Puget Sound. 47 degrees.",
+   "cap": "Two: Olympia, Washington, at the southern tip of Puget Sound. 47 degrees."
+  },
+  {
+   "rank": 1,
+   "name": "Juneau",
+   "sub": "ALASKA",
+   "value": 58.3,
+   "lat": 58.3019,
+   "lon": -134.4197,
+   "style": "city",
+   "fact": "No road leads in or out",
+   "say": "And number one: Juneau, Alaska! 58.3 degrees north, and no road leads in or out.",
+   "cap": "And number one: Juneau, Alaska! 58.3 degrees north, and no road leads in or out."
+  }
+ ]
+}
