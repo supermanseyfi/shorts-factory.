@@ -198,7 +198,7 @@ function buildColumn(it, idx) {   // generic 3D bar for non-mountain rankings (c
   const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending })); grp.add(pts);
   scene.add(grp);
-  return { it, grp, mesh, Hh, R: R * 3.2, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone() };
+  return { it, grp, mesh, Hh, R: R * 3.2, pk, dot, beam, ring, halo, clouds: [], pts, pv, base: grp.position.clone(), solo: ep.solo };   // episode-level `solo` (map units): columns closer than that hide while one is on screen
 }
 
 const pitchTex = (() => { const c = document.createElement('canvas'); c.width = 420; c.height = 272; const x = c.getContext('2d');

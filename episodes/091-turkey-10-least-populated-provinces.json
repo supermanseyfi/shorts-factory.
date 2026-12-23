@@ -1,0 +1,161 @@
+{
+ "id": "091-turkey-10-least-populated-provinces",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "LEAST POPULATED",
+  "PROVINCES"
+ ],
+ "series": "TÜRKİYE'S 10 LEAST POPULATED PROVINCES",
+ "unit": "",
+ "barMin": 0,
+ "hook": {
+  "say": "Turkey's ten least populated provinces, ranked. Istanbul has 190 times more people than number one!",
+  "cap": "Türkiye's ten least populated provinces, ranked. İstanbul has 190 times more people than number one!"
+ },
+ "outro": {
+  "say": "Have you been to any of them? Comment below!"
+ },
+ "outroLines": [
+  "HAVE YOU BEEN TO ANY?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Sinop",
+   "sub": "BLACK SEA REGION",
+   "value": 225848,
+   "lat": 42.03,
+   "lon": 35.15,
+   "style": "column",
+   "fact": "Türkiye's northernmost point",
+   "say": "Number ten: See-nohp, Turkey's northernmost point. 226,000 people.",
+   "cap": "Number ten: Sinop, Türkiye's northernmost point. 226,000 people."
+  },
+  {
+   "rank": 9,
+   "name": "Bartın",
+   "sub": "BLACK SEA REGION",
+   "value": 206663,
+   "lat": 41.64,
+   "lon": 32.34,
+   "style": "column",
+   "fact": "Home of the harbor town Amasra",
+   "say": "Nine: Bar-tun, home of the harbor town Ah-mahs-rah. 207,000.",
+   "cap": "Nine: Bartın, home of the harbor town Amasra. 207,000."
+  },
+  {
+   "rank": 8,
+   "name": "Iğdır",
+   "sub": "EASTERN ANATOLIA",
+   "value": 205071,
+   "lat": 39.92,
+   "lon": 44.05,
+   "style": "column",
+   "fact": "At the foot of Mount Ararat",
+   "say": "Eight: Uh-dirr, at the foot of Mount Ararat. 205,000.",
+   "cap": "Eight: Iğdır, at the foot of Mount Ararat. 205,000."
+  },
+  {
+   "rank": 7,
+   "name": "Çankırı",
+   "sub": "CENTRAL ANATOLIA",
+   "value": 200549,
+   "lat": 40.6,
+   "lon": 33.62,
+   "style": "column",
+   "fact": "Famous for its salt cave",
+   "say": "Seven: Chahn-kuh-ruh, famous for its giant salt cave. Just over 200,000.",
+   "cap": "Seven: Çankırı, famous for its giant salt cave. Just over 200,000."
+  },
+  {
+   "rank": 6,
+   "name": "Artvin",
+   "sub": "BLACK SEA REGION",
+   "value": 167531,
+   "lat": 41.18,
+   "lon": 41.82,
+   "style": "column",
+   "fact": "Home of Türkiye's tallest dam",
+   "say": "Six: Art-veen, steep green mountains and Turkey's tallest dam. 168,000.",
+   "cap": "Six: Artvin, steep green mountains and Türkiye's tallest dam. 168,000."
+  },
+  {
+   "rank": 5,
+   "name": "Kilis",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 157363,
+   "lat": 36.72,
+   "lon": 37.12,
+   "style": "column",
+   "fact": "On the Syrian border",
+   "say": "Five: Kiliss, a small province on the Syrian border. 157,000.",
+   "cap": "Five: Kilis, a small province on the Syrian border. 157,000."
+  },
+  {
+   "rank": 4,
+   "name": "Gümüşhane",
+   "sub": "BLACK SEA REGION",
+   "value": 138807,
+   "lat": 40.46,
+   "lon": 39.48,
+   "style": "column",
+   "fact": "Its name means silver house",
+   "say": "Four: Goo-moosh-hah-nay. Its name means silver house. 139,000.",
+   "cap": "Four: Gümüşhane. Its name means silver house. 139,000."
+  },
+  {
+   "rank": 3,
+   "name": "Ardahan",
+   "sub": "EASTERN ANATOLIA",
+   "value": 90392,
+   "lat": 41.11,
+   "lon": 42.7,
+   "style": "column",
+   "fact": "Where Lake Çıldır freezes over",
+   "say": "Three: Ar-dah-hahn, where a whole lake freezes every winter. Just 90,000.",
+   "cap": "Three: Ardahan, where a whole lake freezes every winter. Just 90,000."
+  },
+  {
+   "rank": 2,
+   "name": "Tunceli",
+   "sub": "EASTERN ANATOLIA",
+   "value": 85083,
+   "lat": 39.11,
+   "lon": 39.55,
+   "style": "column",
+   "fact": "Only 11 people per km²",
+   "say": "Two: Toonjelly, the emptiest province: only 11 people per square kilometer. 85,000.",
+   "cap": "Two: Tunceli, the emptiest province: only 11 people per square kilometer. 85,000."
+  },
+  {
+   "rank": 1,
+   "name": "Bayburt",
+   "sub": "BLACK SEA REGION",
+   "value": 82836,
+   "lat": 40.26,
+   "lon": 40.23,
+   "style": "column",
+   "fact": "İstanbul has 190 times more",
+   "say": "And number one: Bye-burt! Only 82,836 people. Istanbul has 190 times more.",
+   "cap": "And number one: Bayburt! Only 82,836 people. İstanbul has 190 times more."
+  }
+ ],
+ "solo": 2
+}
