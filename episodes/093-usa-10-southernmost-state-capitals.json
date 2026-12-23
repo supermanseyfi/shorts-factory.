@@ -1,0 +1,168 @@
+{
+ "id": "093-usa-10-southernmost-state-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -118,
+   30
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 1,
+  "frame": [
+   -176,
+   12,
+   -62,
+   46
+  ],
+  "outro": "overview",
+  "flatIslands": 3
+ },
+ "title": [
+  "AMERICA'S",
+  "10 SOUTHERNMOST",
+  "STATE CAPITALS"
+ ],
+ "series": "AMERICA'S 10 SOUTHERNMOST STATE CAPITALS",
+ "unit": "°N",
+ "barMin": 15,
+ "decimals": 2,
+ "hook": {
+  "say": "America's ten southernmost state capitals, ranked. All ten are south of Africa's northern tip!"
+ },
+ "outro": {
+  "say": "How far south is your state capital? Comment below!"
+ },
+ "outroLines": [
+  "HOW FAR SOUTH IS YOUR CAPITAL?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Little Rock",
+   "sub": "ARKANSAS",
+   "value": 34.74,
+   "lat": 34.7361,
+   "lon": -92.3311,
+   "style": "city",
+   "fact": "Just ahead of Oklahoma City",
+   "say": "Number ten: Little Rock, Arkansas, just ahead of Oklahoma City. 34.7 degrees north.",
+   "cap": "Number ten: Little Rock, Arkansas, just ahead of Oklahoma City. 34.7 degrees north."
+  },
+  {
+   "rank": 9,
+   "name": "Columbia",
+   "sub": "SOUTH CAROLINA",
+   "value": 34.0,
+   "lat": 34.0007,
+   "lon": -81.0348,
+   "style": "city",
+   "fact": "Right on the 34th parallel",
+   "say": "Nine: Columbia, South Carolina, right on the 34th parallel. 34 degrees.",
+   "cap": "Nine: Columbia, South Carolina, right on the 34th parallel. 34 degrees."
+  },
+  {
+   "rank": 8,
+   "name": "Atlanta",
+   "sub": "GEORGIA",
+   "value": 33.75,
+   "lat": 33.749,
+   "lon": -84.388,
+   "style": "city",
+   "fact": "About level with Casablanca",
+   "say": "Eight: Atlanta, Georgia, about level with Casablanca, Morocco. 33.7 degrees.",
+   "cap": "Eight: Atlanta, Georgia, about level with Casablanca, Morocco. 33.7 degrees."
+  },
+  {
+   "rank": 7,
+   "name": "Phoenix",
+   "sub": "ARIZONA",
+   "value": 33.45,
+   "lat": 33.4484,
+   "lon": -112.074,
+   "style": "city",
+   "fact": "America's biggest state capital",
+   "say": "Seven: Phoenix, Arizona, America's biggest state capital. 33.4 degrees.",
+   "cap": "Seven: Phoenix, Arizona, America's biggest state capital. 33.4 degrees."
+  },
+  {
+   "rank": 6,
+   "name": "Montgomery",
+   "sub": "ALABAMA",
+   "value": 32.37,
+   "lat": 32.3668,
+   "lon": -86.3,
+   "style": "city",
+   "fact": "On the Alabama River",
+   "say": "Six: Montgomery, Alabama, on the Alabama River. 32.4 degrees.",
+   "cap": "Six: Montgomery, Alabama, on the Alabama River. 32.4 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Jackson",
+   "sub": "MISSISSIPPI",
+   "value": 32.3,
+   "lat": 32.2988,
+   "lon": -90.1848,
+   "style": "city",
+   "fact": "Beats Montgomery by a few miles",
+   "say": "Five: Jackson, Mississippi, beating Montgomery by a few miles. 32.3 degrees.",
+   "cap": "Five: Jackson, Mississippi, beating Montgomery by a few miles. 32.3 degrees."
+  },
+  {
+   "rank": 4,
+   "name": "Baton Rouge",
+   "sub": "LOUISIANA",
+   "value": 30.45,
+   "lat": 30.4475,
+   "lon": -91.1786,
+   "style": "city",
+   "fact": "French for red stick",
+   "say": "Four: Baton Rouge, Louisiana, French for red stick. 30.45 degrees.",
+   "cap": "Four: Baton Rouge, Louisiana, French for red stick. 30.45 degrees."
+  },
+  {
+   "rank": 3,
+   "name": "Tallahassee",
+   "sub": "FLORIDA",
+   "value": 30.44,
+   "lat": 30.4383,
+   "lon": -84.2807,
+   "style": "city",
+   "fact": "Beats Baton Rouge by under a mile",
+   "say": "Three: Tallahassee, Florida, beating Baton Rouge by under a mile. 30.44 degrees.",
+   "cap": "Three: Tallahassee, Florida, beating Baton Rouge by under a mile. 30.44 degrees."
+  },
+  {
+   "rank": 2,
+   "name": "Austin",
+   "sub": "TEXAS",
+   "value": 30.27,
+   "lat": 30.2672,
+   "lon": -97.7431,
+   "style": "city",
+   "fact": "Almost level with Cairo, Egypt",
+   "say": "Two: Austin, Texas, almost level with Cairo, Egypt. 30.3 degrees.",
+   "cap": "Two: Austin, Texas, almost level with Cairo, Egypt. 30.3 degrees."
+  },
+  {
+   "rank": 1,
+   "name": "Honolulu",
+   "sub": "HAWAII",
+   "value": 21.31,
+   "lat": 21.3069,
+   "lon": -157.8583,
+   "style": "city",
+   "fact": "The only capital in the tropics",
+   "say": "And number one: Honolulu, Hawaii! 21.3 degrees north, the only state capital in the tropics.",
+   "cap": "And number one: Honolulu, Hawaii! 21.3 degrees north, the only state capital in the tropics."
+  }
+ ]
+}
