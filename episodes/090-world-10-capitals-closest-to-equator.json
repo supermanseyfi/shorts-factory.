@@ -1,0 +1,177 @@
+{
+ "id": "090-world-10-capitals-closest-to-equator",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   47,
+   0
+  ],
+  "highlight": [
+   "646",
+   "226",
+   "296",
+   "404",
+   "702",
+   "520",
+   "266",
+   "678",
+   "800",
+   "218"
+  ],
+  "scale": 0.25,
+  "frame": [
+   -95,
+   -24,
+   190,
+   24
+  ],
+  "outro": "overview",
+  "adaptFog": true
+ },
+ "title": [
+  "THE 10 CAPITALS",
+  "CLOSEST TO",
+  "THE EQUATOR"
+ ],
+ "series": "THE 10 CAPITALS CLOSEST TO THE EQUATOR",
+ "unit": "°",
+ "barMin": 0,
+ "decimals": 2,
+ "hook": {
+  "say": "The ten capitals closest to the equator, ranked. Number nine became a capital in 2026!"
+ },
+ "outro": {
+  "say": "Ever crossed the equator? Comment below!"
+ },
+ "outroLines": [
+  "EVER CROSSED THE EQUATOR?",
+  "COMMENT BELOW"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Kigali",
+   "sub": "RWANDA",
+   "value": 1.93,
+   "lat": -1.9441,
+   "lon": 30.0619,
+   "style": "city",
+   "fact": "Land of a thousand hills · south",
+   "say": "Number ten: Kih-gah-lee, Rwanda, land of a thousand hills. 1.9 degrees south.",
+   "cap": "Number ten: Kigali, Rwanda, land of a thousand hills. 1.9 degrees south."
+  },
+  {
+   "rank": 9,
+   "name": "Ciudad de la Paz",
+   "sub": "EQUATORIAL GUINEA",
+   "value": 1.59,
+   "lat": 1.5889,
+   "lon": 10.8225,
+   "style": "city",
+   "fact": "Capital since January 2026 · north",
+   "say": "Nine: See-oo-dahd deh lah Pahss, Equatorial Guinea, the capital since January 2026. 1.6 degrees north.",
+   "cap": "Nine: Ciudad de la Paz, Equatorial Guinea, the capital since January 2026. 1.6 degrees north."
+  },
+  {
+   "rank": 8,
+   "name": "South Tarawa",
+   "sub": "KIRIBATI",
+   "value": 1.43,
+   "lat": 1.35,
+   "lon": 173.0,
+   "style": "city",
+   "fact": "A coral atoll 3 m high · north",
+   "say": "Eight: South Tah-rah-wah, Kiribass, a coral atoll 3 meters high. 1.4 degrees north.",
+   "cap": "Eight: South Tarawa, Kiribati, a coral atoll 3 meters high. 1.4 degrees north."
+  },
+  {
+   "rank": 7,
+   "name": "Nairobi",
+   "sub": "KENYA",
+   "value": 1.28,
+   "lat": -1.2864,
+   "lon": 36.8172,
+   "style": "city",
+   "fact": "A national park in the city · south",
+   "say": "Seven: Nairobi, Kenya, with a national park in the city. 1.28 degrees south.",
+   "cap": "Seven: Nairobi, Kenya, with a national park in the city. 1.28 degrees south."
+  },
+  {
+   "rank": 6,
+   "name": "Singapore",
+   "sub": "SINGAPORE",
+   "value": 1.28,
+   "lat": 1.2903,
+   "lon": 103.852,
+   "style": "city",
+   "fact": "A virtual tie with Nairobi · north",
+   "say": "Six: Singapore, a virtual tie with Nairobi, but north. 1.28 degrees.",
+   "cap": "Six: Singapore, a virtual tie with Nairobi, but north. 1.28 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Yaren",
+   "sub": "NAURU",
+   "value": 0.53,
+   "lat": -0.5477,
+   "lon": 166.9209,
+   "style": "city",
+   "fact": "Nauru has no official capital · south",
+   "say": "Five: Yah-ren, Nah-oo-roo, which has no official capital. 0.5 degrees south.",
+   "cap": "Five: Yaren, Nauru, which has no official capital. 0.5 degrees south."
+  },
+  {
+   "rank": 4,
+   "name": "Libreville",
+   "sub": "GABON",
+   "value": 0.38,
+   "lat": 0.3901,
+   "lon": 9.4544,
+   "style": "city",
+   "fact": "Its name means free town · north",
+   "say": "Four: Lee-bruh-veel, Gah-bone, whose name means free town. 0.4 degrees north.",
+   "cap": "Four: Libreville, Gabon, whose name means free town. 0.4 degrees north."
+  },
+  {
+   "rank": 3,
+   "name": "São Tomé",
+   "sub": "SÃO TOMÉ AND PRÍNCIPE",
+   "value": 0.33,
+   "lat": 0.3365,
+   "lon": 6.7273,
+   "style": "city",
+   "fact": "Africa's 2nd smallest country · north",
+   "say": "Three: Sao Toe-may, in Africa's second smallest country. 0.33 degrees north.",
+   "cap": "Three: São Tomé, in Africa's second smallest country. 0.33 degrees north."
+  },
+  {
+   "rank": 2,
+   "name": "Kampala",
+   "sub": "UGANDA",
+   "value": 0.3,
+   "lat": 0.3136,
+   "lon": 32.5811,
+   "style": "city",
+   "fact": "Built on 7 hills · north",
+   "say": "Two: Kampala, Uganda, built on 7 hills. 0.3 degrees north.",
+   "cap": "Two: Kampala, Uganda, built on 7 hills. 0.3 degrees north."
+  },
+  {
+   "rank": 1,
+   "name": "Quito",
+   "sub": "ECUADOR",
+   "value": 0.25,
+   "lat": -0.22,
+   "lon": -78.5125,
+   "style": "city",
+   "fact": "2,850 m up in the Andes · south",
+   "say": "And number one: Kee-toe, Ecuador! A quarter of a degree south, 2,850 meters up in the Andes.",
+   "cap": "And number one: Quito, Ecuador! A quarter of a degree south, 2,850 meters up in the Andes."
+  }
+ ]
+}
