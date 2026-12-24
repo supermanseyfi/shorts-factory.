@@ -1,0 +1,169 @@
+{
+ "id": "096-usa-10-least-populated-states",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -112,
+   46
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.8,
+  "frame": [
+   -168,
+   25,
+   -66,
+   71
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S 10",
+  "LEAST POPULATED",
+  "STATES"
+ ],
+ "series": "AMERICA'S 10 LEAST POPULATED STATES",
+ "unit": "",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten least populated states, ranked. California has 66 times more people than number one!"
+ },
+ "outro": {
+  "say": "Is your state on the list? Comment below! Subscribe: small states, big rankings!",
+  "cap": "Is your state on the list? Comment below! Subscribe: small states, big rankings!"
+ },
+ "outroLines": [
+  "IS YOUR STATE ON THE LIST?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "New Hampshire",
+   "sub": "NEW ENGLAND",
+   "value": 1419137,
+   "lat": 43.7,
+   "lon": -71.6,
+   "style": "column",
+   "fact": "Home of windy Mount Washington",
+   "say": "Number ten: New Hampshire, home of Mount Washington and its record winds. 1.42 million people.",
+   "cap": "Number ten: New Hampshire, home of Mount Washington and its record winds. 1.42 million people."
+  },
+  {
+   "rank": 9,
+   "name": "Maine",
+   "sub": "NEW ENGLAND",
+   "value": 1414313,
+   "lat": 45.3,
+   "lon": -69.2,
+   "style": "column",
+   "fact": "The most forested state",
+   "say": "Nine: Maine, the most forested state in America. 1.41 million.",
+   "cap": "Nine: Maine, the most forested state in America. 1.41 million."
+  },
+  {
+   "rank": 8,
+   "name": "Montana",
+   "sub": "MOUNTAIN WEST",
+   "value": 1149584,
+   "lat": 47.0,
+   "lon": -109.6,
+   "style": "column",
+   "fact": "More cattle than people",
+   "say": "Eight: Montana, where cattle outnumber people. 1.15 million.",
+   "cap": "Eight: Montana, where cattle outnumber people. 1.15 million."
+  },
+  {
+   "rank": 7,
+   "name": "Rhode Island",
+   "sub": "NEW ENGLAND",
+   "value": 1116098,
+   "lat": 41.7,
+   "lon": -71.5,
+   "style": "column",
+   "fact": "The smallest state by area",
+   "say": "Seven: Rhode Island, the smallest state by area. 1.12 million.",
+   "cap": "Seven: Rhode Island, the smallest state by area. 1.12 million."
+  },
+  {
+   "rank": 6,
+   "name": "Delaware",
+   "sub": "MID-ATLANTIC",
+   "value": 1069295,
+   "lat": 39.0,
+   "lon": -75.5,
+   "style": "column",
+   "fact": "The very first state",
+   "say": "Six: Delaware, the very first state. 1.07 million.",
+   "cap": "Six: Delaware, the very first state. 1.07 million."
+  },
+  {
+   "rank": 5,
+   "name": "South Dakota",
+   "sub": "GREAT PLAINS",
+   "value": 941493,
+   "lat": 44.4,
+   "lon": -100.2,
+   "style": "column",
+   "fact": "Home of Mount Rushmore",
+   "say": "Five: South Dakota, home of Mount Rushmore. 941,000.",
+   "cap": "Five: South Dakota, home of Mount Rushmore. 941,000."
+  },
+  {
+   "rank": 4,
+   "name": "North Dakota",
+   "sub": "GREAT PLAINS",
+   "value": 801444,
+   "lat": 47.5,
+   "lon": -100.5,
+   "style": "column",
+   "fact": "America's top honey producer",
+   "say": "Four: North Dakota, America's top honey producer. 801,000.",
+   "cap": "Four: North Dakota, America's top honey producer. 801,000."
+  },
+  {
+   "rank": 3,
+   "name": "Alaska",
+   "sub": "THE LAST FRONTIER",
+   "value": 734384,
+   "lat": 64.0,
+   "lon": -152.0,
+   "style": "column",
+   "fact": "The largest state by far",
+   "say": "Three: Alaska, the largest state by far, with only 734,000 people.",
+   "cap": "Three: Alaska, the largest state by far, with only 734,000 people."
+  },
+  {
+   "rank": 2,
+   "name": "Vermont",
+   "sub": "NEW ENGLAND",
+   "value": 641312,
+   "lat": 44.0,
+   "lon": -72.7,
+   "style": "column",
+   "fact": "Lost 2,900 people in a year",
+   "say": "Two: Vermont. It lost 2,900 people in a year. 641,000.",
+   "cap": "Two: Vermont. It lost 2,900 people in a year. 641,000."
+  },
+  {
+   "rank": 1,
+   "name": "Wyoming",
+   "sub": "MOUNTAIN WEST",
+   "value": 589138,
+   "lat": 43.0,
+   "lon": -107.5,
+   "style": "column",
+   "fact": "California has 66 times more",
+   "say": "And number one: Wyoming! Only 589,138 people. California has 66 times more.",
+   "cap": "And number one: Wyoming! Only 589,138 people. California has 66 times more."
+  }
+ ],
+ "solo": 3
+}
