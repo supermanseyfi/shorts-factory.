@@ -1,0 +1,170 @@
+{
+ "id": "097-turkey-10-most-densely-populated-provinces",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ],
+  "outro": "overview",
+  "frame": [
+   23,
+   34.5,
+   46,
+   43.5
+  ]
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "MOST CROWDED",
+  "PROVINCES"
+ ],
+ "series": "TÜRKİYE'S 10 MOST CROWDED PROVINCES",
+ "unit": "per km²",
+ "barMin": 0,
+ "heightPow": 0.5,
+ "hook": {
+  "say": "Turkey's ten most crowded provinces, ranked. Six of them sit in one corner of the country!",
+  "cap": "Türkiye's ten most crowded provinces, ranked. Six of them sit in one corner of the country!"
+ },
+ "outro": {
+  "say": "Could you live in number one? Comment below! Subscribe: there's always room for one more!",
+  "cap": "Could you live in number one? Comment below! Subscribe: there's always room for one more!"
+ },
+ "outroLines": [
+  "COULD YOU LIVE IN #1?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Tekirdağ",
+   "sub": "MARMARA REGION",
+   "value": 194,
+   "lat": 40.98,
+   "lon": 27.51,
+   "style": "column",
+   "fact": "Famous for its meatballs",
+   "say": "Number ten: Teh-keer-dah, famous for its meatballs. 194 people per square kilometer.",
+   "cap": "Number ten: Tekirdağ, famous for its meatballs. 194 people per square kilometer."
+  },
+  {
+   "rank": 9,
+   "name": "Sakarya",
+   "sub": "MARMARA REGION",
+   "value": 234,
+   "lat": 40.78,
+   "lon": 30.4,
+   "style": "column",
+   "fact": "Home of Lake Sapanca",
+   "say": "Nine: Sah-car-yah, home of Lake Sah-pahn-jah. 234.",
+   "cap": "Nine: Sakarya, home of Lake Sapanca. 234."
+  },
+  {
+   "rank": 8,
+   "name": "Ankara",
+   "sub": "CENTRAL ANATOLIA",
+   "value": 238,
+   "lat": 39.93,
+   "lon": 32.86,
+   "style": "column",
+   "fact": "The capital is only number 8",
+   "say": "Eight: Ankara. The capital is only number eight! 238.",
+   "cap": "Eight: Ankara. The capital is only number eight! 238."
+  },
+  {
+   "rank": 7,
+   "name": "Hatay",
+   "sub": "MEDITERRANEAN REGION",
+   "value": 284,
+   "lat": 36.2,
+   "lon": 36.16,
+   "style": "column",
+   "fact": "Home of ancient Antioch",
+   "say": "Seven: Hah-tie, home of ancient Antioch. 284.",
+   "cap": "Seven: Hatay, home of ancient Antioch. 284."
+  },
+  {
+   "rank": 6,
+   "name": "Bursa",
+   "sub": "MARMARA REGION",
+   "value": 314,
+   "lat": 40.19,
+   "lon": 29.06,
+   "style": "column",
+   "fact": "The first Ottoman capital",
+   "say": "Six: Bursa, the first Ottoman capital. 314.",
+   "cap": "Six: Bursa, the first Ottoman capital. 314."
+  },
+  {
+   "rank": 5,
+   "name": "Gaziantep",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 329,
+   "lat": 37.07,
+   "lon": 37.38,
+   "style": "column",
+   "fact": "The capital of baklava",
+   "say": "Five: Gah-zee-ahn-tep, the capital of baklava. 329.",
+   "cap": "Five: Gaziantep, the capital of baklava. 329."
+  },
+  {
+   "rank": 4,
+   "name": "İzmir",
+   "sub": "AEGEAN REGION",
+   "value": 376,
+   "lat": 38.42,
+   "lon": 27.14,
+   "style": "column",
+   "fact": "Türkiye's third biggest city",
+   "say": "Four: Iz-meer, Turkey's third biggest city. 376.",
+   "cap": "Four: İzmir, Türkiye's third biggest city. 376."
+  },
+  {
+   "rank": 3,
+   "name": "Yalova",
+   "sub": "MARMARA REGION",
+   "value": 395,
+   "lat": 40.65,
+   "lon": 29.27,
+   "style": "column",
+   "fact": "Türkiye's smallest province",
+   "say": "Three: Yah-loh-vah, Turkey's smallest province. 395.",
+   "cap": "Three: Yalova, Türkiye's smallest province. 395."
+  },
+  {
+   "rank": 2,
+   "name": "Kocaeli",
+   "sub": "MARMARA REGION",
+   "value": 633,
+   "lat": 40.77,
+   "lon": 29.94,
+   "style": "column",
+   "fact": "Türkiye's industrial heart",
+   "say": "Two: Koh-jah-eh-lee, Turkey's industrial heart. 633.",
+   "cap": "Two: Kocaeli, Türkiye's industrial heart. 633."
+  },
+  {
+   "rank": 1,
+   "name": "İstanbul",
+   "sub": "MARMARA REGION",
+   "value": 2943,
+   "lat": 41.01,
+   "lon": 28.97,
+   "style": "column",
+   "fact": "26 times the national average",
+   "say": "And number one: Istanbul! 2,943 people per square kilometer, 26 times the national average.",
+   "cap": "And number one: İstanbul! 2,943 people per square kilometer, 26 times the national average."
+  }
+ ]
+}
