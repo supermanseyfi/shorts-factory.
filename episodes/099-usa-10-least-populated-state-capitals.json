@@ -1,0 +1,169 @@
+{
+ "id": "099-usa-10-least-populated-state-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -112,
+   46
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.8,
+  "frame": [
+   -172,
+   25,
+   -52,
+   71
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S 10",
+  "LEAST POPULATED",
+  "STATE CAPITALS"
+ ],
+ "series": "AMERICA'S 10 LEAST POPULATED STATE CAPITALS",
+ "unit": "",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten smallest state capitals, ranked. Number one has no McDonald's!"
+ },
+ "outro": {
+  "say": "Which one surprised you most? Comment below! Subscribe: tiny towns, capital rankings!",
+  "cap": "Which one surprised you most? Comment below! Subscribe: tiny towns, capital rankings!"
+ },
+ "outroLines": [
+  "WHICH ONE SURPRISED YOU?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Concord",
+   "sub": "NEW HAMPSHIRE",
+   "value": 43976,
+   "lat": 43.21,
+   "lon": -71.54,
+   "style": "column",
+   "fact": "Only the state's 3rd-largest city",
+   "say": "Number ten: Conkerd, New Hampshire. 43,976 people.",
+   "cap": "Number ten: Concord, New Hampshire. 43,976 people."
+  },
+  {
+   "rank": 9,
+   "name": "Jefferson City",
+   "sub": "MISSOURI",
+   "value": 43228,
+   "lat": 38.58,
+   "lon": -92.17,
+   "style": "column",
+   "fact": "Named for Thomas Jefferson",
+   "say": "Nine: Jefferson City, Missouri, named for Thomas Jefferson. 43,228.",
+   "cap": "Nine: Jefferson City, Missouri, named for Thomas Jefferson. 43,228."
+  },
+  {
+   "rank": 8,
+   "name": "Annapolis",
+   "sub": "MARYLAND",
+   "value": 40812,
+   "lat": 38.98,
+   "lon": -76.49,
+   "style": "column",
+   "fact": "Home of the US Naval Academy",
+   "say": "Eight: Annapolis, Maryland, home of the Naval Academy. 40,812.",
+   "cap": "Eight: Annapolis, Maryland, home of the Naval Academy. 40,812."
+  },
+  {
+   "rank": 7,
+   "name": "Dover",
+   "sub": "DELAWARE",
+   "value": 39403,
+   "lat": 39.16,
+   "lon": -75.52,
+   "style": "column",
+   "fact": "Capital of the first state",
+   "say": "Seven: Dover, Delaware. 39,403.",
+   "cap": "Seven: Dover, Delaware. 39,403."
+  },
+  {
+   "rank": 6,
+   "name": "Juneau",
+   "sub": "ALASKA",
+   "value": 32255,
+   "lat": 58.3,
+   "lon": -134.42,
+   "style": "column",
+   "fact": "No road leads here",
+   "say": "Six: Juneau, Alaska. No road leads here. 32,255.",
+   "cap": "Six: Juneau, Alaska. No road leads here. 32,255."
+  },
+  {
+   "rank": 5,
+   "name": "Helena",
+   "sub": "MONTANA",
+   "value": 32091,
+   "lat": 46.59,
+   "lon": -112.04,
+   "style": "column",
+   "fact": "Born in a gold rush",
+   "say": "Five: Hellinna, Montana, born in a gold rush. 32,091.",
+   "cap": "Five: Helena, Montana, born in a gold rush. 32,091."
+  },
+  {
+   "rank": 4,
+   "name": "Frankfort",
+   "sub": "KENTUCKY",
+   "value": 28602,
+   "lat": 38.2,
+   "lon": -84.87,
+   "style": "column",
+   "fact": "No commercial airport",
+   "say": "Four: Frankfort, Kentucky. 28,602.",
+   "cap": "Four: Frankfort, Kentucky. 28,602."
+  },
+  {
+   "rank": 3,
+   "name": "Augusta",
+   "sub": "MAINE",
+   "value": 18899,
+   "lat": 44.31,
+   "lon": -69.78,
+   "style": "column",
+   "fact": "The easternmost state capital",
+   "say": "Three: Augusta, Maine, the easternmost capital. 18,899.",
+   "cap": "Three: Augusta, Maine, the easternmost capital. 18,899."
+  },
+  {
+   "rank": 2,
+   "name": "Pierre",
+   "sub": "SOUTH DAKOTA",
+   "value": 14091,
+   "lat": 44.37,
+   "lon": -100.35,
+   "style": "column",
+   "fact": "Locals say \"Peer\"",
+   "say": "Two: Peer, South Dakota. Locals say Peer. 14,091.",
+   "cap": "Two: Pierre, South Dakota. Locals say Peer. 14,091."
+  },
+  {
+   "rank": 1,
+   "name": "Montpelier",
+   "sub": "VERMONT",
+   "value": 8074,
+   "lat": 44.26,
+   "lon": -72.58,
+   "style": "column",
+   "fact": "No McDonald's in town",
+   "say": "And number one: Mont-peelier, Vermont! Just 8,074 people, and no McDonald's.",
+   "cap": "And number one: Montpelier, Vermont! Just 8,074 people, and no McDonald's."
+  }
+ ],
+ "solo": 3
+}
