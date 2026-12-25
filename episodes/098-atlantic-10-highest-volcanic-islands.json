@@ -1,0 +1,169 @@
+{
+ "id": "098-atlantic-10-highest-volcanic-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -10,
+   18
+  ],
+  "highlight": "all",
+  "scale": 0.3,
+  "frame": [
+   -66,
+   -50,
+   46,
+   82
+  ],
+  "outro": "overview",
+  "adaptFog": true
+ },
+ "title": [
+  "THE ATLANTIC'S",
+  "10 HIGHEST",
+  "VOLCANIC ISLANDS"
+ ],
+ "series": "THE ATLANTIC'S 10 HIGHEST VOLCANIC ISLANDS",
+ "unit": "m",
+ "barMin": 1500,
+ "hook": {
+  "say": "The Atlantic's ten highest volcanic islands, ranked. Six are their country's highest point!"
+ },
+ "outro": {
+  "say": "Which would you climb? Comment below! Subscribe before the next one erupts!",
+  "cap": "Which would you climb? Comment below! Subscribe before the next one erupts!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU CLIMB?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Santo Antão",
+   "sub": "TOPE DE COROA · CAPE VERDE",
+   "value": 1979,
+   "lat": 17.0325,
+   "lon": -25.2958,
+   "style": "volcano",
+   "fact": "Cape Verde's westernmost island",
+   "say": "Number ten: Santo Ahn-towng, Cape Verde's westernmost island. 1979 meters.",
+   "cap": "Number ten: Santo Antão, Cape Verde's westernmost island. 1,979 meters."
+  },
+  {
+   "rank": 9,
+   "name": "São Tomé",
+   "sub": "PICO DE SÃO TOMÉ · SÃO TOMÉ AND PRÍNCIPE",
+   "value": 2024,
+   "lat": 0.2694,
+   "lon": 6.5417,
+   "style": "volcano",
+   "fact": "Almost on the equator",
+   "say": "Nine: Sao Toh-may, almost on the equator. 2024.",
+   "cap": "Nine: São Tomé, almost on the equator. 2,024."
+  },
+  {
+   "rank": 8,
+   "name": "Tristan da Cunha",
+   "sub": "QUEEN MARY'S PEAK · UK TERRITORY",
+   "value": 2062,
+   "lat": -37.1111,
+   "lon": -12.2883,
+   "style": "volcano",
+   "fact": "Earth's most remote inhabited island",
+   "say": "Eight: Tristan da Koon-ya, Earth's most remote inhabited island. 2062.",
+   "cap": "Eight: Tristan da Cunha, Earth's most remote inhabited island. 2,062."
+  },
+  {
+   "rank": 7,
+   "name": "Iceland",
+   "sub": "HVANNADALSHNÚKUR · ICELAND",
+   "value": 2110,
+   "lat": 64.0142,
+   "lon": -16.6772,
+   "style": "volcano",
+   "fact": "An ice-covered volcano",
+   "say": "Seven: Iceland, topped by an ice-covered volcano. 2110.",
+   "cap": "Seven: Iceland, topped by an ice-covered volcano. 2,110."
+  },
+  {
+   "rank": 6,
+   "name": "Jan Mayen",
+   "sub": "BEERENBERG · NORWAY",
+   "value": 2277,
+   "lat": 71.0797,
+   "lon": -8.1556,
+   "style": "volcano",
+   "fact": "Northernmost active volcano on land",
+   "say": "Six: Yahn My-en, the northernmost active volcano on land. 2277.",
+   "cap": "Six: Jan Mayen, the northernmost active volcano on land. 2,277."
+  },
+  {
+   "rank": 5,
+   "name": "Pico",
+   "sub": "MOUNT PICO · AZORES, PORTUGAL",
+   "value": 2351,
+   "lat": 38.4686,
+   "lon": -28.3992,
+   "style": "volcano",
+   "fact": "The highest peak in Portugal",
+   "say": "Five: Pee-koh in the Azores, Portugal's highest peak. 2351.",
+   "cap": "Five: Pico in the Azores, Portugal's highest peak. 2,351."
+  },
+  {
+   "rank": 4,
+   "name": "La Palma",
+   "sub": "ROQUE DE LOS MUCHACHOS · CANARY ISLANDS",
+   "value": 2426,
+   "lat": 28.7547,
+   "lon": -17.885,
+   "style": "volcano",
+   "fact": "Crowned by giant telescopes",
+   "say": "Four: La Palma, crowned by giant telescopes. 2426.",
+   "cap": "Four: La Palma, crowned by giant telescopes. 2,426.",
+   "camAngle": 3.14
+  },
+  {
+   "rank": 3,
+   "name": "Fogo",
+   "sub": "PICO DO FOGO · CAPE VERDE",
+   "value": 2829,
+   "lat": 14.95,
+   "lon": -24.35,
+   "style": "volcano",
+   "fact": "Last erupted in 2014",
+   "say": "Three: Foh-goo, Cape Verde, last erupting in 2014. 2829.",
+   "cap": "Three: Fogo, Cape Verde, last erupting in 2014. 2,829."
+  },
+  {
+   "rank": 2,
+   "name": "Bioko",
+   "sub": "PICO BASILÉ · EQUATORIAL GUINEA",
+   "value": 3011,
+   "lat": 3.5833,
+   "lon": 8.7667,
+   "style": "volcano",
+   "fact": "Towers over the city of Malabo",
+   "say": "Two: Bee-oh-koh, Equatorial Guinea, towering over Malabo. 3011.",
+   "cap": "Two: Bioko, Equatorial Guinea, towering over Malabo. 3,011."
+  },
+  {
+   "rank": 1,
+   "name": "Tenerife",
+   "sub": "MOUNT TEIDE · CANARY ISLANDS",
+   "value": 3715,
+   "lat": 28.2725,
+   "lon": -16.6425,
+   "style": "volcano",
+   "fact": "Spain's highest peak",
+   "say": "And number one: Tenerife! Mount Tay-deh, Spain's highest peak. 3715 meters.",
+   "cap": "And number one: Tenerife! Mount Teide, Spain's highest peak. 3,715 meters."
+  }
+ ],
+ "solo": 1.5
+}

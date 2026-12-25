@@ -92,8 +92,9 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 - `metersPerUnit`: set 0.3048 when `unit` is "ft" so 3D mountain shapes and snow lines still use metres.
 - `heightPow` (columns only, e.g. 0.5): compresses column heights when the biggest value dwarfs the rest.
 - `decimals` (e.g. 1): values under 100 are shown with that many decimals (6.7 km²); larger values stay whole numbers.
-- `solo` (columns only, map units, e.g. 2): columns closer than that to the one being told hide while it is on screen, so clustered
+- `solo` (columns and mountains, map units, e.g. 2): columns closer than that to the one being told hide while it is on screen, so clustered
   columns do not stand in front of each other (episode 091: Bayburt/Gümüşhane and Ardahan/Artvin are under one degree apart).
+  It works for `volcano` / `jagged` / `massif` too (episode 098: Tenerife/La Palma and Bioko/São Tomé on a whole-ocean map at `map.scale` 0.3).
 - `barMin`: left end of the value bar. `voice.speed`: raise (max ~1.25) until the video is 55-62 s.
 
 ## Rules for every episode

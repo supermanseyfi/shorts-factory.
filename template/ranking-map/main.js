@@ -179,7 +179,7 @@ function buildMountain(it, idx) {
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ map: glowTex, color: '#e8f7ff', size: .05, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending }));
   grp.add(pts);
   scene.add(grp);
-  return { it, grp, mesh, Hh, R, pk, dot, beam, ring, halo, clouds, pts, pv, base: grp.position.clone() };
+  return { it, grp, mesh, Hh, R, pk, dot, beam, ring, halo, clouds, pts, pv, base: grp.position.clone(), solo: ep.solo };   // episode-level `solo` also hides mountains that stand close to the one on screen (episode 098)
 }
 function buildColumn(it, idx) {   // generic 3D bar for non-mountain rankings (cities, lakes, buildings...)
   const Hh = Math.pow(it.value / MAXV, ep.heightPow || 1) * 1.5, R = it.radius || .13, top = it.rank <= 3;   // heightPow < 1 keeps small values visible when the range is huge
