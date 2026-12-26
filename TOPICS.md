@@ -190,6 +190,6 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 most densely populated US states (New Jersey, Rhode Island, Massachusetts ...; Vintage 2026 population over land area; style: column)
 - [ ] The 10 highest volcanic islands in the Pacific, or in the Indian Ocean (Hawaiʻi's Mauna Kea 4,207 m, Lombok? needs a rule for Indonesia; Réunion 3,070 m, Heard Island, Grande Comore ...; style: volcano) — the sister of episode 098
 - [ ] The 10 highest islands in the Caribbean by summit (Hispaniola's Pico Duarte 3,098 m, Jamaica, Cuba, Guadeloupe's La Soufrière 1,467 m ...; style: jagged/volcano)
-- [ ] The 10 most populated US state capitals (Phoenix 1,608,139, Austin, Columbus, Indianapolis, Denver, Boston ...; 2020 census city limits; style: column) — the mirror of episode 099
+- [ ] The 10 most populated US state capitals (Phoenix 1,608,139, Austin, Columbus, Indianapolis, Denver, Boston ...; 2020 census city limits; style: column) — the mirror of episode 099 — in progress 2026-12-26 13:15 UTC
 - [ ] The 10 US state capitals that are smallest compared with their state's largest city (Olympia against Seattle, Albany against New York City ...; 2020 census ratio; style: column)
 - [ ] The 10 smallest US state capitals by land area (Annapolis 6.7 sq mi, Montpelier 10, Pierre 13, Helena 14 ...; Census Bureau land area; style: column) — check overlap with episode 099 first
