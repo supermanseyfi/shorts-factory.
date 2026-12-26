@@ -1,0 +1,170 @@
+{
+ "id": "102-usa-10-most-populated-state-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -125,
+   24.5,
+   -66.5,
+   49.5
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "AMERICA'S 10",
+  "MOST POPULATED",
+  "STATE CAPITALS"
+ ],
+ "series": "AMERICA'S 10 MOST POPULATED STATE CAPITALS",
+ "unit": "",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten biggest state capitals, ranked. Boston is only number eight!"
+ },
+ "outro": {
+  "say": "Is your capital on the list? Comment below! Subscribe: big cities, bigger rankings!",
+  "cap": "Is your capital on the list? Comment below! Subscribe: big cities, bigger rankings!"
+ },
+ "outroLines": [
+  "IS YOUR CAPITAL ON THE LIST?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Atlanta",
+   "sub": "GEORGIA",
+   "value": 498715,
+   "lat": 33.75,
+   "lon": -84.39,
+   "style": "column",
+   "fact": "Home of the world's busiest airport",
+   "say": "Number ten: Atlanta, Georgia, home of the world's busiest airport. 499,000 people.",
+   "cap": "Number ten: Atlanta, Georgia, home of the world's busiest airport. 499,000 people."
+  },
+  {
+   "rank": 9,
+   "name": "Sacramento",
+   "sub": "CALIFORNIA",
+   "value": 524943,
+   "lat": 38.58,
+   "lon": -121.49,
+   "style": "column",
+   "fact": "Only California's 6th-largest city",
+   "say": "Nine: Sacramento, only California's sixth-largest city. 525,000.",
+   "cap": "Nine: Sacramento, only California's sixth-largest city. 525,000."
+  },
+  {
+   "rank": 8,
+   "name": "Boston",
+   "sub": "MASSACHUSETTS",
+   "value": 675647,
+   "lat": 42.36,
+   "lon": -71.06,
+   "style": "column",
+   "fact": "A capital since 1630",
+   "say": "Eight: Boston, a capital since 1630. 676,000.",
+   "cap": "Eight: Boston, a capital since 1630. 676,000."
+  },
+  {
+   "rank": 7,
+   "name": "Oklahoma City",
+   "sub": "OKLAHOMA",
+   "value": 681054,
+   "lat": 35.47,
+   "lon": -97.52,
+   "style": "column",
+   "fact": "Just 5,400 ahead of Boston",
+   "say": "Seven: Oklahoma City, just 5,400 ahead of Boston. 681,000.",
+   "cap": "Seven: Oklahoma City, just 5,400 ahead of Boston. 681,000."
+  },
+  {
+   "rank": 6,
+   "name": "Nashville",
+   "sub": "TENNESSEE",
+   "value": 689447,
+   "lat": 36.16,
+   "lon": -86.78,
+   "style": "column",
+   "fact": "Music City",
+   "say": "Six: Nashville, Music City. 689,000.",
+   "cap": "Six: Nashville, Music City. 689,000."
+  },
+  {
+   "rank": 5,
+   "name": "Denver",
+   "sub": "COLORADO",
+   "value": 715522,
+   "lat": 39.74,
+   "lon": -104.99,
+   "style": "column",
+   "fact": "The Mile High City",
+   "say": "Five: Denver, the Mile High City. 716,000.",
+   "cap": "Five: Denver, the Mile High City. 716,000."
+  },
+  {
+   "rank": 4,
+   "name": "Indianapolis",
+   "sub": "INDIANA",
+   "value": 887642,
+   "lat": 39.77,
+   "lon": -86.16,
+   "style": "column",
+   "fact": "Home of the Indy 500",
+   "say": "Four: Indianapolis, home of the Indy 500. 888,000.",
+   "cap": "Four: Indianapolis, home of the Indy 500. 888,000."
+  },
+  {
+   "rank": 3,
+   "name": "Columbus",
+   "sub": "OHIO",
+   "value": 905748,
+   "lat": 39.96,
+   "lon": -83.0,
+   "style": "column",
+   "fact": "Ohio's largest city",
+   "say": "Three: Columbus, Ohio's largest city. 906,000.",
+   "cap": "Three: Columbus, Ohio's largest city. 906,000."
+  },
+  {
+   "rank": 2,
+   "name": "Austin",
+   "sub": "TEXAS",
+   "value": 961855,
+   "lat": 30.27,
+   "lon": -97.74,
+   "style": "column",
+   "fact": "Only the 4th-largest city in Texas",
+   "say": "Two: Austin, only the fourth-largest city in Texas. 962,000.",
+   "cap": "Two: Austin, only the fourth-largest city in Texas. 962,000."
+  },
+  {
+   "rank": 1,
+   "name": "Phoenix",
+   "sub": "ARIZONA",
+   "value": 1608139,
+   "lat": 33.45,
+   "lon": -112.07,
+   "style": "column",
+   "fact": "America's 5th-largest city",
+   "say": "And number one: Phoenix, Arizona! 1.6 million people, America's fifth-largest city.",
+   "cap": "And number one: Phoenix, Arizona! 1.6 million people, America's fifth-largest city."
+  }
+ ],
+ "solo": 2
+}
