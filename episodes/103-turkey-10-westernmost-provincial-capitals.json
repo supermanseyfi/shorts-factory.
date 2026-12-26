@@ -1,0 +1,170 @@
+{
+ "id": "103-turkey-10-westernmost-provincial-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   28.0,
+   39.4
+  ],
+  "highlight": [
+   "792"
+  ],
+  "scale": 3,
+  "frame": [
+   25.4,
+   36.6,
+   30.2,
+   43.7
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "WESTERNMOST",
+  "PROVINCIAL CAPITALS"
+ ],
+ "series": "TÜRKİYE'S 10 WESTERNMOST PROVINCIAL CAPITALS",
+ "unit": "°E",
+ "barMin": 26.0,
+ "decimals": 2,
+ "hook": {
+  "say": "Turkey's ten westernmost provincial capitals, ranked. Number one is in Asia, not Europe!",
+  "cap": "Türkiye's ten westernmost provincial capitals, ranked. Number one is in Asia, not Europe!"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "İstanbul",
+   "sub": "MARMARA REGION",
+   "value": 28.96,
+   "lat": 41.0136,
+   "lon": 28.955,
+   "style": "city",
+   "fact": "Only just makes the list",
+   "say": "Number ten: Istanbul, Turkey's biggest city, only just makes it. 28.96 degrees east.",
+   "cap": "Number ten: İstanbul, Türkiye's biggest city, only just makes it. 28.96 degrees east."
+  },
+  {
+   "rank": 9,
+   "name": "Muğla",
+   "sub": "AEGEAN REGION",
+   "value": 28.37,
+   "lat": 37.2167,
+   "lon": 28.3639,
+   "style": "city",
+   "fact": "Capital of the Bodrum coast",
+   "say": "Nine: Moo-lah, capital of the Bodrum coast. 28.37 degrees.",
+   "cap": "Nine: Muğla, capital of the Bodrum coast. 28.37 degrees."
+  },
+  {
+   "rank": 8,
+   "name": "Balıkesir",
+   "sub": "MARMARA REGION",
+   "value": 27.88,
+   "lat": 39.6333,
+   "lon": 27.8833,
+   "style": "city",
+   "fact": "Its province touches two seas",
+   "say": "Eight: Bah-luh-keh-seer, whose province touches two seas. 27.88 degrees.",
+   "cap": "Eight: Balıkesir, whose province touches two seas. 27.88 degrees."
+  },
+  {
+   "rank": 7,
+   "name": "Aydın",
+   "sub": "AEGEAN REGION",
+   "value": 27.85,
+   "lat": 37.8481,
+   "lon": 27.8453,
+   "style": "city",
+   "fact": "Türkiye's fig capital",
+   "say": "Seven: Eye-dun, Turkey's fig capital, a whisker further west. 27.85 degrees.",
+   "cap": "Seven: Aydın, Türkiye's fig capital, a whisker further west. 27.85 degrees."
+  },
+  {
+   "rank": 6,
+   "name": "Tekirdağ",
+   "sub": "EAST THRACE",
+   "value": 27.52,
+   "lat": 40.9778,
+   "lon": 27.5153,
+   "style": "city",
+   "fact": "Famous for its meatballs",
+   "say": "Six: Teh-keer-dah, famous for its meatballs. 27.52 degrees.",
+   "cap": "Six: Tekirdağ, famous for its meatballs. 27.52 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Manisa",
+   "sub": "AEGEAN REGION",
+   "value": 27.43,
+   "lat": 38.6144,
+   "lon": 27.4292,
+   "style": "city",
+   "fact": "City of the Ottoman princes",
+   "say": "Five: Mah-nee-sah, city of the Ottoman princes. 27.43 degrees.",
+   "cap": "Five: Manisa, city of the Ottoman princes. 27.43 degrees."
+  },
+  {
+   "rank": 4,
+   "name": "Kırklareli",
+   "sub": "EAST THRACE",
+   "value": 27.23,
+   "lat": 41.7347,
+   "lon": 27.2253,
+   "style": "city",
+   "fact": "Up near the Bulgarian border",
+   "say": "Four: Kurk-lah-reh-lee, up near the Bulgarian border. 27.23 degrees.",
+   "cap": "Four: Kırklareli, up near the Bulgarian border. 27.23 degrees."
+  },
+  {
+   "rank": 3,
+   "name": "İzmir",
+   "sub": "AEGEAN REGION",
+   "value": 27.13,
+   "lat": 38.4244,
+   "lon": 27.1322,
+   "style": "city",
+   "fact": "Türkiye's third largest city",
+   "say": "Three: Iz-meer, Turkey's third largest city. 27.13 degrees.",
+   "cap": "Three: İzmir, Türkiye's third largest city. 27.13 degrees."
+  },
+  {
+   "rank": 2,
+   "name": "Edirne",
+   "sub": "EAST THRACE",
+   "value": 26.56,
+   "lat": 41.6769,
+   "lon": 26.5556,
+   "style": "city",
+   "fact": "Just 7 km from Greece",
+   "say": "Two: Eh-deer-neh, just 7 kilometres from Greece. 26.56 degrees.",
+   "cap": "Two: Edirne, just 7 kilometres from Greece. 26.56 degrees."
+  },
+  {
+   "rank": 1,
+   "name": "Çanakkale",
+   "sub": "ON THE DARDANELLES",
+   "value": 26.41,
+   "lat": 40.1519,
+   "lon": 26.4056,
+   "style": "city",
+   "fact": "On the Asian shore, near Troy",
+   "say": "And number one: Chah-nahk-kah-leh! 26.41 degrees east, on the Asian shore near ancient Troy.",
+   "cap": "And number one: Çanakkale! 26.41 degrees east, on the Asian shore near ancient Troy."
+  }
+ ],
+ "outro": {
+  "say": "How far west have you been? Comment below! Subscribe, and go west with us!",
+  "cap": "How far west have you been? Comment below! Subscribe, and go west with us!"
+ },
+ "outroLines": [
+  "HOW FAR WEST HAVE YOU BEEN?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}
