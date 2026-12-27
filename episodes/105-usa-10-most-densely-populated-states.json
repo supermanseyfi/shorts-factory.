@@ -1,0 +1,170 @@
+{
+ "id": "105-usa-10-most-densely-populated-states",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -78,
+   37
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 2,
+  "frame": [
+   -85.5,
+   24.5,
+   -68.5,
+   48.5
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S 10",
+  "MOST CROWDED",
+  "STATES"
+ ],
+ "series": "AMERICA'S 10 MOST CROWDED STATES",
+ "unit": "per sq mi",
+ "barMin": 0,
+ "heightPow": 0.6,
+ "hook": {
+  "say": "America's ten most crowded states, ranked. New York is only number eight!"
+ },
+ "outro": {
+  "say": "Is your state too crowded? Comment below! Subscribe: no crowds, just rankings!",
+  "cap": "Is your state too crowded? Comment below! Subscribe: no crowds, just rankings!"
+ },
+ "outroLines": [
+  "IS YOUR STATE TOO CROWDED?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 11,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Ohio",
+   "sub": "MIDWEST",
+   "value": 291,
+   "lat": 40.3,
+   "lon": -82.8,
+   "style": "column",
+   "fact": "Birthplace of 7 presidents",
+   "say": "Number ten: Ohio, birthplace of 7 presidents. 291 people per square mile.",
+   "cap": "Number ten: Ohio, birthplace of 7 presidents. 291 people per square mile."
+  },
+  {
+   "rank": 9,
+   "name": "Pennsylvania",
+   "sub": "MID-ATLANTIC",
+   "value": 292,
+   "lat": 40.9,
+   "lon": -77.7,
+   "style": "column",
+   "fact": "Beats Ohio by under 1 person",
+   "say": "Nine: Pennsylvania. It beats Ohio by less than one person. 292.",
+   "cap": "Nine: Pennsylvania. It beats Ohio by less than one person. 292."
+  },
+  {
+   "rank": 8,
+   "name": "New York",
+   "sub": "MID-ATLANTIC",
+   "value": 422,
+   "lat": 42.9,
+   "lon": -75.6,
+   "style": "column",
+   "fact": "Mostly forest and farmland",
+   "say": "Eight: New York. Outside the big city, it is mostly forest and farmland. 422.",
+   "cap": "Eight: New York. Outside the big city, it is mostly forest and farmland. 422."
+  },
+  {
+   "rank": 7,
+   "name": "Florida",
+   "sub": "SOUTHEAST",
+   "value": 441,
+   "lat": 28.3,
+   "lon": -81.6,
+   "style": "column",
+   "fact": "Passed New York after 2020",
+   "say": "Seven: Florida, the only one outside the Northeast. It passed New York after 2020. 441.",
+   "cap": "Seven: Florida, the only one outside the Northeast. It passed New York after 2020. 441."
+  },
+  {
+   "rank": 6,
+   "name": "Delaware",
+   "sub": "MID-ATLANTIC",
+   "value": 549,
+   "lat": 39.0,
+   "lon": -75.5,
+   "style": "column",
+   "fact": "The second-smallest state",
+   "say": "Six: Delaware, the second-smallest state. 549.",
+   "cap": "Six: Delaware, the second-smallest state. 549."
+  },
+  {
+   "rank": 5,
+   "name": "Maryland",
+   "sub": "MID-ATLANTIC",
+   "value": 645,
+   "lat": 39.0,
+   "lon": -76.8,
+   "style": "column",
+   "fact": "Wrapped around Chesapeake Bay",
+   "say": "Five: Maryland, wrapped around Chesapeake Bay. 645.",
+   "cap": "Five: Maryland, wrapped around Chesapeake Bay. 645."
+  },
+  {
+   "rank": 4,
+   "name": "Connecticut",
+   "sub": "NEW ENGLAND",
+   "value": 761,
+   "lat": 41.55,
+   "lon": -72.9,
+   "style": "column",
+   "fact": "Between New York and Boston",
+   "say": "Four: Connecticut, squeezed between New York and Boston. 761.",
+   "cap": "Four: Connecticut, squeezed between New York and Boston. 761."
+  },
+  {
+   "rank": 3,
+   "name": "Massachusetts",
+   "sub": "NEW ENGLAND",
+   "value": 915,
+   "lat": 42.45,
+   "lon": -72.3,
+   "style": "column",
+   "fact": "7 million people",
+   "say": "Three: Massachusetts. 7 million people in a small state. 915.",
+   "cap": "Three: Massachusetts. 7 million people in a small state. 915."
+  },
+  {
+   "rank": 2,
+   "name": "Rhode Island",
+   "sub": "NEW ENGLAND",
+   "value": 1079,
+   "lat": 41.7,
+   "lon": -71.5,
+   "style": "column",
+   "fact": "The smallest state of all",
+   "say": "Two: Rhode Island, the smallest state of all. 1,079.",
+   "cap": "Two: Rhode Island, the smallest state of all. 1,079."
+  },
+  {
+   "rank": 1,
+   "name": "New Jersey",
+   "sub": "MID-ATLANTIC",
+   "value": 1298,
+   "lat": 40.1,
+   "lon": -74.6,
+   "style": "column",
+   "fact": "More crowded than Japan",
+   "say": "And number one: New Jersey! 1,298 people per square mile. That is more crowded than Japan.",
+   "cap": "And number one: New Jersey! 1,298 people per square mile. That is more crowded than Japan."
+  }
+ ]
+}
