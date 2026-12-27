@@ -95,6 +95,9 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 - `solo` (columns and mountains, map units, e.g. 2): columns closer than that to the one being told hide while it is on screen, so clustered
   columns do not stand in front of each other (episode 091: Bayburt/Gümüşhane and Ardahan/Artvin are under one degree apart).
   It works for `volcano` / `jagged` / `massif` too (episode 098: Tenerife/La Palma and Bioko/São Tomé on a whole-ocean map at `map.scale` 0.3).
+- `snow: false` (mountains): tropical peaks. `volcano` / `jagged` / `massif` markers are drawn forest-green to the top with bare rock only at the summit instead of a snow cap, and the flat
+  corners of the square patch under each one are trimmed, so a peak on a small island does not stand on a square of land in the sea (episode 104, the Caribbean, with `data/coast-caribbean.json`
+  from `tools/coast_ne10m.mjs` for the Lesser Antilles, Puerto Rico and Jamaica, `map.flatIslands` 1.2 and `solo` 2.8).
 - `barMin`: left end of the value bar. `voice.speed`: raise (max ~1.25) until the video is 55-62 s.
 
 ## Rules for every episode

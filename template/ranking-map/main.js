@@ -119,6 +119,7 @@ const sprite = (color, op = 1, add = true) => new THREE.Sprite(new THREE.SpriteM
 // ---------- mountains ----------
 const MAXV = Math.max(...ep.items.map(i => i.value));
 const rock1 = new THREE.Color('#3b4657'), rock2 = new THREE.Color('#8b8f9a'), snow = new THREE.Color('#f4fbff'), warm = new THREE.Color('#7a5a48');
+const forest1 = new THREE.Color('#1f7a4a'), forest2 = new THREE.Color('#3f9a4f');
 function buildMountain(it, idx) {
   if (it.style === 'column') return buildColumn(it, idx);
   if (it.style === 'stadium') return buildStadium(it, idx);
@@ -155,11 +156,18 @@ function buildMountain(it, idx) {
     const f = hs[i] / mx; pos.setY(i, f * Hh);
     const x = pos.getX(i), z = pos.getZ(i), n = fbm(x * 7, z * 7, seed + 9), c = new THREE.Color();
     c.lerpColors(LAND, rock1, clamp(f / .16)); c.lerp(rock2, clamp((f - .2) / .6) * .8); c.lerp(warm, n * .3 * clamp(1 - f * 1.4));
-    c.lerp(snow, clamp((f - snowLine + (n - .5) * .22) / .07));
+    if (ep.snow === false) { c.lerpColors(LAND, forest1, clamp(f / .12)); c.lerp(forest2, clamp((f - .15) / .55) * .85); c.lerp(rock2, clamp((f - .82 + (n - .5) * .3) / .14) * .55); c.lerp(warm, n * .22); }   // `snow: false`: tropical peaks, forest to the top and bare rock only at the summit (episode 104)
+    else c.lerp(snow, clamp((f - snowLine + (n - .5) * .22) / .07));
     col.push(c.r, c.g, c.b);
   }
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
-  const ng = g.toNonIndexed(); ng.computeVertexNormals();
+  let ng = g.toNonIndexed();
+  if (ep.snow === false) {   // drop the flat corners of the square patch, so a peak on a small island does not stand on a square of land in the sea
+    const p0 = ng.attributes.position.array, c0 = ng.attributes.color.array, pa = [], ca = [];
+    for (let i = 0; i < p0.length; i += 9) if (p0[i + 1] > 1e-5 || p0[i + 4] > 1e-5 || p0[i + 7] > 1e-5) for (let k = 0; k < 9; k++) { pa.push(p0[i + k]); ca.push(c0[i + k]); }
+    ng = new THREE.BufferGeometry(); ng.setAttribute('position', new THREE.Float32BufferAttribute(pa, 3)); ng.setAttribute('color', new THREE.Float32BufferAttribute(ca, 3));
+  }
+  ng.computeVertexNormals();
   const mesh = new THREE.Mesh(ng, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .82, metalness: 0 }));
   const grp = new THREE.Group(); grp.add(mesh); grp.position.copy(P(it.lon, it.lat)).setY(GROUND - .001);
   // peak position

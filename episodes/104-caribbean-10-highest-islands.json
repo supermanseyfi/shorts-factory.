@@ -1,0 +1,171 @@
+{
+ "id": "104-caribbean-10-highest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -69,
+   17.5
+  ],
+  "highlight": "all",
+  "scale": 1.5,
+  "frame": [
+   -82.5,
+   11.5,
+   -55.5,
+   22.5
+  ],
+  "outro": "overview",
+  "detail": "data/coast-caribbean.json",
+  "flatIslands": 1.2
+ },
+ "title": [
+  "THE CARIBBEAN'S",
+  "10 HIGHEST",
+  "ISLANDS"
+ ],
+ "series": "THE CARIBBEAN'S 10 HIGHEST ISLANDS",
+ "unit": "m",
+ "barMin": 600,
+ "snow": false,
+ "solo": 2.8,
+ "hook": {
+  "say": "The Caribbean's ten highest islands, ranked. One tiny country is in twice!",
+  "cap": "The Caribbean's ten highest islands, ranked. One tiny country is in twice!"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "Nevis",
+   "sub": "NEVIS PEAK · ST KITTS AND NEVIS",
+   "value": 985,
+   "lat": 17.15,
+   "lon": -62.5833,
+   "style": "volcano",
+   "fact": "Birthplace of Alexander Hamilton",
+   "say": "Number ten: Nee-vis, birthplace of Alexander Hamilton. 985 meters.",
+   "cap": "Number ten: Nevis, birthplace of Alexander Hamilton. 985 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Saint Kitts",
+   "sub": "MOUNT LIAMUIGA · ST KITTS AND NEVIS",
+   "value": 1156,
+   "lat": 17.3667,
+   "lon": -62.8,
+   "style": "volcano",
+   "fact": "Same tiny country as number ten",
+   "say": "Nine: Saint Kitts, its sister island. Same tiny country! 1156.",
+   "cap": "Nine: Saint Kitts, its sister island. Same tiny country! 1,156."
+  },
+  {
+   "rank": 8,
+   "name": "Saint Vincent",
+   "sub": "LA SOUFRIÈRE · SAINT VINCENT",
+   "value": 1234,
+   "lat": 13.33,
+   "lon": -61.18,
+   "style": "volcano",
+   "fact": "Its volcano erupted in 2021",
+   "say": "Eight: Saint Vincent. Its volcano erupted in 2021. 1234.",
+   "cap": "Eight: Saint Vincent. Its volcano erupted in 2021. 1,234."
+  },
+  {
+   "rank": 7,
+   "name": "Puerto Rico",
+   "sub": "CERRO DE PUNTA · USA",
+   "value": 1338,
+   "lat": 18.1722,
+   "lon": -66.5919,
+   "style": "massif",
+   "fact": "The top of the Cordillera Central",
+   "say": "Seven: Puerto Rico, topped by Seh-ro deh Poon-tah. 1338.",
+   "cap": "Seven: Puerto Rico, topped by Cerro de Punta. 1,338."
+  },
+  {
+   "rank": 6,
+   "name": "Martinique",
+   "sub": "MOUNT PELÉE · FRANCE",
+   "value": 1397,
+   "lat": 14.8167,
+   "lon": -61.1667,
+   "style": "volcano",
+   "fact": "A World Heritage volcano",
+   "say": "Six: Martinique and its World Heritage volcano. 1397.",
+   "cap": "Six: Martinique and its World Heritage volcano. 1,397."
+  },
+  {
+   "rank": 5,
+   "name": "Dominica",
+   "sub": "MORNE DIABLOTINS · DOMINICA",
+   "value": 1447,
+   "lat": 15.5028,
+   "lon": -61.3972,
+   "style": "volcano",
+   "fact": "Home of the imperial parrot",
+   "say": "Five: Dom-in-eeka, home of the imperial parrot. 1447.",
+   "cap": "Five: Dominica, home of the imperial parrot. 1,447."
+  },
+  {
+   "rank": 4,
+   "name": "Basse-Terre",
+   "sub": "LA GRANDE SOUFRIÈRE · GUADELOUPE",
+   "value": 1467,
+   "lat": 16.0444,
+   "lon": -61.6636,
+   "style": "volcano",
+   "fact": "Highest peak in the Lesser Antilles",
+   "say": "Four: Gwah-deh-loop, the highest of the Lesser Antilles. 1467.",
+   "cap": "Four: Guadeloupe, the highest of the Lesser Antilles. 1,467."
+  },
+  {
+   "rank": 3,
+   "name": "Cuba",
+   "sub": "PICO TURQUINO · CUBA",
+   "value": 1974,
+   "lat": 19.9897,
+   "lon": -76.8361,
+   "style": "massif",
+   "fact": "The top of the Sierra Maestra",
+   "say": "Three: Cuba, topped by Pee-koh Toor-kee-no. 1974.",
+   "cap": "Three: Cuba, topped by Pico Turquino. 1,974."
+  },
+  {
+   "rank": 2,
+   "name": "Jamaica",
+   "sub": "BLUE MOUNTAIN PEAK · JAMAICA",
+   "value": 2256,
+   "lat": 18.0464,
+   "lon": -76.5786,
+   "style": "massif",
+   "fact": "Famous for Blue Mountain coffee",
+   "say": "Two: Jamaica, famous for Blue Mountain coffee. 2256.",
+   "cap": "Two: Jamaica, famous for Blue Mountain coffee. 2,256."
+  },
+  {
+   "rank": 1,
+   "name": "Hispaniola",
+   "sub": "PICO DUARTE · DOMINICAN REPUBLIC",
+   "value": 3098,
+   "lat": 19.0231,
+   "lon": -70.9983,
+   "style": "jagged",
+   "fact": "Higher than any peak in the eastern USA",
+   "say": "And number one: Hispaniola! Pee-koh Dwar-tay, 3098 meters, higher than anything in the eastern United States.",
+   "cap": "And number one: Hispaniola! Pico Duarte, 3,098 meters, higher than anything in the eastern United States."
+  }
+ ],
+ "outro": {
+  "say": "Which would you hike? Comment below! Subscribe, and reach new heights!",
+  "cap": "Which would you hike? Comment below! Subscribe, and reach new heights!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU HIKE?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}
