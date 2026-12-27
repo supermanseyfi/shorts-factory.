@@ -1,0 +1,170 @@
+{
+ "id": "106-turkey-10-easternmost-provincial-capitals",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   42.9,
+   39.4
+  ],
+  "highlight": [
+   "792"
+  ],
+  "scale": 3,
+  "frame": [
+   39.6,
+   36.1,
+   46.1,
+   42.3
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "EASTERNMOST",
+  "PROVINCIAL CAPITALS"
+ ],
+ "series": "TÜRKİYE'S 10 EASTERNMOST PROVINCIAL CAPITALS",
+ "unit": "°E",
+ "barMin": 41.4,
+ "decimals": 2,
+ "hook": {
+  "say": "Turkey's ten easternmost provincial capitals, ranked. Number one sits right beneath Mount Ararat!",
+  "cap": "Türkiye's ten easternmost provincial capitals, ranked. Number one sits right beneath Mount Ararat!"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "Artvin",
+   "sub": "BLACK SEA REGION",
+   "value": 41.82,
+   "lat": 41.1833,
+   "lon": 41.8181,
+   "style": "city",
+   "fact": "On a hill above the Çoruh River",
+   "say": "Number ten: Art-veen, perched on a hill above the Cho-rooh River. 41.82 degrees east.",
+   "cap": "Number ten: Artvin, perched on a hill above the Çoruh River. 41.82 degrees east."
+  },
+  {
+   "rank": 9,
+   "name": "Siirt",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 41.95,
+   "lat": 37.925,
+   "lon": 41.9458,
+   "style": "city",
+   "fact": "Famous for its pistachios",
+   "say": "Nine: See-eert, famous for its pistachios. 41.95 degrees.",
+   "cap": "Nine: Siirt, famous for its pistachios. 41.95 degrees."
+  },
+  {
+   "rank": 8,
+   "name": "Bitlis",
+   "sub": "EASTERN ANATOLIA",
+   "value": 42.11,
+   "lat": 38.4,
+   "lon": 42.1083,
+   "style": "city",
+   "fact": "15 km from Lake Van",
+   "say": "Eight: Bit-leess, just 15 kilometres from Lake Van. 42.11 degrees.",
+   "cap": "Eight: Bitlis, just 15 kilometres from Lake Van. 42.11 degrees."
+  },
+  {
+   "rank": 7,
+   "name": "Şırnak",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 42.46,
+   "lat": 37.52,
+   "lon": 42.459,
+   "style": "city",
+   "fact": "Near the border with Iraq",
+   "say": "Seven: Shur-nahk, near the border with Iraq. 42.46 degrees.",
+   "cap": "Seven: Şırnak, near the border with Iraq. 42.46 degrees."
+  },
+  {
+   "rank": 6,
+   "name": "Ardahan",
+   "sub": "EASTERN ANATOLIA",
+   "value": 42.7,
+   "lat": 41.1111,
+   "lon": 42.7022,
+   "style": "city",
+   "fact": "1,811 m above sea level",
+   "say": "Six: Ar-dah-hahn, 1,811 metres above sea level. 42.70 degrees.",
+   "cap": "Six: Ardahan, 1,811 metres above sea level. 42.70 degrees."
+  },
+  {
+   "rank": 5,
+   "name": "Ağrı",
+   "sub": "EASTERN ANATOLIA",
+   "value": 43.05,
+   "lat": 39.7186,
+   "lon": 43.0508,
+   "style": "city",
+   "fact": "Named after Mount Ararat",
+   "say": "Five: Ah-ruh, named after Mount Ararat. 43.05 degrees.",
+   "cap": "Five: Ağrı, named after Mount Ararat. 43.05 degrees."
+  },
+  {
+   "rank": 4,
+   "name": "Kars",
+   "sub": "EASTERN ANATOLIA",
+   "value": 43.1,
+   "lat": 40.6078,
+   "lon": 43.0958,
+   "style": "city",
+   "fact": "A castle on a rocky hill",
+   "say": "Four: Karss, with its castle on a rocky hill, a whisker further east. 43.10 degrees.",
+   "cap": "Four: Kars, with its castle on a rocky hill, a whisker further east. 43.10 degrees."
+  },
+  {
+   "rank": 3,
+   "name": "Van",
+   "sub": "ON LAKE VAN",
+   "value": 43.38,
+   "lat": 38.4942,
+   "lon": 43.38,
+   "style": "city",
+   "fact": "Home of the Van cat",
+   "say": "Three: Vahn, home of the odd-eyed Vahn cat. 43.38 degrees.",
+   "cap": "Three: Van, home of the odd-eyed Van cat. 43.38 degrees."
+  },
+  {
+   "rank": 2,
+   "name": "Hakkâri",
+   "sub": "EASTERN ANATOLIA",
+   "value": 43.74,
+   "lat": 37.577,
+   "lon": 43.739,
+   "style": "city",
+   "fact": "A mountain city at 1,720 m",
+   "say": "Two: Hah-kah-ree, a mountain city 1,720 metres up. 43.74 degrees.",
+   "cap": "Two: Hakkâri, a mountain city 1,720 metres up. 43.74 degrees."
+  },
+  {
+   "rank": 1,
+   "name": "Iğdır",
+   "sub": "BENEATH MOUNT ARARAT",
+   "value": 44.04,
+   "lat": 39.9208,
+   "lon": 44.0444,
+   "style": "city",
+   "fact": "Türkiye's driest city",
+   "say": "And number one: Uh-durr! 44.04 degrees east, Turkey's driest city, right beneath Mount Ararat.",
+   "cap": "And number one: Iğdır! 44.04 degrees east, Türkiye's driest city, right beneath Mount Ararat."
+  }
+ ],
+ "outro": {
+  "say": "Which one would you visit first? Comment below! Subscribe: sunrise reaches us first!",
+  "cap": "Which one would you visit first? Comment below! Subscribe: sunrise reaches us first!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT FIRST?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}
