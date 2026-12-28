@@ -1,0 +1,170 @@
+{
+ "id": "108-usa-10-fastest-growing-states",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -125,
+   24.5,
+   -66.5,
+   49.5
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "AMERICA'S 10",
+  "FASTEST-GROWING",
+  "STATES"
+ ],
+ "series": "AMERICA'S 10 FASTEST-GROWING STATES",
+ "unit": "%",
+ "barMin": 0,
+ "decimals": 2,
+ "hook": {
+  "say": "America's ten fastest-growing states of 2026, ranked. Florida did not make the list!"
+ },
+ "outro": {
+  "say": "Is your state growing or shrinking? Comment below! Subscribe: this channel is growing too!",
+  "cap": "Is your state growing or shrinking? Comment below! Subscribe: this channel is growing too!"
+ },
+ "outroLines": [
+  "IS YOUR STATE GROWING?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Minnesota",
+   "sub": "MIDWEST",
+   "value": 0.39,
+   "lat": 46.3,
+   "lon": -94.3,
+   "style": "column",
+   "fact": "Edges out Alabama for #10",
+   "say": "Number ten: Minnesota. It edges out Alabama by a hair. 0.39 percent.",
+   "cap": "Number ten: Minnesota. It edges out Alabama by a hair. 0.39 percent."
+  },
+  {
+   "rank": 9,
+   "name": "Montana",
+   "sub": "MOUNTAIN WEST",
+   "value": 0.47,
+   "lat": 47.0,
+   "lon": -109.6,
+   "style": "column",
+   "fact": "Big Sky Country",
+   "say": "Nine: Montana, Big Sky Country. 0.47 percent.",
+   "cap": "Nine: Montana, Big Sky Country. 0.47 percent."
+  },
+  {
+   "rank": 8,
+   "name": "Tennessee",
+   "sub": "SOUTH",
+   "value": 0.51,
+   "lat": 35.85,
+   "lon": -86.4,
+   "style": "column",
+   "fact": "37,000 new people",
+   "say": "Eight: Tennessee, with 37,000 new people. 0.51 percent.",
+   "cap": "Eight: Tennessee, with 37,000 new people. 0.51 percent."
+  },
+  {
+   "rank": 7,
+   "name": "Texas",
+   "sub": "SOUTH",
+   "value": 0.59,
+   "lat": 31.5,
+   "lon": -99.3,
+   "style": "column",
+   "fact": "Added the most people: 188,000",
+   "say": "Seven: Texas. It added the most people, 188,000. 0.59 percent.",
+   "cap": "Seven: Texas. It added the most people, 188,000. 0.59 percent."
+  },
+  {
+   "rank": 6,
+   "name": "South Dakota",
+   "sub": "MIDWEST",
+   "value": 0.6,
+   "lat": 44.4,
+   "lon": -100.2,
+   "style": "column",
+   "fact": "Still under 1 million people",
+   "say": "Six: South Dakota, still under 1 million people. 0.60 percent.",
+   "cap": "Six: South Dakota, still under 1 million people. 0.60 percent."
+  },
+  {
+   "rank": 5,
+   "name": "Delaware",
+   "sub": "MID-ATLANTIC",
+   "value": 0.66,
+   "lat": 39.0,
+   "lon": -75.5,
+   "style": "column",
+   "fact": "Just 7,000 new people",
+   "say": "Five: tiny Delaware, with just 7,000 new people. 0.66 percent.",
+   "cap": "Five: tiny Delaware, with just 7,000 new people. 0.66 percent."
+  },
+  {
+   "rank": 4,
+   "name": "Utah",
+   "sub": "MOUNTAIN WEST",
+   "value": 0.79,
+   "lat": 39.3,
+   "lon": -111.7,
+   "style": "column",
+   "fact": "The youngest population",
+   "say": "Four: Utah, with the youngest population. 0.79 percent.",
+   "cap": "Four: Utah, with the youngest population. 0.79 percent."
+  },
+  {
+   "rank": 3,
+   "name": "North Carolina",
+   "sub": "SOUTH",
+   "value": 0.85,
+   "lat": 35.5,
+   "lon": -79.4,
+   "style": "column",
+   "fact": "Second only to Texas in new people",
+   "say": "Three: North Carolina, second only to Texas in new people. 0.85 percent.",
+   "cap": "Three: North Carolina, second only to Texas in new people. 0.85 percent."
+  },
+  {
+   "rank": 2,
+   "name": "South Carolina",
+   "sub": "SOUTH",
+   "value": 1.13,
+   "lat": 33.9,
+   "lon": -80.9,
+   "style": "column",
+   "fact": "The only other state above 1%",
+   "say": "Two: South Carolina, the only other state above 1 percent. 1.13 percent.",
+   "cap": "Two: South Carolina, the only other state above 1 percent. 1.13 percent."
+  },
+  {
+   "rank": 1,
+   "name": "Idaho",
+   "sub": "MOUNTAIN WEST",
+   "value": 1.4,
+   "lat": 44.3,
+   "lon": -114.6,
+   "style": "column",
+   "fact": "9 times the national rate",
+   "say": "And number one: Idaho! 1.40 percent. That is 9 times the national rate.",
+   "cap": "And number one: Idaho! 1.40 percent. That is 9 times the national rate."
+  }
+ ]
+}
