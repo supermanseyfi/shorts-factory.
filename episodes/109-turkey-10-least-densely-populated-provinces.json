@@ -1,0 +1,169 @@
+{
+ "id": "109-turkey-10-least-densely-populated-provinces",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ],
+  "outro": "overview",
+  "frame": [
+   23,
+   34.5,
+   46,
+   43.5
+  ]
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "EMPTIEST",
+  "PROVINCES"
+ ],
+ "series": "TÜRKİYE'S 10 EMPTIEST PROVINCES",
+ "unit": "per km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Turkey's ten emptiest provinces, ranked. Istanbul squeezes in 2,943 people per square kilometer. These have under 30!",
+  "cap": "Türkiye's ten emptiest provinces, ranked. İstanbul squeezes in 2,943 people per square kilometer. These have under 30!"
+ },
+ "outro": {
+  "say": "Would you swap the city for all this space? Comment below! Subscribe: plenty of elbow room here!",
+  "cap": "Would you swap the city for all this space? Comment below! Subscribe: plenty of elbow room here!"
+ },
+ "outroLines": [
+  "CITY OR ALL THIS SPACE?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Kastamonu",
+   "sub": "BLACK SEA REGION",
+   "value": 29,
+   "lat": 41.38,
+   "lon": 33.78,
+   "style": "column",
+   "fact": "Two thirds of it is forest",
+   "say": "Number ten: Kah-stah-moh-noo, where forest covers two thirds of the land. 29 people per square kilometer.",
+   "cap": "Number ten: Kastamonu, where forest covers two thirds of the land. 29 people per square kilometer."
+  },
+  {
+   "rank": 9,
+   "name": "Çankırı",
+   "sub": "CENTRAL ANATOLIA",
+   "value": 26,
+   "lat": 40.6,
+   "lon": 33.62,
+   "style": "column",
+   "fact": "Home of an ancient salt cave",
+   "say": "Nine: Chahn-kuh-ruh, home of an ancient salt cave. 26.",
+   "cap": "Nine: Çankırı, home of an ancient salt cave. 26."
+  },
+  {
+   "rank": 8,
+   "name": "Kars",
+   "sub": "EASTERN ANATOLIA",
+   "value": 26,
+   "lat": 40.6,
+   "lon": 43.1,
+   "style": "column",
+   "fact": "Home of the ruins of Ani",
+   "say": "Eight: Kars, home of the ruined city of Ah-nee. Also 26.",
+   "cap": "Eight: Kars, home of the ruined city of Ani. Also 26."
+  },
+  {
+   "rank": 7,
+   "name": "Artvin",
+   "sub": "BLACK SEA REGION",
+   "value": 23,
+   "lat": 41.18,
+   "lon": 41.82,
+   "style": "column",
+   "fact": "Steep valleys of the Kaçkar Mountains",
+   "say": "Seven: Art-veen, steep green valleys under the Kotch-car Mountains. 23.",
+   "cap": "Seven: Artvin, steep green valleys under the Kaçkar Mountains. 23."
+  },
+  {
+   "rank": 6,
+   "name": "Bayburt",
+   "sub": "BLACK SEA REGION",
+   "value": 22,
+   "lat": 40.26,
+   "lon": 40.23,
+   "style": "column",
+   "fact": "Türkiye's least populated province",
+   "say": "Six: Bye-burt, Turkey's least populated province. 22.",
+   "cap": "Six: Bayburt, Türkiye's least populated province. 22."
+  },
+  {
+   "rank": 5,
+   "name": "Sivas",
+   "sub": "CENTRAL ANATOLIA",
+   "value": 22,
+   "lat": 39.75,
+   "lon": 37.02,
+   "style": "column",
+   "fact": "Türkiye's second largest province",
+   "say": "Five: See-vahs, Turkey's second largest province. Also 22.",
+   "cap": "Five: Sivas, Türkiye's second largest province. Also 22."
+  },
+  {
+   "rank": 4,
+   "name": "Gümüşhane",
+   "sub": "BLACK SEA REGION",
+   "value": 21,
+   "lat": 40.46,
+   "lon": 39.48,
+   "style": "column",
+   "fact": "An old silver-mining town",
+   "say": "Four: Goo-moosh-hah-nay, an old silver-mining town. 21.",
+   "cap": "Four: Gümüşhane, an old silver-mining town. 21."
+  },
+  {
+   "rank": 3,
+   "name": "Erzincan",
+   "sub": "EASTERN ANATOLIA",
+   "value": 21,
+   "lat": 39.75,
+   "lon": 39.49,
+   "style": "column",
+   "fact": "On the upper Euphrates",
+   "say": "Three: Air-zin-jahn, on the upper Euphrates. Also 21.",
+   "cap": "Three: Erzincan, on the upper Euphrates. Also 21."
+  },
+  {
+   "rank": 2,
+   "name": "Ardahan",
+   "sub": "EASTERN ANATOLIA",
+   "value": 19,
+   "lat": 41.11,
+   "lon": 42.7,
+   "style": "column",
+   "fact": "A high plateau by the Caucasus",
+   "say": "Two: Ar-dah-hahn, a high, cold plateau by the Caucasus. 19.",
+   "cap": "Two: Ardahan, a high, cold plateau by the Caucasus. 19."
+  },
+  {
+   "rank": 1,
+   "name": "Tunceli",
+   "sub": "EASTERN ANATOLIA",
+   "value": 11,
+   "lat": 39.11,
+   "lon": 39.55,
+   "style": "column",
+   "fact": "A tenth of the national average",
+   "say": "And number one: Toonjelly! Only 11 people per square kilometer, a tenth of the national average.",
+   "cap": "And number one: Tunceli! Only 11 people per square kilometer, a tenth of the national average."
+  }
+ ]
+}
