@@ -1,0 +1,169 @@
+{
+ "id": "112-turkey-10-smallest-provinces",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ],
+  "outro": "overview",
+  "frame": [
+   23,
+   34.5,
+   46,
+   43.5
+  ]
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "SMALLEST",
+  "PROVINCES"
+ ],
+ "series": "TÜRKİYE'S 10 SMALLEST PROVINCES",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Turkey's ten smallest provinces, ranked. Kon-yah could swallow number one 48 times!",
+  "cap": "Türkiye's ten smallest provinces, ranked. Konya could swallow number one 48 times!"
+ },
+ "outro": {
+  "say": "Could you cross yours in an hour? Comment below! Subscribe: small provinces, big rankings!",
+  "cap": "Could you cross yours in an hour? Comment below! Subscribe: small provinces, big rankings!"
+ },
+ "outroLines": [
+  "CROSS YOURS IN AN HOUR?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Rize",
+   "sub": "BLACK SEA REGION",
+   "value": 3922,
+   "lat": 40.95,
+   "lon": 40.75,
+   "style": "column",
+   "fact": "Türkiye's tea capital",
+   "say": "Number ten: Ree-zeh, Turkey's tea capital. 3,922 square kilometers.",
+   "cap": "Number ten: Rize, Türkiye's tea capital. 3,922 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Bayburt",
+   "sub": "BLACK SEA REGION",
+   "value": 3739,
+   "lat": 40.26,
+   "lon": 40.23,
+   "style": "column",
+   "fact": "Also the least populated province",
+   "say": "Nine: Bye-burt, the least populated province. 3,739.",
+   "cap": "Nine: Bayburt, the least populated province. 3,739."
+  },
+  {
+   "rank": 8,
+   "name": "Kocaeli",
+   "sub": "MARMARA REGION",
+   "value": 3625,
+   "lat": 40.82,
+   "lon": 29.95,
+   "style": "column",
+   "fact": "Over 2 million people live here",
+   "say": "Eight: Ko-jah-eh-lee, home to over 2 million people. 3,625.",
+   "cap": "Eight: Kocaeli, home to over 2 million people. 3,625."
+  },
+  {
+   "rank": 7,
+   "name": "Iğdır",
+   "sub": "EASTERN ANATOLIA",
+   "value": 3588,
+   "lat": 39.92,
+   "lon": 43.9,
+   "style": "column",
+   "fact": "At the foot of Mount Ararat",
+   "say": "Seven: Uh-durr, beneath Mount Ararat. 3,588.",
+   "cap": "Seven: Iğdır, beneath Mount Ararat. 3,588."
+  },
+  {
+   "rank": 6,
+   "name": "Zonguldak",
+   "sub": "BLACK SEA REGION",
+   "value": 3310,
+   "lat": 41.3,
+   "lon": 31.85,
+   "style": "column",
+   "fact": "Türkiye's coal-mining capital",
+   "say": "Six: Zon-gool-dock, the coal-mining capital. 3,310.",
+   "cap": "Six: Zonguldak, the coal-mining capital. 3,310."
+  },
+  {
+   "rank": 5,
+   "name": "Osmaniye",
+   "sub": "MEDITERRANEAN REGION",
+   "value": 3196,
+   "lat": 37.2,
+   "lon": 36.25,
+   "style": "column",
+   "fact": "Famous for its peanuts",
+   "say": "Five: Oss-mah-nee-yeh, famous for its peanuts. 3,196.",
+   "cap": "Five: Osmaniye, famous for its peanuts. 3,196."
+  },
+  {
+   "rank": 4,
+   "name": "Düzce",
+   "sub": "BLACK SEA REGION",
+   "value": 2593,
+   "lat": 40.85,
+   "lon": 31.2,
+   "style": "column",
+   "fact": "The newest province, since 1999",
+   "say": "Four: Dooz-jeh, the newest province, created in 1999. 2,593.",
+   "cap": "Four: Düzce, the newest province, created in 1999. 2,593."
+  },
+  {
+   "rank": 3,
+   "name": "Bartın",
+   "sub": "BLACK SEA REGION",
+   "value": 2080,
+   "lat": 41.6,
+   "lon": 32.4,
+   "style": "column",
+   "fact": "Home of the harbor town Amasra",
+   "say": "Three: Bar-tun, home of pretty Ah-mahs-rah. 2,080.",
+   "cap": "Three: Bartın, home of pretty Amasra. 2,080."
+  },
+  {
+   "rank": 2,
+   "name": "Kilis",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1428,
+   "lat": 36.8,
+   "lon": 37.1,
+   "style": "column",
+   "fact": "A province only since 1995",
+   "say": "Two: Kee-liss, a province only since 1995. 1,428.",
+   "cap": "Two: Kilis, a province only since 1995. 1,428."
+  },
+  {
+   "rank": 1,
+   "name": "Yalova",
+   "sub": "MARMARA REGION",
+   "value": 850,
+   "lat": 40.6,
+   "lon": 29.2,
+   "style": "column",
+   "fact": "Barely bigger than New York City",
+   "say": "And number one: Yah-loh-vah! Only 850, barely bigger than New York City.",
+   "cap": "And number one: Yalova! Only 850, barely bigger than New York City."
+  }
+ ]
+}
