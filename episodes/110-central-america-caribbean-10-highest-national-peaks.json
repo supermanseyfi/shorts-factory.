@@ -1,0 +1,182 @@
+{
+ "id": "110-central-america-caribbean-10-highest-national-peaks",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -80.5,
+   15
+  ],
+  "highlight": [
+   "320",
+   "188",
+   "591",
+   "214",
+   "340",
+   "222",
+   "332",
+   "388",
+   "558",
+   "192"
+  ],
+  "scale": 1.5,
+  "frame": [
+   -97,
+   3,
+   -64,
+   27
+  ],
+  "outro": "overview",
+  "detail": "data/coast-caribbean.json",
+  "flatIslands": 1.2
+ },
+ "title": [
+  "CENTRAL AMERICA",
+  "& THE CARIBBEAN",
+  "10 HIGHEST NATIONAL PEAKS"
+ ],
+ "series": "10 HIGHEST NATIONAL PEAKS",
+ "unit": "m",
+ "barMin": 1000,
+ "snow": false,
+ "solo": 2.8,
+ "hook": {
+  "say": "Central America and the Caribbean: every country's highest peak, ranked!",
+  "cap": "Central America and the Caribbean: every country's highest peak, ranked!"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "Pico Turquino",
+   "sub": "CUBA · SIERRA MAESTRA",
+   "value": 1974,
+   "lat": 19.9897,
+   "lon": -76.8361,
+   "style": "massif",
+   "fact": "The crown of the Sierra Maestra",
+   "say": "Number ten: Cuba's Pee-koh Toor-kee-no. 1974 meters.",
+   "cap": "Number ten: Cuba's Pico Turquino. 1,974 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Mogotón",
+   "sub": "NICARAGUA · HONDURAS BORDER",
+   "value": 2106,
+   "lat": 13.7625,
+   "lon": -86.3819,
+   "style": "massif",
+   "fact": "Right on the Honduran border",
+   "say": "Nine: Nicaragua's Moh-go-tone, on the Honduran border. 2106.",
+   "cap": "Nine: Nicaragua's Mogotón, on the Honduran border. 2,106."
+  },
+  {
+   "rank": 8,
+   "name": "Blue Mountain Peak",
+   "sub": "JAMAICA · BLUE MOUNTAINS",
+   "value": 2256,
+   "lat": 18.0464,
+   "lon": -76.5786,
+   "style": "massif",
+   "fact": "Famous coffee grows on its slopes",
+   "say": "Eight: Jamaica's Blue Mountain Peak, coffee country. 2256.",
+   "cap": "Eight: Jamaica's Blue Mountain Peak, coffee country. 2,256."
+  },
+  {
+   "rank": 7,
+   "name": "Pic la Selle",
+   "sub": "HAITI · CHAÎNE DE LA SELLE",
+   "value": 2674,
+   "lat": 18.3603,
+   "lon": -71.9756,
+   "style": "jagged",
+   "fact": "Haiti's rooftop",
+   "say": "Seven: Haiti's Peek lah Sell. 2674.",
+   "cap": "Seven: Haiti's Pic la Selle. 2,674."
+  },
+  {
+   "rank": 6,
+   "name": "El Pital",
+   "sub": "EL SALVADOR · HONDURAS BORDER",
+   "value": 2730,
+   "lat": 14.3833,
+   "lon": -89.1167,
+   "style": "massif",
+   "fact": "The coldest spot in El Salvador",
+   "say": "Six: El Salvador's El Pee-tahl, its coldest spot. 2730.",
+   "cap": "Six: El Salvador's El Pital, its coldest spot. 2,730."
+  },
+  {
+   "rank": 5,
+   "name": "Cerro Las Minas",
+   "sub": "HONDURAS · CELAQUE",
+   "value": 2870,
+   "lat": 14.5333,
+   "lon": -88.6833,
+   "style": "massif",
+   "fact": "Hidden in cloud forest",
+   "say": "Five: Honduras's Seh-ro Lahs Mee-nahs, deep in cloud forest. 2870.",
+   "cap": "Five: Honduras's Cerro Las Minas, deep in cloud forest. 2,870."
+  },
+  {
+   "rank": 4,
+   "name": "Pico Duarte",
+   "sub": "DOMINICAN REPUBLIC",
+   "value": 3098,
+   "lat": 19.0231,
+   "lon": -70.9983,
+   "style": "jagged",
+   "fact": "The highest peak in the Caribbean",
+   "say": "Four: the Dominican Republic's Pee-koh Dwar-tay, the Caribbean's highest. 3098.",
+   "cap": "Four: the Dominican Republic's Pico Duarte, the Caribbean's highest. 3,098."
+  },
+  {
+   "rank": 3,
+   "name": "Volcán Barú",
+   "sub": "PANAMA · CHIRIQUÍ",
+   "value": 3474,
+   "lat": 8.8083,
+   "lon": -82.5425,
+   "style": "volcano",
+   "fact": "Two oceans visible from the top",
+   "say": "Three: Panama's Bah-roo volcano. You can see two oceans! 3474.",
+   "cap": "Three: Panama's Barú volcano. You can see two oceans! 3,474."
+  },
+  {
+   "rank": 2,
+   "name": "Cerro Chirripó",
+   "sub": "COSTA RICA · TALAMANCA",
+   "value": 3819,
+   "lat": 9.4841,
+   "lon": -83.4887,
+   "style": "jagged",
+   "fact": "Carved by Ice Age glaciers",
+   "say": "Two: Costa Rica's Chee-ree-poh, carved by glaciers. 3819.",
+   "cap": "Two: Costa Rica's Chirripó, carved by glaciers. 3,819."
+  },
+  {
+   "rank": 1,
+   "name": "Volcán Tajumulco",
+   "sub": "GUATEMALA · SAN MARCOS",
+   "value": 4220,
+   "lat": 15.0434,
+   "lon": -91.9034,
+   "style": "volcano",
+   "fact": "The roof of Central America",
+   "say": "And number one: Guatemala's Tah-hoo-mool-koh volcano! 4220 meters, the roof of Central America.",
+   "cap": "And number one: Guatemala's Tajumulco volcano! 4,220 meters, the roof of Central America."
+  }
+ ],
+ "outro": {
+  "say": "Which would you climb? Comment below! Subscribe for more peak geography!",
+  "cap": "Which would you climb? Comment below! Subscribe for more peak geography!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU CLIMB?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}
