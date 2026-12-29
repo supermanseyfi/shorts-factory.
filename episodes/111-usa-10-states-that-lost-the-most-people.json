@@ -1,0 +1,170 @@
+{
+ "id": "111-usa-10-states-that-lost-the-most-people",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -125,
+   24.5,
+   -66.5,
+   49.5
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "10 STATES THAT",
+  "LOST THE MOST",
+  "PEOPLE IN 2026"
+ ],
+ "series": "10 STATES THAT LOST THE MOST PEOPLE",
+ "unit": "people",
+ "barMin": 0,
+ "hook": {
+  "say": "The ten states that lost the most people in 2026. Number one lost almost as many as the rest combined!"
+ },
+ "outro": {
+  "say": "Is your state shrinking? Comment below! Subscribe: we are not going anywhere!",
+  "cap": "Is your state shrinking? Comment below! Subscribe: we are not going anywhere!"
+ },
+ "outroLines": [
+  "IS YOUR STATE SHRINKING?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "New Jersey",
+   "sub": "MID-ATLANTIC",
+   "value": 4532,
+   "lat": 40.1,
+   "lon": -74.6,
+   "style": "column",
+   "fact": "Edges out Mississippi for #10",
+   "say": "Number ten: New Jersey. It edges out Mississippi. 4,532 people.",
+   "cap": "Number ten: New Jersey. It edges out Mississippi. 4,532 people."
+  },
+  {
+   "rank": 9,
+   "name": "Oregon",
+   "sub": "PACIFIC NORTHWEST",
+   "value": 4654,
+   "lat": 43.9,
+   "lon": -120.6,
+   "style": "column",
+   "fact": "Just 122 more than New Jersey",
+   "say": "Nine: Oregon, just 122 ahead. 4,654.",
+   "cap": "Nine: Oregon, just 122 ahead. 4,654."
+  },
+  {
+   "rank": 8,
+   "name": "Connecticut",
+   "sub": "NEW ENGLAND",
+   "value": 5459,
+   "lat": 41.6,
+   "lon": -72.7,
+   "style": "column",
+   "fact": "About 15 people a day",
+   "say": "Eight: Connecticut. About 15 people a day. 5,459.",
+   "cap": "Eight: Connecticut. About 15 people a day. 5,459."
+  },
+  {
+   "rank": 7,
+   "name": "Massachusetts",
+   "sub": "NEW ENGLAND",
+   "value": 8556,
+   "lat": 42.3,
+   "lon": -71.9,
+   "style": "column",
+   "fact": "Still over 7 million people",
+   "say": "Seven: Massachusetts, still over 7 million strong. 8,556.",
+   "cap": "Seven: Massachusetts, still over 7 million strong. 8,556."
+  },
+  {
+   "rank": 6,
+   "name": "New Mexico",
+   "sub": "SOUTHWEST",
+   "value": 9018,
+   "lat": 34.4,
+   "lon": -106.1,
+   "style": "column",
+   "fact": "The steepest drop of the ten: 0.42%",
+   "say": "Six: New Mexico, the steepest drop in percent. 9,018.",
+   "cap": "Six: New Mexico, the steepest drop in percent. 9,018."
+  },
+  {
+   "rank": 5,
+   "name": "Louisiana",
+   "sub": "SOUTH",
+   "value": 9614,
+   "lat": 31.0,
+   "lon": -92.0,
+   "style": "column",
+   "fact": "Down 0.21%",
+   "say": "Five: Louisiana, down 0.21 percent. 9,614.",
+   "cap": "Five: Louisiana, down 0.21 percent. 9,614."
+  },
+  {
+   "rank": 4,
+   "name": "Maryland",
+   "sub": "MID-ATLANTIC",
+   "value": 12909,
+   "lat": 39.0,
+   "lon": -76.8,
+   "style": "column",
+   "fact": "The first loss above 10,000",
+   "say": "Four: Maryland, the first above 10,000. 12,909.",
+   "cap": "Four: Maryland, the first above 10,000. 12,909."
+  },
+  {
+   "rank": 3,
+   "name": "Illinois",
+   "sub": "MIDWEST",
+   "value": 29374,
+   "lat": 40.0,
+   "lon": -89.2,
+   "style": "column",
+   "fact": "The only Midwest state here",
+   "say": "Three: Illinois, the only Midwest state here. 29,374.",
+   "cap": "Three: Illinois, the only Midwest state here. 29,374."
+  },
+  {
+   "rank": 2,
+   "name": "New York",
+   "sub": "NORTHEAST",
+   "value": 47690,
+   "lat": 42.9,
+   "lon": -75.5,
+   "style": "column",
+   "fact": "Now 19.9 million people",
+   "say": "Two: New York, now at 19.9 million. 47,690.",
+   "cap": "Two: New York, now at 19.9 million. 47,690."
+  },
+  {
+   "rank": 1,
+   "name": "California",
+   "sub": "WEST COAST",
+   "value": 128853,
+   "lat": 36.8,
+   "lon": -119.6,
+   "style": "column",
+   "fact": "Still #1 in population: 39 million",
+   "say": "And number one: California! 128,853 people. Still the biggest state by far.",
+   "cap": "And number one: California! 128,853 people. Still the biggest state by far."
+  }
+ ],
+ "heightPow": 0.5
+}
