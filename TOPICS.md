@@ -220,7 +220,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 highest national high points in South America, or in Southeast Asia (Aconcagua, Huascarán, Sajama, Chimborazo ... / Hkakabo Razi, Puncak Jaya, Kinabalu, Fansipan ...; one per country; style: jagged/volcano) — check overlap with episode 034 first
 - [ ] The 10 highest volcanoes in Central America (Tajumulco 4,220 m, Tacaná 4,060, Acatenango 3,976, Fuego, Santa María, Agua, Irazú, Barú ...; most are in Guatemala; style: volcano)
 
-- [ ] The 10 US states that gained the most people in 2026 in numbers (Texas 188,000, North Carolina, Florida? ...; Census Bureau Vintage 2026, year to 1 July 2026; style: column) — the mirror of episode 111; check overlap with episode 108 first
+- [ ] The 10 US states that gained the most people in 2026 in numbers (Texas 188,000, North Carolina, Florida? ...; Census Bureau Vintage 2026, year to 1 July 2026; style: column) — the mirror of episode 111; check overlap with episode 108 first — in progress 2026-12-30 13:07 UTC
 - [ ] The 10 biggest US cities that are not state capitals (New York, Los Angeles, Chicago, Houston ...; 2020 census; style: column)
 
 - [ ] The 10 smallest provinces of Türkiye by population that are not in episode 091, or the 10 provinces with the fewest districts (Bayburt 3, Yalova 6, Kilis 4 ...; style: column) — check overlap with episodes 091 and 112 first
