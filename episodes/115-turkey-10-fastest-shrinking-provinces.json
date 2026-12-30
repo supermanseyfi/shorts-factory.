@@ -1,0 +1,171 @@
+{
+ "id": "115-turkey-10-fastest-shrinking-provinces",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   41.2,
+   39.4
+  ],
+  "highlight": [
+   "792"
+  ],
+  "scale": 2.5,
+  "outro": "overview",
+  "frame": [
+   37.2,
+   36.2,
+   45.2,
+   42.4
+  ]
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "FASTEST-SHRINKING",
+  "PROVINCES"
+ ],
+ "series": "TÜRKİYE'S 10 FASTEST-SHRINKING PROVINCES",
+ "unit": "%",
+ "barMin": 0,
+ "decimals": 2,
+ "hook": {
+  "say": "Turkey's ten fastest-shrinking provinces of 2025, ranked. All ten are in the east!",
+  "cap": "Türkiye's ten fastest-shrinking provinces of 2025, ranked. All ten are in the east!"
+ },
+ "outro": {
+  "say": "Would you move east? Comment below! Subscribe: our numbers only go up!",
+  "cap": "Would you move east? Comment below! Subscribe: our numbers only go up!"
+ },
+ "outroLines": [
+  "WOULD YOU MOVE EAST?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 3,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Hakkâri",
+   "sub": "EASTERN ANATOLIA",
+   "value": 0.89,
+   "lat": 37.577,
+   "lon": 43.739,
+   "style": "column",
+   "fact": "Edges out Sivas for #10",
+   "say": "Number ten: Hah-kah-ree, a mountain province that edges out See-vahs. Down 0.89 percent.",
+   "cap": "Number ten: Hakkâri, a mountain province that edges out Sivas. Down 0.89 percent."
+  },
+  {
+   "rank": 9,
+   "name": "Bayburt",
+   "sub": "BLACK SEA REGION",
+   "value": 1.0,
+   "lat": 40.26,
+   "lon": 40.23,
+   "style": "column",
+   "fact": "Türkiye's least populated province",
+   "say": "Nine: Bye-burt, already the least populated province. 1.00 percent.",
+   "cap": "Nine: Bayburt, already the least populated province. 1.00 percent."
+  },
+  {
+   "rank": 8,
+   "name": "Artvin",
+   "sub": "BLACK SEA REGION",
+   "value": 1.03,
+   "lat": 41.18,
+   "lon": 41.82,
+   "style": "column",
+   "fact": "Home of Türkiye's tallest dam",
+   "say": "Eight: Art-veen, home of Turkey's tallest dam. 1.03.",
+   "cap": "Eight: Artvin, home of Türkiye's tallest dam. 1.03."
+  },
+  {
+   "rank": 7,
+   "name": "Ardahan",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1.05,
+   "lat": 41.11,
+   "lon": 42.7,
+   "style": "column",
+   "fact": "A cold plateau by the Caucasus",
+   "say": "Seven: Ar-dah-hahn, a cold plateau by the Caucasus. 1.05.",
+   "cap": "Seven: Ardahan, a cold plateau by the Caucasus. 1.05."
+  },
+  {
+   "rank": 6,
+   "name": "Erzurum",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1.09,
+   "lat": 39.9,
+   "lon": 41.27,
+   "style": "column",
+   "fact": "The biggest city of the east",
+   "say": "Six: Air-zoo-room, the biggest city of the east. 1.09.",
+   "cap": "Six: Erzurum, the biggest city of the east. 1.09."
+  },
+  {
+   "rank": 5,
+   "name": "Siirt",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1.21,
+   "lat": 37.93,
+   "lon": 41.95,
+   "style": "column",
+   "fact": "Famous for its pistachios",
+   "say": "Five: See-eert, famous for its pistachios. 1.21.",
+   "cap": "Five: Siirt, famous for its pistachios. 1.21."
+  },
+  {
+   "rank": 4,
+   "name": "Kars",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1.22,
+   "lat": 40.6,
+   "lon": 43.1,
+   "style": "column",
+   "fact": "Home of the ruins of Ani",
+   "say": "Four: Karss, home of ruined Ah-nee, a whisker ahead. 1.22.",
+   "cap": "Four: Kars, home of ruined Ani, a whisker ahead. 1.22."
+  },
+  {
+   "rank": 3,
+   "name": "Ağrı",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1.66,
+   "lat": 39.72,
+   "lon": 43.05,
+   "style": "column",
+   "fact": "Lost the most people: 8,312",
+   "say": "Three: Ah-ruh. It lost the most people of all: 8,312. That is 1.66 percent.",
+   "cap": "Three: Ağrı. It lost the most people of all: 8,312. That is 1.66 percent."
+  },
+  {
+   "rank": 2,
+   "name": "Tunceli",
+   "sub": "EASTERN ANATOLIA",
+   "value": 1.77,
+   "lat": 39.11,
+   "lon": 39.55,
+   "style": "column",
+   "fact": "Türkiye's emptiest province",
+   "say": "Two: Toonjelly, already Turkey's emptiest province. 1.77.",
+   "cap": "Two: Tunceli, already Türkiye's emptiest province. 1.77."
+  },
+  {
+   "rank": 1,
+   "name": "Gümüşhane",
+   "sub": "BLACK SEA REGION",
+   "value": 2.67,
+   "lat": 40.46,
+   "lon": 39.48,
+   "style": "column",
+   "fact": "Lost 1 resident in 37",
+   "say": "And number one: Goo-moosh-hah-nay! Down 2.67 percent: one resident in 37, gone in a year.",
+   "cap": "And number one: Gümüşhane! Down 2.67 percent: one resident in 37, gone in a year."
+  }
+ ]
+}
