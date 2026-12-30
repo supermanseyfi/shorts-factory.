@@ -1,0 +1,178 @@
+{
+ "id": "113-cape-verde-10-largest-islands",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.2
+ },
+ "map": {
+  "center": [
+   -24.0,
+   16.0
+  ],
+  "highlight": [],
+  "scale": 8,
+  "detail": "data/coast-132.json",
+  "frame": [
+   -25.8,
+   14.4,
+   -22.3,
+   17.6
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "CAPE VERDE'S",
+  "10 LARGEST",
+  "ISLANDS"
+ ],
+ "series": "CAPE VERDE'S 10 LARGEST ISLANDS",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "Cape Verde has just ten islands. Here they all are, ranked by size!",
+  "cap": "Cape Verde has just ten islands. Here they all are, ranked by size!"
+ },
+ "outro": {
+  "say": "Which island would you pick? Comment below! Subscribe: more islands are on the way!",
+  "cap": "Which island would you pick? Comment below! Subscribe: more islands are on the way!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU PICK?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "items": [
+  {
+   "rank": 10,
+   "name": "Santa Luzia",
+   "sub": "BARLAVENTO · UNINHABITED",
+   "value": 35,
+   "lat": 16.767,
+   "lon": -24.745,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Nature reserve with no residents",
+   "say": "Number ten: Santa Loo-zee-ah, the only one with no people at all. 35 square kilometers.",
+   "cap": "Number ten: Santa Luzia, the only one with no people at all. 35 square kilometers."
+  },
+  {
+   "rank": 9,
+   "name": "Brava",
+   "sub": "SOTAVENTO · FAR SOUTHWEST",
+   "value": 67,
+   "lat": 14.851,
+   "lon": -24.706,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Known as the island of flowers",
+   "say": "Nine: Brava, the island of flowers. 67.",
+   "cap": "Nine: Brava, the island of flowers. 67."
+  },
+  {
+   "rank": 8,
+   "name": "Sal",
+   "sub": "BARLAVENTO · NORTHEAST",
+   "value": 216,
+   "lat": 16.736,
+   "lon": -22.931,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Sal means salt in Portuguese",
+   "say": "Eight: Sahl, named after its salt. 216.",
+   "cap": "Eight: Sal, named after its salt. 216."
+  },
+  {
+   "rank": 7,
+   "name": "São Vicente",
+   "sub": "BARLAVENTO · MINDELO",
+   "value": 227,
+   "lat": 16.846,
+   "lon": -24.968,
+   "style": "island",
+   "camAngle": 2.5,
+   "fact": "Mindelo is the country's second city",
+   "say": "Seven: Sau Vee-sent, home of the port city Min-deh-loo. 227.",
+   "cap": "Seven: São Vicente, home of the port city Mindelo. 227."
+  },
+  {
+   "rank": 6,
+   "name": "Maio",
+   "sub": "SOTAVENTO · EAST OF SANTIAGO",
+   "value": 269,
+   "lat": 15.217,
+   "lon": -23.161,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Named after the month of May",
+   "say": "Six: My-oo, named after the month of May. 269.",
+   "cap": "Six: Maio, named after the month of May. 269."
+  },
+  {
+   "rank": 5,
+   "name": "São Nicolau",
+   "sub": "BARLAVENTO · MONTE GORDO",
+   "value": 388,
+   "lat": 16.598,
+   "lon": -24.256,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A long ridge of green mountains",
+   "say": "Five: Sau Nee-koh-lau, a long ridge of green mountains. 388.",
+   "cap": "Five: São Nicolau, a long ridge of green mountains. 388."
+  },
+  {
+   "rank": 4,
+   "name": "Fogo",
+   "sub": "SOTAVENTO · PICO DO FOGO 2,829 M",
+   "value": 476,
+   "lat": 14.929,
+   "lon": -24.384,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "One active volcano · last erupted 2014",
+   "say": "Four: Foh-goo, one giant active volcano. 476.",
+   "cap": "Four: Fogo, one giant active volcano. 476."
+  },
+  {
+   "rank": 3,
+   "name": "Boa Vista",
+   "sub": "BARLAVENTO · EASTERNMOST",
+   "value": 620,
+   "lat": 16.097,
+   "lon": -22.814,
+   "style": "island",
+   "camAngle": 0.6,
+   "fact": "Desert dunes and turtle beaches",
+   "say": "Three: Boa Vista, covered in desert dunes. 620.",
+   "cap": "Three: Boa Vista, covered in desert dunes. 620."
+  },
+  {
+   "rank": 2,
+   "name": "Santo Antão",
+   "sub": "BARLAVENTO · FAR NORTHWEST",
+   "value": 779,
+   "lat": 17.056,
+   "lon": -25.17,
+   "style": "island",
+   "camAngle": -0.64,
+   "fact": "Westernmost island of Africa",
+   "say": "Two: Santoo An-towng, the westernmost island of Africa. 779.",
+   "cap": "Two: Santo Antão, the westernmost island of Africa. 779."
+  },
+  {
+   "rank": 1,
+   "name": "Santiago",
+   "sub": "SOTAVENTO · PRAIA, THE CAPITAL",
+   "value": 991,
+   "lat": 15.084,
+   "lon": -23.625,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home to over half of Cape Verde",
+   "say": "And number one: Santiago, home to over half the country! 991 square kilometers.",
+   "cap": "And number one: Santiago, home to over half the country! 991 square kilometers."
+  }
+ ]
+}
