@@ -1,0 +1,170 @@
+{
+ "id": "114-usa-10-states-that-gained-the-most-people",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -125,
+   24.5,
+   -66.5,
+   49.5
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "10 STATES THAT",
+  "GAINED THE MOST",
+  "PEOPLE IN 2026"
+ ],
+ "series": "10 STATES THAT GAINED THE MOST PEOPLE",
+ "unit": "people",
+ "barMin": 0,
+ "hook": {
+  "say": "The ten states that gained the most people in 2026. Together they added more than the whole country!"
+ },
+ "outro": {
+  "say": "Is your state on the list? Comment below! Subscribe: this channel is growing too!",
+  "cap": "Is your state on the list? Comment below! Subscribe: this channel is growing too!"
+ },
+ "outroLines": [
+  "IS YOUR STATE GROWING?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Arizona",
+   "sub": "SOUTHWEST",
+   "value": 23511,
+   "lat": 34.2,
+   "lon": -111.7,
+   "style": "column",
+   "fact": "Edges out Minnesota for #10",
+   "say": "Number ten: Arizona, just ahead of Minnesota. 23,511 people.",
+   "cap": "Number ten: Arizona, just ahead of Minnesota. 23,511 people."
+  },
+  {
+   "rank": 9,
+   "name": "Utah",
+   "sub": "MOUNTAIN WEST",
+   "value": 27919,
+   "lat": 39.3,
+   "lon": -111.7,
+   "style": "column",
+   "fact": "Up 0.79%",
+   "say": "Nine: Utah. 27,919.",
+   "cap": "Nine: Utah. 27,919."
+  },
+  {
+   "rank": 8,
+   "name": "Idaho",
+   "sub": "MOUNTAIN WEST",
+   "value": 28487,
+   "lat": 44.2,
+   "lon": -114.5,
+   "style": "column",
+   "fact": "The fastest rate in America: 1.40%",
+   "say": "Eight: Idaho, the fastest rate in America. 28,487.",
+   "cap": "Eight: Idaho, the fastest rate in America. 28,487."
+  },
+  {
+   "rank": 7,
+   "name": "Washington",
+   "sub": "PACIFIC NORTHWEST",
+   "value": 28529,
+   "lat": 47.4,
+   "lon": -120.5,
+   "style": "column",
+   "fact": "Just 42 more than Idaho · now past 8 million",
+   "say": "Seven: Washington, just 42 ahead. 28,529.",
+   "cap": "Seven: Washington, just 42 ahead. 28,529."
+  },
+  {
+   "rank": 6,
+   "name": "Tennessee",
+   "sub": "SOUTH",
+   "value": 37305,
+   "lat": 35.85,
+   "lon": -86.4,
+   "style": "column",
+   "fact": "About 100 people a day",
+   "say": "Six: Tennessee, about 100 people a day. 37,305.",
+   "cap": "Six: Tennessee, about 100 people a day. 37,305."
+  },
+  {
+   "rank": 5,
+   "name": "Georgia",
+   "sub": "SOUTH",
+   "value": 41117,
+   "lat": 32.7,
+   "lon": -83.4,
+   "style": "column",
+   "fact": "Now 11.4 million people",
+   "say": "Five: Georgia, now at 11.4 million. 41,117.",
+   "cap": "Five: Georgia, now at 11.4 million. 41,117."
+  },
+  {
+   "rank": 4,
+   "name": "South Carolina",
+   "sub": "SOUTH",
+   "value": 62995,
+   "lat": 33.9,
+   "lon": -80.9,
+   "style": "column",
+   "fact": "Up 1.13%, second only to Idaho",
+   "say": "Four: South Carolina, second fastest in percent. 62,995.",
+   "cap": "Four: South Carolina, second fastest in percent. 62,995."
+  },
+  {
+   "rank": 3,
+   "name": "Florida",
+   "sub": "SOUTH",
+   "value": 78530,
+   "lat": 28.5,
+   "lon": -81.6,
+   "style": "column",
+   "fact": "Less than half of Texas's gain",
+   "say": "Three: Florida. 78,530.",
+   "cap": "Three: Florida. 78,530."
+  },
+  {
+   "rank": 2,
+   "name": "North Carolina",
+   "sub": "SOUTH",
+   "value": 95398,
+   "lat": 35.5,
+   "lon": -79.2,
+   "style": "column",
+   "fact": "Closing in on Georgia's population",
+   "say": "Two: North Carolina. 95,398.",
+   "cap": "Two: North Carolina. 95,398."
+  },
+  {
+   "rank": 1,
+   "name": "Texas",
+   "sub": "SOUTH",
+   "value": 188429,
+   "lat": 31.3,
+   "lon": -99.3,
+   "style": "column",
+   "fact": "Over a third of US growth",
+   "say": "And number one: Texas! 188,429 people. Over a third of America's growth.",
+   "cap": "And number one: Texas! 188,429 people. Over a third of America's growth."
+  }
+ ],
+ "heightPow": 0.5
+}
