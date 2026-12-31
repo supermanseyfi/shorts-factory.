@@ -232,7 +232,7 @@ Mix Türkiye, the USA and the rest of the world. Avoid politics, tragedy, and an
 - [ ] The 10 US counties that gained the most people in 2025 (Harris +48,695, Collin?, Maricopa +35,411 ...; Table 6 of the Census Bureau's 26 March 2026 county release; style: column) — check overlap with episode 117 first: Harris and Maricopa are in it
 - [ ] The 10 largest US counties by area (San Bernardino 20,057 sq mi, Coconino, Nye, Elko, Mohave ...; the Lower 48 only, or with Alaska's boroughs and census areas under one stated rule; Census Bureau land area; style: column)
 - [ ] The 10 least populated US counties (Loving County, Texas, about 60 people, Kalawao, King, Kenedy, Arthur ...; latest Census Bureau county estimates; style: column) — the mirror of episode 117
-- [ ] The 10 fastest-growing provinces of Türkiye in 2025 (Tekirdağ, Antalya, Muğla, Kocaeli, Gaziantep, Şanlıurfa, Yalova ...; percentage change from TÜİK's ADNKS figures for 2024 and 2025, the full table is on Rudaw; style: column) — the mirror of episode 115
+- [ ] The 10 fastest-growing provinces of Türkiye in 2025 (Tekirdağ, Antalya, Muğla, Kocaeli, Gaziantep, Şanlıurfa, Yalova ...; percentage change from TÜİK's ADNKS figures for 2024 and 2025, the full table is on Rudaw; style: column) — the mirror of episode 115 — in progress 2026-12-31 21:07 UTC
 - [ ] The 10 provinces of Türkiye that lost the most people in 2025 in numbers (Ağrı 8,312, Erzurum 8,128, Van 6,074, Sivas 5,606, Siirt 4,084, Gümüşhane 3,810 ...; TÜİK ADNKS; style: column) — check overlap with episode 115 first: about six of the ten are in it
 
 - [ ] The 10 highest volcanoes in Mexico (Pico de Orizaba 5,636 m, Popocatépetl, Iztaccíhuatl, Nevado de Toluca, Sierra Negra, Malinche ...; style: volcano)
