@@ -1,0 +1,170 @@
+{
+ "id": "117-usa-10-most-populated-counties",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -96,
+   38
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 0.5,
+  "frame": [
+   -125,
+   24.5,
+   -66.5,
+   49.5
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "AMERICA'S 10",
+  "MOST POPULATED",
+  "COUNTIES"
+ ],
+ "series": "AMERICA'S 10 MOST POPULATED COUNTIES",
+ "unit": "",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten biggest counties, ranked. Number one has more people than 40 states!"
+ },
+ "outro": {
+  "say": "Is your county on the list? Comment below! Subscribe: every county counts here!",
+  "cap": "Is your county on the list? Comment below! Subscribe: every county counts here!"
+ },
+ "outroLines": [
+  "IS YOUR COUNTY ON THE LIST?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Riverside County",
+   "sub": "CALIFORNIA",
+   "value": 2544916,
+   "lat": 33.75,
+   "lon": -116.0,
+   "style": "column",
+   "fact": "From LA's suburbs to the Arizona line",
+   "say": "Number ten: Riverside County, California, stretching from the L.A. suburbs to Arizona. 2.54 million people.",
+   "cap": "Number ten: Riverside County, California, stretching from the L.A. suburbs to Arizona. 2.54 million people."
+  },
+  {
+   "rank": 9,
+   "name": "Kings County",
+   "sub": "NEW YORK · BROOKLYN",
+   "value": 2653963,
+   "lat": 40.65,
+   "lon": -73.95,
+   "style": "column",
+   "fact": "Better known as Brooklyn",
+   "say": "Nine: Kings County, New York. You know it as Brooklyn. 2.65 million.",
+   "cap": "Nine: Kings County, New York. You know it as Brooklyn. 2.65 million."
+  },
+  {
+   "rank": 8,
+   "name": "Dallas County",
+   "sub": "TEXAS",
+   "value": 2661397,
+   "lat": 32.77,
+   "lon": -96.78,
+   "style": "column",
+   "fact": "Just 7,434 ahead of Brooklyn",
+   "say": "Eight: Dallas County, Texas, just ahead of Brooklyn. 2.66 million.",
+   "cap": "Eight: Dallas County, Texas, just ahead of Brooklyn. 2.66 million."
+  },
+  {
+   "rank": 7,
+   "name": "Miami-Dade County",
+   "sub": "FLORIDA",
+   "value": 2802029,
+   "lat": 25.62,
+   "lon": -80.5,
+   "style": "column",
+   "fact": "Florida's biggest county",
+   "say": "Seven: Miami-Dade, Florida's biggest county. 2.8 million.",
+   "cap": "Seven: Miami-Dade, Florida's biggest county. 2.8 million."
+  },
+  {
+   "rank": 6,
+   "name": "Orange County",
+   "sub": "CALIFORNIA",
+   "value": 3149507,
+   "lat": 33.68,
+   "lon": -117.78,
+   "style": "column",
+   "fact": "Home of Disneyland",
+   "say": "Six: Orange County, California, home of Disneyland. 3.15 million.",
+   "cap": "Six: Orange County, California, home of Disneyland. 3.15 million."
+  },
+  {
+   "rank": 5,
+   "name": "San Diego County",
+   "sub": "CALIFORNIA",
+   "value": 3282248,
+   "lat": 32.95,
+   "lon": -116.85,
+   "style": "column",
+   "fact": "On the Mexican border",
+   "say": "Five: San Diego County, on the Mexican border. 3.28 million.",
+   "cap": "Five: San Diego County, on the Mexican border. 3.28 million."
+  },
+  {
+   "rank": 4,
+   "name": "Maricopa County",
+   "sub": "ARIZONA · PHOENIX",
+   "value": 4689558,
+   "lat": 33.35,
+   "lon": -112.5,
+   "style": "column",
+   "fact": "Phoenix · gained 35,411 in a year",
+   "say": "Four: Maricopa County, Arizona, home of Phoenix. 4.69 million.",
+   "cap": "Four: Maricopa County, Arizona, home of Phoenix. 4.69 million."
+  },
+  {
+   "rank": 3,
+   "name": "Harris County",
+   "sub": "TEXAS · HOUSTON",
+   "value": 5045026,
+   "lat": 29.86,
+   "lon": -95.4,
+   "style": "column",
+   "fact": "Just passed 5 million · America's biggest gain",
+   "say": "Three: Harris County, Texas. Houston just passed 5 million.",
+   "cap": "Three: Harris County, Texas. Houston just passed 5 million."
+  },
+  {
+   "rank": 2,
+   "name": "Cook County",
+   "sub": "ILLINOIS · CHICAGO",
+   "value": 5194625,
+   "lat": 41.84,
+   "lon": -87.82,
+   "style": "column",
+   "fact": "Only 150,000 ahead of Houston",
+   "say": "Two: Cook County, Illinois. Chicago, only 150,000 ahead of Houston. 5.19 million.",
+   "cap": "Two: Cook County, Illinois. Chicago, only 150,000 ahead of Houston. 5.19 million."
+  },
+  {
+   "rank": 1,
+   "name": "Los Angeles County",
+   "sub": "CALIFORNIA",
+   "value": 9694934,
+   "lat": 34.3,
+   "lon": -118.2,
+   "style": "column",
+   "fact": "More people than 40 states",
+   "say": "And number one: Los Angeles County! 9.7 million people, more than 40 whole states.",
+   "cap": "And number one: Los Angeles County! 9.7 million people, more than 40 whole states."
+  }
+ ]
+}
