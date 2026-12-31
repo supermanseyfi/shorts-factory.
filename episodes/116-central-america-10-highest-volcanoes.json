@@ -1,0 +1,177 @@
+{
+ "id": "116-central-america-10-highest-volcanoes",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -87.5,
+   12
+  ],
+  "highlight": [
+   "320",
+   "084",
+   "222",
+   "340",
+   "558",
+   "188",
+   "591"
+  ],
+  "scale": 5,
+  "frame": [
+   -96.5,
+   6.5,
+   -80.5,
+   17.5
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "CENTRAL AMERICA'S",
+  "10 HIGHEST",
+  "VOLCANOES"
+ ],
+ "series": "CENTRAL AMERICA'S 10 HIGHEST VOLCANOES",
+ "unit": "m",
+ "barMin": 3000,
+ "snow": false,
+ "solo": 7,
+ "hook": {
+  "say": "Central America's ten highest volcanoes, ranked. Seven are in one country!",
+  "cap": "Central America's ten highest volcanoes, ranked. Seven are in one country!"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "Turrialba",
+   "sub": "COSTA RICA · CARTAGO",
+   "value": 3340,
+   "lat": 10.018,
+   "lon": -83.764,
+   "style": "volcano",
+   "fact": "Awake again since 2010",
+   "say": "Number ten: Costa Rica's Too-ree-ahl-bah, awake since 2010. 3340 meters.",
+   "cap": "Number ten: Costa Rica's Turrialba, awake since 2010. 3,340 meters."
+  },
+  {
+   "rank": 9,
+   "name": "Irazú",
+   "sub": "COSTA RICA · CARTAGO",
+   "value": 3432,
+   "lat": 9.979,
+   "lon": -83.852,
+   "style": "volcano",
+   "fact": "Costa Rica's highest volcano",
+   "say": "Nine: Ee-rah-soo, Costa Rica's highest volcano. 3432.",
+   "cap": "Nine: Irazú, Costa Rica's highest volcano. 3,432."
+  },
+  {
+   "rank": 8,
+   "name": "Volcán Barú",
+   "sub": "PANAMA · CHIRIQUÍ",
+   "value": 3474,
+   "lat": 8.8083,
+   "lon": -82.5425,
+   "style": "volcano",
+   "fact": "Panama's highest point",
+   "say": "Eight: Bah-roo, Panama's highest point. 3474.",
+   "cap": "Eight: Barú, Panama's highest point. 3,474."
+  },
+  {
+   "rank": 7,
+   "name": "Atitlán",
+   "sub": "GUATEMALA · SOLOLÁ",
+   "value": 3535,
+   "lat": 14.5828,
+   "lon": -91.1864,
+   "style": "volcano",
+   "fact": "Towers over Lake Atitlán",
+   "say": "Seven: Guatemala's Ah-teet-lahn, above its famous lake. 3535.",
+   "cap": "Seven: Guatemala's Atitlán, above its famous lake. 3,535."
+  },
+  {
+   "rank": 6,
+   "name": "Volcán de Agua",
+   "sub": "GUATEMALA · ANTIGUA",
+   "value": 3760,
+   "lat": 14.4647,
+   "lon": -90.7431,
+   "style": "volcano",
+   "fact": "Towers over Antigua",
+   "say": "Six: Ah-gwah, towering over Antigua. 3760.",
+   "cap": "Six: Agua, towering over Antigua. 3,760."
+  },
+  {
+   "rank": 5,
+   "name": "Volcán de Fuego",
+   "sub": "GUATEMALA · ANTIGUA",
+   "value": 3763,
+   "lat": 14.4728,
+   "lon": -90.8803,
+   "style": "volcano",
+   "fact": "Erupts almost daily",
+   "say": "Five: Fuego, erupting almost daily. 3763.",
+   "cap": "Five: Fuego, erupting almost daily. 3,763."
+  },
+  {
+   "rank": 4,
+   "name": "Santa María",
+   "sub": "GUATEMALA · QUETZALTENANGO",
+   "value": 3772,
+   "lat": 14.7558,
+   "lon": -91.5517,
+   "style": "volcano",
+   "fact": "A giant eruption in 1902",
+   "say": "Four: Santa Maria. Its 1902 eruption was enormous. 3772.",
+   "cap": "Four: Santa María. Its 1902 eruption was enormous. 3,772."
+  },
+  {
+   "rank": 3,
+   "name": "Acatenango",
+   "sub": "GUATEMALA · CHIMALTENANGO",
+   "value": 3976,
+   "lat": 14.5006,
+   "lon": -90.8758,
+   "style": "volcano",
+   "fact": "Front-row views of Fuego",
+   "say": "Three: Ah-kah-teh-nahn-go, with front-row views of Fuego. 3976.",
+   "cap": "Three: Acatenango, with front-row views of Fuego. 3,976."
+  },
+  {
+   "rank": 2,
+   "name": "Tacaná",
+   "sub": "GUATEMALA · MEXICO BORDER",
+   "value": 4060,
+   "lat": 15.13,
+   "lon": -92.1125,
+   "style": "volcano",
+   "fact": "Shared with Mexico",
+   "say": "Two: Tah-kah-nah, shared with Mexico. 4060.",
+   "cap": "Two: Tacaná, shared with Mexico. 4,060."
+  },
+  {
+   "rank": 1,
+   "name": "Tajumulco",
+   "sub": "GUATEMALA · SAN MARCOS",
+   "value": 4220,
+   "lat": 15.0344,
+   "lon": -91.9033,
+   "style": "volcano",
+   "fact": "The roof of Central America",
+   "say": "And number one: Guatemala's Tah-hoo-mool-koh! 4220 meters, Central America's highest.",
+   "cap": "And number one: Guatemala's Tajumulco! 4,220 meters, Central America's highest."
+  }
+ ],
+ "outro": {
+  "say": "Would you climb one? Comment below! Subscribe, our rankings are red hot!",
+  "cap": "Would you climb one? Comment below! Subscribe, our rankings are red hot!"
+ },
+ "outroLines": [
+  "WOULD YOU CLIMB ONE?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}
