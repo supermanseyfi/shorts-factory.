@@ -1,0 +1,170 @@
+{
+ "id": "118-turkey-10-fastest-growing-provinces",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   35.2,
+   39.0
+  ],
+  "highlight": [
+   "792"
+  ],
+  "outro": "overview",
+  "frame": [
+   23,
+   34.5,
+   46,
+   43.5
+  ]
+ },
+ "title": [
+  "TÜRKİYE'S 10",
+  "FASTEST-GROWING",
+  "PROVINCES"
+ ],
+ "series": "TÜRKİYE'S 10 FASTEST-GROWING PROVINCES",
+ "unit": "%",
+ "barMin": 0,
+ "decimals": 2,
+ "hook": {
+  "say": "Turkey's ten fastest-growing provinces of 2025, ranked. Number one gained more people than Istanbul!",
+  "cap": "Türkiye's ten fastest-growing provinces of 2025, ranked. Number one gained more people than İstanbul!"
+ },
+ "outro": {
+  "say": "Would you move to number one? Comment below! Subscribe: grow this channel like Ahn-tahl-yah!",
+  "cap": "Would you move to number one? Comment below! Subscribe: grow this channel like Antalya!"
+ },
+ "outroLines": [
+  "WOULD YOU MOVE TO #1?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 2,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Adıyaman",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1.11,
+   "lat": 37.76,
+   "lon": 38.28,
+   "style": "column",
+   "fact": "Edges out Kahramanmaraş for #10",
+   "say": "Number ten: Ah-duh-yah-mahn, home of Mount Nem-root's giant stone heads. Up 1.11 percent.",
+   "cap": "Number ten: Adıyaman, home of Mount Nemrut's giant stone heads. Up 1.11 percent."
+  },
+  {
+   "rank": 9,
+   "name": "Sakarya",
+   "sub": "MARMARA REGION",
+   "value": 1.17,
+   "lat": 40.78,
+   "lon": 30.4,
+   "style": "column",
+   "fact": "Factories east of İstanbul",
+   "say": "Nine: Sah-kar-yah, a factory province east of Istanbul. 1.17 percent.",
+   "cap": "Nine: Sakarya, a factory province east of İstanbul. 1.17 percent."
+  },
+  {
+   "rank": 8,
+   "name": "Yalova",
+   "sub": "MARMARA REGION",
+   "value": 1.22,
+   "lat": 40.65,
+   "lon": 29.27,
+   "style": "column",
+   "fact": "Türkiye's smallest province",
+   "say": "Eight: Yah-loh-vah, Turkey's smallest province. 1.22.",
+   "cap": "Eight: Yalova, Türkiye's smallest province. 1.22."
+  },
+  {
+   "rank": 7,
+   "name": "Batman",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1.24,
+   "lat": 37.88,
+   "lon": 41.13,
+   "style": "column",
+   "fact": "An oil city on the Tigris basin",
+   "say": "Seven: Baht-mahn. Yes, that is its real name. 1.24.",
+   "cap": "Seven: Batman. Yes, that is its real name. 1.24."
+  },
+  {
+   "rank": 6,
+   "name": "Şanlıurfa",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1.25,
+   "lat": 37.16,
+   "lon": 38.79,
+   "style": "column",
+   "fact": "Home of Göbekli Tepe",
+   "say": "Six: Shahn-luh-oor-fah, home of Go-beck-lee Teh-peh. 1.25.",
+   "cap": "Six: Şanlıurfa, home of Göbekli Tepe. 1.25."
+  },
+  {
+   "rank": 5,
+   "name": "Gaziantep",
+   "sub": "SOUTHEASTERN ANATOLIA",
+   "value": 1.32,
+   "lat": 37.07,
+   "lon": 37.38,
+   "style": "column",
+   "fact": "Türkiye's baklava capital",
+   "say": "Five: Gah-zee-ahn-tep, Turkey's baklava capital. 1.32.",
+   "cap": "Five: Gaziantep, Türkiye's baklava capital. 1.32."
+  },
+  {
+   "rank": 4,
+   "name": "Kocaeli",
+   "sub": "MARMARA REGION",
+   "value": 1.46,
+   "lat": 40.77,
+   "lon": 29.94,
+   "style": "column",
+   "fact": "Gained 31,165 people",
+   "say": "Four: Ko-jah-eh-lee, the industrial heart next to Istanbul. 1.46.",
+   "cap": "Four: Kocaeli, the industrial heart next to İstanbul. 1.46."
+  },
+  {
+   "rank": 3,
+   "name": "Muğla",
+   "sub": "AEGEAN REGION",
+   "value": 1.63,
+   "lat": 37.22,
+   "lon": 28.36,
+   "style": "column",
+   "fact": "Bodrum, Marmaris and Fethiye",
+   "say": "Three: Moo-lah, the province of Bo-droom and Mar-mah-rees. 1.63.",
+   "cap": "Three: Muğla, the province of Bodrum and Marmaris. 1.63."
+  },
+  {
+   "rank": 2,
+   "name": "Tekirdağ",
+   "sub": "MARMARA REGION",
+   "value": 1.79,
+   "lat": 40.98,
+   "lon": 27.51,
+   "style": "column",
+   "fact": "Passed 1.2 million people",
+   "say": "Two: Teh-keer-dah, in Thrace, now past 1.2 million people. 1.79.",
+   "cap": "Two: Tekirdağ, in Thrace, now past 1.2 million people. 1.79."
+  },
+  {
+   "rank": 1,
+   "name": "Antalya",
+   "sub": "MEDITERRANEAN REGION",
+   "value": 2.04,
+   "lat": 36.9,
+   "lon": 30.7,
+   "style": "column",
+   "fact": "+55,574 people in one year",
+   "say": "And number one: Ahn-tahl-yah! Up 2.04 percent: 55,574 new residents, more than Istanbul gained.",
+   "cap": "And number one: Antalya! Up 2.04 percent: 55,574 new residents, more than İstanbul gained."
+  }
+ ]
+}
