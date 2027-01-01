@@ -1,0 +1,183 @@
+{
+ "id": "121-south-america-10-highest-national-peaks",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -66,
+   -11
+  ],
+  "highlight": [
+   "032",
+   "152",
+   "604",
+   "068",
+   "218",
+   "170",
+   "862",
+   "076",
+   "328",
+   "740"
+  ],
+  "scale": 1.5,
+  "frame": [
+   -90,
+   -35,
+   -42,
+   35
+  ],
+  "outro": "overview"
+ },
+ "title": [
+  "SOUTH AMERICA'S",
+  "10 HIGHEST",
+  "NATIONAL PEAKS"
+ ],
+ "series": "10 HIGHEST NATIONAL PEAKS",
+ "unit": "m",
+ "barMin": 0,
+ "solo": 2.8,
+ "hook": {
+  "say": "South America: the ten highest national peaks! Brazil's is only number eight.",
+  "cap": "South America: the ten highest national peaks! Brazil's is only number eight."
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "Julianatop",
+   "sub": "SURINAME · WILHELMINA MOUNTAINS",
+   "value": 1280,
+   "lat": 3.6828,
+   "lon": -56.5356,
+   "style": "massif",
+   "fact": "Deep in untouched rainforest",
+   "say": "Number ten: Suriname's Juliana Top. 1280 meters.",
+   "cap": "Number ten: Suriname's Juliana Top. 1,280 meters.",
+   "snow": false
+  },
+  {
+   "rank": 9,
+   "name": "Mount Roraima",
+   "sub": "GUYANA · PAKARAIMA MOUNTAINS",
+   "value": 2772,
+   "lat": 5.211,
+   "lon": -60.739,
+   "style": "tepui",
+   "fact": "A table mountain shared by 3 countries",
+   "say": "Nine: Guyana's corner of Mount Roh-rye-mah. 2772.",
+   "cap": "Nine: Guyana's corner of Mount Roraima. 2,772.",
+   "snow": false
+  },
+  {
+   "rank": 8,
+   "name": "Pico da Neblina",
+   "sub": "BRAZIL · AMAZONAS",
+   "value": 2995,
+   "lat": 0.802,
+   "lon": -66.007,
+   "style": "jagged",
+   "fact": "The Amazon's \"Mist Peak\"",
+   "say": "Eight: Brazil's Neh-blee-nah, the Mist Peak. Just 2995!",
+   "cap": "Eight: Brazil's Neblina, the Mist Peak. Just 2,995!",
+   "snow": false
+  },
+  {
+   "rank": 7,
+   "name": "Pico Bolívar",
+   "sub": "VENEZUELA · SIERRA NEVADA DE MÉRIDA",
+   "value": 4978,
+   "lat": 8.5417,
+   "lon": -71.0458,
+   "style": "jagged",
+   "fact": "Its glaciers have melted away",
+   "say": "Seven: Venezuela's Pee-koh Bo-lee-var, its glaciers gone. 4978.",
+   "cap": "Seven: Venezuela's Pico Bolívar, its glaciers gone. 4,978.",
+   "snowLine": 0.88
+  },
+  {
+   "rank": 6,
+   "name": "Pico Cristóbal Colón",
+   "sub": "COLOMBIA · SIERRA NEVADA DE SANTA MARTA",
+   "value": 5775,
+   "lat": 10.8383,
+   "lon": -73.6867,
+   "style": "jagged",
+   "fact": "Rises beside the Caribbean Sea",
+   "say": "Six: Colombia's Pee-koh Koh-lone, beside the Caribbean. 5775.",
+   "cap": "Six: Colombia's Pico Colón, beside the Caribbean. 5,775."
+  },
+  {
+   "rank": 5,
+   "name": "Chimborazo",
+   "sub": "ECUADOR · ANDES",
+   "value": 6263,
+   "lat": -1.4692,
+   "lon": -78.8175,
+   "style": "volcano",
+   "fact": "Farthest point from Earth's center",
+   "say": "Five: Ecuador's Chimborazo, farthest from Earth's center! 6263.",
+   "cap": "Five: Ecuador's Chimborazo, farthest from Earth's center! 6,263."
+  },
+  {
+   "rank": 4,
+   "name": "Nevado Sajama",
+   "sub": "BOLIVIA · ORURO",
+   "value": 6542,
+   "lat": -18.108,
+   "lon": -68.883,
+   "style": "volcano",
+   "fact": "A lone ice-capped volcano",
+   "say": "Four: Bolivia's Sah-hah-mah volcano. 6542.",
+   "cap": "Four: Bolivia's Sajama volcano. 6,542."
+  },
+  {
+   "rank": 3,
+   "name": "Huascarán",
+   "sub": "PERU · CORDILLERA BLANCA",
+   "value": 6768,
+   "lat": -9.122,
+   "lon": -77.604,
+   "style": "jagged",
+   "fact": "The highest peak in the tropics",
+   "say": "Three: Peru's Wahss-kah-rahn, the tropics' highest. 6768.",
+   "cap": "Three: Peru's Huascarán, the tropics' highest. 6,768."
+  },
+  {
+   "rank": 2,
+   "name": "Ojos del Salado",
+   "sub": "CHILE · ARGENTINA BORDER",
+   "value": 6893,
+   "lat": -27.109,
+   "lon": -68.541,
+   "style": "volcano",
+   "fact": "The world's highest volcano",
+   "say": "Two: Chile's Oh-hose del Sah-lah-doh, the world's highest volcano. 6893.",
+   "cap": "Two: Chile's Ojos del Salado, the world's highest volcano. 6,893."
+  },
+  {
+   "rank": 1,
+   "name": "Aconcagua",
+   "sub": "ARGENTINA · MENDOZA",
+   "value": 6961,
+   "lat": -32.653,
+   "lon": -70.011,
+   "style": "massif",
+   "fact": "The highest peak outside Asia",
+   "say": "And number one: Argentina's Aconcagua! 6961 meters, the highest outside Asia.",
+   "cap": "And number one: Argentina's Aconcagua! 6,961 meters, the highest outside Asia."
+  }
+ ],
+ "outro": {
+  "say": "Which would you climb? Comment below! Subscribe and reach new heights!",
+  "cap": "Which would you climb? Comment below! Subscribe and reach new heights!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU CLIMB?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}

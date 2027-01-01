@@ -132,7 +132,8 @@ function buildMountain(it, idx) {
   if (it.style === 'lighthouse') return buildLighthouse(it, idx);
   if (it.style === 'airport') return buildAirport(it, idx);
   const VM = it.value * (ep.metersPerUnit || 1);   // value in metres (set metersPerUnit: 0.3048 when the unit is feet)
-  const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74 }[it.style] * Math.sqrt(VM / 4000));
+  const Hh = it.value / MAXV * 1.3, R = it.radius || ({ volcano: .66, jagged: .68, massif: .74, tepui: .64 }[it.style] * Math.sqrt(VM / 4000));
+  const noSnow = (it.snow !== undefined ? it.snow : ep.snow) === false;   // per-item `snow` overrides the episode's (episode 121: jungle peaks next to Andean giants)
   const N = 72, seed = idx * 31 + 5;
   const g = new THREE.PlaneGeometry(2 * R, 2 * R, N, N).rotateX(-Math.PI / 2), pos = g.attributes.position, hs = new Float32Array(pos.count);
   let mx = 0;
@@ -145,24 +146,28 @@ function buildMountain(it, idx) {
       h *= 1 - .22 * Math.abs(Math.sin(a * 7 + 4 * fbm(x * 1.5, z * 1.5, seed))) * rr * b * 3;
       h += .05 * (fbm(x * 5, z * 5, seed + 1) - .5) * b;
       h = Math.min(h, .955 + .05 * vnoise(x * 9, z * 9, seed));
+    } else if (it.style === 'tepui') {   // table mountain: a talus skirt, sheer cliffs all round and a wide, almost flat top (Mount Roraima, episode 121)
+      const c = clamp((b - .2) / .07), cl = c * c * (3 - 2 * c);
+      h = .3 * Math.pow(clamp(b / .2), 1.3) + .66 * cl * (1 - .12 * Math.abs(Math.sin(a * 9 + 5 * fbm(x * 2, z * 2, seed))) * (1 - cl));
+      h += cl * .04 * vnoise(x * 6, z * 6, seed);
     } else {
       const f = it.style === 'jagged' ? 2.0 : 1.5, k = it.style === 'jagged' ? .8 : .5;
       h = Math.pow(b, 1.45) * (1 - k * .5 + k * ridged(x * f + 3, z * f + 3, seed)) + .1 * Math.pow(b, 6);
     }
     hs[i] = Math.max(0, h); mx = Math.max(mx, hs[i]);
   }
-  const snowLine = clamp(.93 - (VM - 3000) / 3600, .4, .8), col = [];
+  const snowLine = it.snowLine || clamp(.93 - (VM - 3000) / 3600, .4, .8), col = [];   // per-item `snowLine` (0-1 of the peak's height) for a high peak with little snow
   for (let i = 0; i < pos.count; i++) {
     const f = hs[i] / mx; pos.setY(i, f * Hh);
     const x = pos.getX(i), z = pos.getZ(i), n = fbm(x * 7, z * 7, seed + 9), c = new THREE.Color();
     c.lerpColors(LAND, rock1, clamp(f / .16)); c.lerp(rock2, clamp((f - .2) / .6) * .8); c.lerp(warm, n * .3 * clamp(1 - f * 1.4));
-    if (ep.snow === false) { c.lerpColors(LAND, forest1, clamp(f / .12)); c.lerp(forest2, clamp((f - .15) / .55) * .85); c.lerp(rock2, clamp((f - .82 + (n - .5) * .3) / .14) * .55); c.lerp(warm, n * .22); }   // `snow: false`: tropical peaks, forest to the top and bare rock only at the summit (episode 104)
+    if (noSnow) { c.lerpColors(LAND, forest1, clamp(f / .12)); c.lerp(forest2, clamp((f - .15) / .55) * .85); c.lerp(rock2, clamp((f - .82 + (n - .5) * .3) / .14) * .55); c.lerp(warm, n * .22); }   // `snow: false`: tropical peaks, forest to the top and bare rock only at the summit (episode 104)
     else c.lerp(snow, clamp((f - snowLine + (n - .5) * .22) / .07));
     col.push(c.r, c.g, c.b);
   }
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
   let ng = g.toNonIndexed();
-  if (ep.snow === false) {   // drop the flat corners of the square patch, so a peak on a small island does not stand on a square of land in the sea
+  if (noSnow) {   // drop the flat corners of the square patch, so a peak on a small island does not stand on a square of land in the sea
     const p0 = ng.attributes.position.array, c0 = ng.attributes.color.array, pa = [], ca = [];
     for (let i = 0; i < p0.length; i += 9) if (p0[i + 1] > 1e-5 || p0[i + 4] > 1e-5 || p0[i + 7] > 1e-5) for (let k = 0; k < 9; k++) { pa.push(p0[i + k]); ca.push(c0[i + k]); }
     ng = new THREE.BufferGeometry(); ng.setAttribute('position', new THREE.Float32BufferAttribute(pa, 3)); ng.setAttribute('color', new THREE.Float32BufferAttribute(ca, 3));

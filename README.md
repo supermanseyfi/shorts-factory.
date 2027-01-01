@@ -63,7 +63,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   `map.outro: "overview"` ends on the top-down hook view instead of the low fly-out: use it when the items span a
   wide map (see episode 004, USA cities at `map.scale` 0.5).
 - `items` (exactly the ranking, worst -> best): `rank, name, sub, value, lat, lon, style, fact, say, cap`.
-  `style`: `volcano` | `jagged` | `massif` (3D mountains) or `column` (3D bar: cities, lakes, buildings, anything).
+  `style`: `volcano` | `jagged` | `massif` | `tepui` (3D mountains; `tepui` is a flat-topped table mountain with sheer cliffs, see Mount Roraima in episode 121) or `column` (3D bar: cities, lakes, buildings, anything).
   `stadium` (bowl sized by capacity, see episode 027) and `dam` (arch dam in a gorge with its reservoir, wall height follows the
   value; optional per-item `kind`: `gravity` for a thick, almost straight concrete wall or `embankment` for a broad, benched earth-and-rock fill in a wider valley, default is a thin concrete arch; close neighbours hide while one is on screen; use `map.scale` ~4 when dams cluster, see episodes 036 and 043) and `bridge` (suspension bridge over its own round strait: towers,
   main cables, hangers, deck; span length is proportional to the value (episode-level `spanPow`, e.g. 0.6, compresses it when the longest span is over twice the shortest, see episode 046), optional per-item `color` paints the towers, and a bridge
@@ -92,6 +92,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
 - `say` is what the voice reads, `cap` what the caption shows; same word count. Respell foreign names for the voice
   (`python3 engine/tts.py --phonemes "Soop-hahn"` prints how it will be pronounced). Write numbers as digits.
 - `metersPerUnit`: set 0.3048 when `unit` is "ft" so 3D mountain shapes and snow lines still use metres.
+- per-item `snow: false` (mountains) overrides the episode's `snow` for one peak, so a jungle summit can stand next to snow-capped ones (episode 121: Julianatop, Roraima, Pico da Neblina). Per-item `snowLine` (0-1 of the peak's height, e.g. 0.88) raises the snow line of one peak (Pico Bolívar, whose glaciers are gone).
 - `heightPow` (columns only, e.g. 0.5): compresses column heights when the biggest value dwarfs the rest.
 - `decimals` (e.g. 1): values under 100 are shown with that many decimals (6.7 km²); larger values stay whole numbers.
 - `solo` (columns and mountains, map units, e.g. 2): columns closer than that to the one being told hide while it is on screen, so clustered
