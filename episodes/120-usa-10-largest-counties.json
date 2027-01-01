@@ -1,0 +1,171 @@
+{
+ "id": "120-usa-10-largest-counties",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -114,
+   38.5
+  ],
+  "highlight": [
+   "840"
+  ],
+  "scale": 1.5,
+  "frame": [
+   -125,
+   31,
+   -103.5,
+   46.5
+  ],
+  "outro": "overview",
+  "flatIslands": 1
+ },
+ "title": [
+  "AMERICA'S",
+  "10 LARGEST",
+  "COUNTIES"
+ ],
+ "series": "AMERICA'S 10 LARGEST COUNTIES",
+ "unit": "sq mi",
+ "barMin": 0,
+ "hook": {
+  "say": "America's ten largest counties, ranked. Number one beats nine whole states!",
+  "cap": "America's ten largest counties, ranked. Number one beats nine whole states!"
+ },
+ "outro": {
+  "say": "Should Alaska's boroughs count? Comment below! Subscribe: we cover serious ground!",
+  "cap": "Should Alaska's boroughs count? Comment below! Subscribe: we cover serious ground!"
+ },
+ "outroLines": [
+  "SHOULD ALASKA'S BOROUGHS COUNT?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ],
+ "solo": 4,
+ "items": [
+  {
+   "rank": 10,
+   "name": "Harney County",
+   "sub": "OREGON",
+   "value": 10226,
+   "lat": 43.1,
+   "lon": -118.95,
+   "style": "column",
+   "fact": "About 7,500 people · bigger than 6 states",
+   "say": "Number ten: Harney County, Oregon, bigger than six states. 10226 square miles.",
+   "cap": "Number ten: Harney County, Oregon, bigger than six states. 10,226 square miles."
+  },
+  {
+   "rank": 9,
+   "name": "Inyo County",
+   "sub": "CALIFORNIA · DEATH VALLEY",
+   "value": 10227,
+   "lat": 36.55,
+   "lon": -117.4,
+   "style": "column",
+   "fact": "Death Valley · just one square mile ahead",
+   "say": "Nine: Inn-yo County, California. Death Valley, one square mile ahead.",
+   "cap": "Nine: Inyo County, California. Death Valley, one square mile ahead."
+  },
+  {
+   "rank": 8,
+   "name": "Sweetwater County",
+   "sub": "WYOMING",
+   "value": 10491,
+   "lat": 41.65,
+   "lon": -108.9,
+   "style": "column",
+   "fact": "Wyoming's largest · bigger than Vermont",
+   "say": "Eight: Sweetwater County, Wyoming, bigger than Vermont. About 10500.",
+   "cap": "Eight: Sweetwater County, Wyoming, bigger than Vermont. About 10,500."
+  },
+  {
+   "rank": 7,
+   "name": "Lincoln County",
+   "sub": "NEVADA · AREA 51",
+   "value": 10637,
+   "lat": 37.65,
+   "lon": -114.85,
+   "style": "column",
+   "fact": "Home of Area 51",
+   "say": "Seven: Lincoln County, Nevada, home of Area 51. About 10600.",
+   "cap": "Seven: Lincoln County, Nevada, home of Area 51. About 10,600."
+  },
+  {
+   "rank": 6,
+   "name": "Apache County",
+   "sub": "ARIZONA",
+   "value": 11218,
+   "lat": 35.4,
+   "lon": -109.5,
+   "style": "column",
+   "fact": "Touches the Four Corners",
+   "say": "Six: Apache County, touching the Four Corners. About 11200.",
+   "cap": "Six: Apache County, touching the Four Corners. About 11,200."
+  },
+  {
+   "rank": 5,
+   "name": "Mohave County",
+   "sub": "ARIZONA",
+   "value": 13470,
+   "lat": 35.7,
+   "lon": -113.75,
+   "style": "column",
+   "fact": "Home of London Bridge since 1971",
+   "say": "Five: Mojave County, Arizona, home of London Bridge. About 13500.",
+   "cap": "Five: Mohave County, Arizona, home of London Bridge. About 13,500."
+  },
+  {
+   "rank": 4,
+   "name": "Elko County",
+   "sub": "NEVADA",
+   "value": 17203,
+   "lat": 41.15,
+   "lon": -115.35,
+   "style": "column",
+   "fact": "Bigger than Denmark",
+   "say": "Four: Elko County, Nevada, bigger than Denmark. About 17200.",
+   "cap": "Four: Elko County, Nevada, bigger than Denmark. About 17,200."
+  },
+  {
+   "rank": 3,
+   "name": "Nye County",
+   "sub": "NEVADA",
+   "value": 18159,
+   "lat": 38.05,
+   "lon": -116.45,
+   "style": "column",
+   "fact": "Bigger than the Netherlands",
+   "say": "Three: Nye County, bigger than the Netherlands. About 18200.",
+   "cap": "Three: Nye County, bigger than the Netherlands. About 18,200."
+  },
+  {
+   "rank": 2,
+   "name": "Coconino County",
+   "sub": "ARIZONA · GRAND CANYON",
+   "value": 18661,
+   "lat": 35.85,
+   "lon": -111.75,
+   "style": "column",
+   "fact": "Home of the Grand Canyon",
+   "say": "Two: Coconino County, Grand Canyon country. About 18700.",
+   "cap": "Two: Coconino County, Grand Canyon country. About 18,700."
+  },
+  {
+   "rank": 1,
+   "name": "San Bernardino County",
+   "sub": "CALIFORNIA",
+   "value": 20105,
+   "lat": 34.85,
+   "lon": -116.2,
+   "style": "column",
+   "fact": "Bigger than Switzerland and 9 US states",
+   "say": "And number one: San Bernardino County, California! 20105 square miles, bigger than nine states.",
+   "cap": "And number one: San Bernardino County, California! 20,105 square miles, bigger than nine states."
+  }
+ ]
+}
