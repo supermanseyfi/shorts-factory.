@@ -1,0 +1,281 @@
+{
+ "id": "119-americas-10-smallest-countries",
+ "template": "ranking-map",
+ "lang": "en-US",
+ "voice": {
+  "name": "af_heart",
+  "speed": 1.25
+ },
+ "map": {
+  "center": [
+   -69,
+   18.5
+  ],
+  "highlight": [],
+  "scale": 1.5,
+  "frame": [
+   -82,
+   9.5,
+   -57,
+   28
+  ],
+  "outro": "overview",
+  "detail": "data/coast-caribbean.json"
+ },
+ "title": [
+  "THE AMERICAS'",
+  "10 SMALLEST",
+  "COUNTRIES"
+ ],
+ "series": "THE AMERICAS' 10 SMALLEST COUNTRIES",
+ "unit": "km²",
+ "barMin": 0,
+ "hook": {
+  "say": "The Americas' ten smallest countries, ranked. New York City is three times bigger than number one!",
+  "cap": "The Americas' ten smallest countries, ranked. New York City is three times bigger than number one!"
+ },
+ "items": [
+  {
+   "rank": 10,
+   "name": "The Bahamas",
+   "sub": "ABOUT 700 ISLANDS · ATLANTIC",
+   "value": 13880,
+   "lat": 24.608,
+   "lon": -77.962,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "About 700 islands and 2,400 cays",
+   "say": "Number ten: the Bahamas, about 700 islands. 13880 square kilometers.",
+   "cap": "Number ten: the Bahamas, about 700 islands. 13,880 square kilometers.",
+   "also": [
+    [
+     -77.687,
+     23.972
+    ],
+    [
+     -73.535,
+     20.993
+    ],
+    [
+     -77.107,
+     26.417
+    ],
+    [
+     -78.401,
+     26.597
+    ],
+    [
+     -76.547,
+     25.405
+    ],
+    [
+     -74.923,
+     23.009
+    ],
+    [
+     -73.857,
+     22.608
+    ],
+    [
+     -75.433,
+     24.335
+    ],
+    [
+     -73.048,
+     22.369
+    ],
+    [
+     -74.161,
+     22.692
+    ],
+    [
+     -77.393,
+     25.06
+    ],
+    [
+     -75.888,
+     23.546
+    ],
+    [
+     -74.496,
+     24.034
+    ],
+    [
+     -72.985,
+     21.486
+    ]
+   ]
+  },
+  {
+   "rank": 9,
+   "name": "Jamaica",
+   "sub": "GREATER ANTILLES",
+   "value": 10991,
+   "lat": 18.175,
+   "lon": -77.555,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The birthplace of reggae",
+   "say": "Nine: Jamaica, the birthplace of reggae. 10991.",
+   "cap": "Nine: Jamaica, the birthplace of reggae. 10,991."
+  },
+  {
+   "rank": 8,
+   "name": "Trinidad and Tobago",
+   "sub": "OFF VENEZUELA",
+   "value": 5128,
+   "lat": 10.343,
+   "lon": -61.239,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Where the steelpan was invented",
+   "say": "Eight: Trinidad and Tobago, where the steelpan was invented. 5128.",
+   "cap": "Eight: Trinidad and Tobago, where the steelpan was invented. 5,128.",
+   "also": [
+    [
+     -60.749,
+     11.237
+    ]
+   ]
+  },
+  {
+   "rank": 7,
+   "name": "Dominica",
+   "sub": "WINDWARD ISLANDS",
+   "value": 751,
+   "lat": 15.471,
+   "lon": -61.352,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Home of the Boiling Lake",
+   "say": "Seven: Dom-in-eeka, home of a boiling lake. Just 751.",
+   "cap": "Seven: Dominica, home of a boiling lake. Just 751."
+  },
+  {
+   "rank": 6,
+   "name": "Saint Lucia",
+   "sub": "WINDWARD ISLANDS",
+   "value": 616,
+   "lat": 13.844,
+   "lon": -60.981,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Famous for its twin Pitons",
+   "say": "Six: Saint Lucia, famous for its twin Peetons. 616.",
+   "cap": "Six: Saint Lucia, famous for its twin Pitons. 616."
+  },
+  {
+   "rank": 5,
+   "name": "Antigua and Barbuda",
+   "sub": "LEEWARD ISLANDS",
+   "value": 442,
+   "lat": 17.074,
+   "lon": -61.803,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "Two islands, one country",
+   "say": "Five: Antigua and Barbuda, two islands, one country. 442.",
+   "cap": "Five: Antigua and Barbuda, two islands, one country. 442.",
+   "also": [
+    [
+     -61.78,
+     17.622
+    ]
+   ],
+   "fit": 1.3
+  },
+  {
+   "rank": 4,
+   "name": "Barbados",
+   "sub": "EAST OF THE ISLAND CHAIN",
+   "value": 430,
+   "lat": 13.162,
+   "lon": -59.569,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A republic since 2021",
+   "say": "Four: Barbados, a republic since 2021. 430.",
+   "cap": "Four: Barbados, a republic since 2021. 430."
+  },
+  {
+   "rank": 3,
+   "name": "Saint Vincent",
+   "sub": "AND THE GRENADINES · WINDWARD ISLANDS",
+   "value": 389,
+   "lat": 13.232,
+   "lon": -61.201,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "One big island, dozens of small ones",
+   "say": "Three: Saint Vincent and the Grenadines, one big island and dozens of tiny ones. 389.",
+   "cap": "Three: Saint Vincent and the Grenadines, one big island and dozens of tiny ones. 389.",
+   "also": [
+    [
+     -61.226,
+     13.017
+    ],
+    [
+     -61.327,
+     12.722
+    ],
+    [
+     -61.44,
+     12.596
+    ],
+    [
+     -61.18,
+     12.873
+    ]
+   ],
+   "fit": 1.15
+  },
+  {
+   "rank": 2,
+   "name": "Grenada",
+   "sub": "THE SPICE ISLE",
+   "value": 344,
+   "lat": 12.098,
+   "lon": -61.686,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "A nutmeg on its flag",
+   "say": "Two: Gruh-nayda, with a nutmeg on its flag. 344.",
+   "cap": "Two: Grenada, with a nutmeg on its flag. 344.",
+   "also": [
+    [
+     -61.443,
+     12.478
+    ]
+   ],
+   "fit": 1.3
+  },
+  {
+   "rank": 1,
+   "name": "Saint Kitts and Nevis",
+   "sub": "LEEWARD ISLANDS",
+   "value": 261,
+   "lat": 17.372,
+   "lon": -62.779,
+   "style": "island",
+   "camAngle": 1.57,
+   "fact": "The Americas' smallest country",
+   "say": "And number one: Saint Kitts and Neevis! Only 261 square kilometers, a third of New York City.",
+   "cap": "And number one: Saint Kitts and Nevis! Only 261 square kilometers, a third of New York City.",
+   "also": [
+    [
+     -62.583,
+     17.147
+    ]
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Which one would you visit first? Comment below! Subscribe: small countries, big rankings!",
+  "cap": "Which one would you visit first? Comment below! Subscribe: small countries, big rankings!"
+ },
+ "outroLines": [
+  "WHICH WOULD YOU VISIT?",
+  "COMMENT BELOW",
+  "SUBSCRIBE"
+ ]
+}
