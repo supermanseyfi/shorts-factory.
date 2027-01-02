@@ -57,6 +57,7 @@ Voice model files (~350 MB) download once from GitHub releases into voices/.
   a source of fine coastlines that needs only the npm registry, for islands Natural Earth's 10m data lacks (Santa Luzia, 35 km²); `map.scale` 8, empty `map.highlight`, and a per-item `camAngle` where a close neighbour would stand behind the rank number.
   Episode 066 uses `data/coast-britain-ireland.json`, made with `tools/coast_britain_ireland.py` from the geoBoundaries GBR (Eurostat, CC BY 4.0), IRL (OpenStreetMap, ODbL)
   and IMN (Sentinel-2 land cover, CC BY 4.0) files: the island of Ireland is merged into one outline (stored under "372"), so use it with an empty `map.highlight`, not to highlight the two countries.
+  Episode 122 (Scotland's islands) uses `data/coast-scotland.json`: the same file with North Uist cut from Benbecula and Grimsay at the North Ford, because the Eurostat outline draws islands joined by causeways as one (as Sant'Antioco in episode 061); `map.scale` 3.
   Optional `map.adaptFog: true` thins the haze while the camera stands far back: use it at `map.scale` ~1 when the largest `island` item is hundreds of times bigger than the smallest
   (episode 066: at scale 1 Great Britain washed out without it, at scale 0.4 the small islands became tiny, chunky blocks).
   It also helps `river` episodes on a whole-continent map (episode 067, Africa at `map.scale` 0.2: the Nile and Congo need the camera far back).
